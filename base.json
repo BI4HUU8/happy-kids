@@ -4148,6 +4148,24 @@
      "url": "/shop",
      "type": "custom",
      "classes": ""
+    },
+    {
+     "label": "Про нас",
+     "url": "/pro-nas",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Доставка і оплата",
+     "url": "/dostavka-i-oplata",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Контакти",
+     "url": "/contact",
+     "type": "page",
+     "classes": ""
     }
    ]
   },
@@ -4164,6 +4182,24 @@
     {
      "label": "Кошик",
      "url": "/cart",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Доставка і оплата",
+     "url": "/dostavka-i-oplata",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Політика конфіденційності",
+     "url": "/privacy",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Як обрати розмір",
+     "url": "/yak-obraty-rozmir",
      "type": "page",
      "classes": ""
     }
