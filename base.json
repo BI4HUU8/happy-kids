@@ -4178,6 +4178,30 @@
      "url": "/shop/category/maliukam",
      "type": "collection",
      "classes": ""
+    },
+    {
+     "label": "Костюми й кофти",
+     "url": "/shop/category/kostiumy-i-kofty",
+     "type": "collection",
+     "classes": ""
+    },
+    {
+     "label": "Сукні",
+     "url": "/shop/category/sukni",
+     "type": "collection",
+     "classes": ""
+    },
+    {
+     "label": "Верхній одяг",
+     "url": "/shop/category/verkhnii-odiah",
+     "type": "collection",
+     "classes": ""
+    },
+    {
+     "label": "Взуття",
+     "url": "/shop/category/vzuttia",
+     "type": "collection",
+     "classes": ""
     }
    ]
   },
