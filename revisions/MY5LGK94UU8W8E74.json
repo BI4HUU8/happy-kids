@@ -1,5 +1,54 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "cherevyky-zymovi-bezhevi",
+   "title": "Черевики зимові бежеві",
+   "sku": "HK-018",
+   "price": 1350,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Зимові черевики на липучці з теплою підкладкою. Лишилися останні розміри.",
+   "image": "media/cherevyky-zymovi-bezhevi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK947L9Z3OOB",
+   "color": "Бежевий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "season": "Зима",
+   "variants": [
+    {
+     "id": "28",
+     "name": "28",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-018-28",
+     "inStock": true
+    },
+    {
+     "id": "30",
+     "name": "30",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-018-30",
+     "inStock": true
+    },
+    {
+     "id": "32",
+     "name": "32",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-018-32",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "cherevyky-zymovi-bezhevi",

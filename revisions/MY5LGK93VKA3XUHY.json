@@ -1,5 +1,70 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "fliska-leopardova",
+   "title": "Фліска леопардова",
+   "sku": "HK-009",
+   "price": 700,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Флісова кофта на блискавці з коміром-стійкою. Зручна під зимову куртку або як верхній шар у приміщенні.",
+   "image": "media/fliska-leopardova.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Бежевий, чорний",
+   "gender": "Жіноче",
+   "age": "Діти",
+   "material": "Фліс",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-009-92",
+     "inStock": true
+    },
+    {
+     "id": "98-104",
+     "name": "98/104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-009-98-104",
+     "inStock": true
+    },
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-009-110-116",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-009-122-128",
+     "inStock": true
+    },
+    {
+     "id": "134-140",
+     "name": "134/140",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-009-134-140",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "fliska-leopardova",

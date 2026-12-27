@@ -1,5 +1,93 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "lonhsliv-vafelnyi-dlia-khlopchyka",
+   "title": "Лонгслів вафельний для хлопчика",
+   "sku": "HK-008",
+   "price": 450,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Лонгслів із вафельного трикотажу на щодень. Ціна — за одну штуку.\n\nПотрібний колір напишіть у примітці до замовлення.",
+   "image": "media/longsliv-vafelnyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Коричневий, бежевий, зелений",
+   "gender": "Чоловіче",
+   "age": "Малюки",
+   "variants": [
+    {
+     "id": "12-18-mis",
+     "name": "12–18 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-12–18-міс",
+     "inStock": true
+    },
+    {
+     "id": "18-24-mis",
+     "name": "18–24 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-18–24-міс",
+     "inStock": true
+    },
+    {
+     "id": "2-3-roky",
+     "name": "2–3 роки",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-2–3-роки",
+     "inStock": true
+    },
+    {
+     "id": "3-4-roky",
+     "name": "3–4 роки",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-3–4-роки",
+     "inStock": true
+    },
+    {
+     "id": "4-5-rokiv",
+     "name": "4–5 років",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-4–5-років",
+     "inStock": true
+    },
+    {
+     "id": "5-6-rokiv",
+     "name": "5–6 років",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-5–6-років",
+     "inStock": true
+    },
+    {
+     "id": "6-7-rokiv",
+     "name": "6–7 років",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-6–7-років",
+     "inStock": true
+    },
+    {
+     "id": "7-8-rokiv",
+     "name": "7–8 років",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-008-7–8-років",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "lonhsliv-vafelnyi-dlia-khlopchyka",

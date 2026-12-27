@@ -1,5 +1,61 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "kurtka-tepla-dlia-divchynky",
+   "title": "Куртка тепла для дівчинки",
+   "sku": "HK-016",
+   "price": 2500,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Тепла стьобана куртка з капюшоном — на холодну осінь і теплу зиму.\n\nЧи входить шапка з фото в комплект, уточніть у магазині.",
+   "image": "media/kurtka-tepla-divchynka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94YLQAMSLJ",
+   "color": "Бузковий",
+   "gender": "Жіноче",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-016-92",
+     "inStock": true
+    },
+    {
+     "id": "98-104",
+     "name": "98/104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-016-98-104",
+     "inStock": true
+    },
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-016-110-116",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-016-122-128",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "kurtka-tepla-dlia-divchynky",

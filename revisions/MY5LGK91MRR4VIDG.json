@@ -1,5 +1,71 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "cholovichok-bavovnianyi-next",
+   "title": "Чоловічок бавовняний Next",
+   "sku": "HK-001",
+   "price": 490,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "М'який чоловічок на блискавці для найменших. Ціна — за одну штуку.\n\n- Органічна бавовна\n- Три кольори, на кожному — сердечка\n\nПотрібний колір напишіть у примітці до замовлення.",
+   "image": "media/cholovichok-next.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK92AD2MP5R1",
+   "color": "Коричневий, рожевий, фуксія",
+   "brand": "Next",
+   "gender": "Жіноче",
+   "age": "Немовлята",
+   "material": "100% органічна бавовна",
+   "variants": [
+    {
+     "id": "56",
+     "name": "56",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-001-56",
+     "inStock": true
+    },
+    {
+     "id": "62",
+     "name": "62",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-001-62",
+     "inStock": true
+    },
+    {
+     "id": "68",
+     "name": "68",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-001-68",
+     "inStock": true
+    },
+    {
+     "id": "74",
+     "name": "74",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-001-74",
+     "inStock": true
+    },
+    {
+     "id": "80",
+     "name": "80",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-001-80",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "cholovichok-bavovnianyi-next",

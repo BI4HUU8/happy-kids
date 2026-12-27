@@ -1,5 +1,70 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "cherevyky-zymovi-rozhevi",
+   "title": "Черевики зимові рожеві",
+   "sku": "HK-020",
+   "price": 1350,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Зимові черевики для дівчинки: липучка, шнурівка й тепла підкладка.",
+   "image": "media/cherevyky-zymovi-rozhevi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK947L9Z3OOB",
+   "color": "Рожевий",
+   "gender": "Жіноче",
+   "age": "Малюки",
+   "season": "Зима",
+   "variants": [
+    {
+     "id": "23",
+     "name": "23",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-020-23",
+     "inStock": true
+    },
+    {
+     "id": "24",
+     "name": "24",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-020-24",
+     "inStock": true
+    },
+    {
+     "id": "25",
+     "name": "25",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-020-25",
+     "inStock": true
+    },
+    {
+     "id": "26",
+     "name": "26",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-020-26",
+     "inStock": true
+    },
+    {
+     "id": "27",
+     "name": "27",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-020-27",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "cherevyky-zymovi-rozhevi",

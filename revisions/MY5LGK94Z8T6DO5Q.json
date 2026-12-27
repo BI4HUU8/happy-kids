@@ -1,5 +1,79 @@
 [
  {
+  "at": "2026-12-27T08:40:56.220Z",
+  "data": {
+   "slug": "termokombinezon-zymovyi-h-m",
+   "title": "Термокомбінезон зимовий H&M",
+   "sku": "HK-013",
+   "price": 2800,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Суцільний зимовий комбінезон із капюшоном для прогулянок і активних ігор.\n\n- Не промокає\n- Захищає від вітру й снігу\n- Принт — дрібні квіти\n\nЧи входить шапка з фото в комплект, уточніть у магазині.",
+   "image": "media/termokombinezon-hm.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94YLQAMSLJ",
+   "color": "Бордовий",
+   "brand": "H&M",
+   "gender": "Жіноче",
+   "age": "Малюки",
+   "season": "Зима",
+   "variants": [
+    {
+     "id": "74",
+     "name": "74",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-74",
+     "inStock": true
+    },
+    {
+     "id": "80",
+     "name": "80",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-80",
+     "inStock": true
+    },
+    {
+     "id": "86",
+     "name": "86",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-86",
+     "inStock": true
+    },
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-92",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-98",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-013-104",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T08:37:14.252Z",
   "data": {
    "slug": "termokombinezon-zymovyi-h-m",

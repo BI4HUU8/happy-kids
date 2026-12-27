@@ -2844,7 +2844,7 @@
    "crmId": "",
    "category": "MY5LGK92AD2MP5R1",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий, рожевий, фуксія",
@@ -2858,40 +2858,65 @@
      "name": "56",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-001-56",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Чоловічок бавовняний Next, розмір 56",
+      "price_minor": 49000
+     }
     },
     {
      "id": "62",
      "name": "62",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-001-62",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Чоловічок бавовняний Next, розмір 62",
+      "price_minor": 49000
+     }
     },
     {
      "id": "68",
      "name": "68",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-001-68",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Чоловічок бавовняний Next, розмір 68",
+      "price_minor": 49000
+     }
     },
     {
      "id": "74",
      "name": "74",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-001-74",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Чоловічок бавовняний Next, розмір 74",
+      "price_minor": 49000
+     }
     },
     {
      "id": "80",
      "name": "80",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-001-80",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Чоловічок бавовняний Next, розмір 80",
+      "price_minor": 49000
+     }
     }
    ]
   },
@@ -2912,7 +2937,7 @@
    "crmId": "",
    "category": "MY5LGK92AD2MP5R1",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бежевий",
@@ -2925,24 +2950,39 @@
      "name": "0–3 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-002-0–3-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комбінезон флісовий GAP з ведмедиками, розмір 0–3 міс",
+      "price_minor": 130000
+     }
     },
     {
      "id": "3-6-mis",
      "name": "3–6 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-002-3–6-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комбінезон флісовий GAP з ведмедиками, розмір 3–6 міс",
+      "price_minor": 130000
+     }
     },
     {
      "id": "6-12-mis",
      "name": "6–12 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-002-6–12-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комбінезон флісовий GAP з ведмедиками, розмір 6–12 міс",
+      "price_minor": 130000
+     }
     }
    ]
   },
@@ -2963,7 +3003,7 @@
    "crmId": "",
    "category": "MY5LGK92AD2MP5R1",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий",
@@ -2977,48 +3017,78 @@
      "name": "62",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-62",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 62",
+      "price_minor": 89500
+     }
     },
     {
      "id": "68",
      "name": "68",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-68",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 68",
+      "price_minor": 89500
+     }
     },
     {
      "id": "74",
      "name": "74",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-74",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 74",
+      "price_minor": 89500
+     }
     },
     {
      "id": "80",
      "name": "80",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-80",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 80",
+      "price_minor": 89500
+     }
     },
     {
      "id": "86",
      "name": "86",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-86",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 86",
+      "price_minor": 89500
+     }
     },
     {
      "id": "92",
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-003-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Ромпер флісовий Joiks, розмір 92",
+      "price_minor": 89500
+     }
     }
    ]
   },
@@ -3036,15 +3106,20 @@
    "gallery": [],
    "active": true,
    "inStock": true,
-   "crmId": "",
+   "crmId": "HK-004",
    "category": "MY5LGK92AD2MP5R1",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "gender": "Унісекс",
    "age": "Немовлята",
-   "material": "Фланель"
+   "material": "Фланель",
+   "crmLinked": true,
+   "crmSeen": {
+    "name": "Пелюшка фланелева",
+    "price_minor": 15000
+   }
   },
   {
    "id": "MY5LGK93T10VR7EJ",
@@ -3063,7 +3138,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бежевий",
@@ -3075,40 +3150,65 @@
      "name": "80",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-005-80",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі «Мінні», розмір 80",
+      "price_minor": 110000
+     }
     },
     {
      "id": "86",
      "name": "86",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-005-86",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі «Мінні», розмір 86",
+      "price_minor": 110000
+     }
     },
     {
      "id": "92",
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-005-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі «Мінні», розмір 92",
+      "price_minor": 110000
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-005-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі «Мінні», розмір 98",
+      "price_minor": 110000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-005-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі «Мінні», розмір 104",
+      "price_minor": 110000
+     }
     }
    ]
   },
@@ -3129,7 +3229,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Зелений",
@@ -3141,40 +3241,65 @@
      "name": "4–5 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-006-4–5-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі Minecraft, розмір 4–5 років",
+      "price_minor": 150000
+     }
     },
     {
      "id": "5-6-rokiv",
      "name": "5–6 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-006-5–6-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі Minecraft, розмір 5–6 років",
+      "price_minor": 150000
+     }
     },
     {
      "id": "6-7-rokiv",
      "name": "6–7 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-006-6–7-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі Minecraft, розмір 6–7 років",
+      "price_minor": 150000
+     }
     },
     {
      "id": "7-8-rokiv",
      "name": "7–8 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-006-7–8-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі Minecraft, розмір 7–8 років",
+      "price_minor": 150000
+     }
     },
     {
      "id": "8-9-rokiv",
      "name": "8–9 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-006-8–9-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм на флісі Minecraft, розмір 8–9 років",
+      "price_minor": 150000
+     }
     }
    ]
   },
@@ -3195,7 +3320,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Чорний",
@@ -3208,32 +3333,52 @@
      "name": "6–7 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-007-6–7-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм GAP утеплений, розмір 6–7 років",
+      "price_minor": 210000
+     }
     },
     {
      "id": "8-rokiv",
      "name": "8 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-007-8-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм GAP утеплений, розмір 8 років",
+      "price_minor": 210000
+     }
     },
     {
      "id": "10-rokiv",
      "name": "10 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-007-10-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм GAP утеплений, розмір 10 років",
+      "price_minor": 210000
+     }
     },
     {
      "id": "12-rokiv",
      "name": "12 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-007-12-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм GAP утеплений, розмір 12 років",
+      "price_minor": 210000
+     }
     }
    ]
   },
@@ -3254,7 +3399,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий, бежевий, зелений",
@@ -3266,64 +3411,104 @@
      "name": "12–18 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-12–18-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 12–18 міс",
+      "price_minor": 45000
+     }
     },
     {
      "id": "18-24-mis",
      "name": "18–24 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-18–24-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 18–24 міс",
+      "price_minor": 45000
+     }
     },
     {
      "id": "2-3-roky",
      "name": "2–3 роки",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-2–3-роки",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 2–3 роки",
+      "price_minor": 45000
+     }
     },
     {
      "id": "3-4-roky",
      "name": "3–4 роки",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-3–4-роки",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 3–4 роки",
+      "price_minor": 45000
+     }
     },
     {
      "id": "4-5-rokiv",
      "name": "4–5 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-4–5-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 4–5 років",
+      "price_minor": 45000
+     }
     },
     {
      "id": "5-6-rokiv",
      "name": "5–6 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-5–6-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 5–6 років",
+      "price_minor": 45000
+     }
     },
     {
      "id": "6-7-rokiv",
      "name": "6–7 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-6–7-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 6–7 років",
+      "price_minor": 45000
+     }
     },
     {
      "id": "7-8-rokiv",
      "name": "7–8 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-008-7–8-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Лонгслів вафельний для хлопчика, розмір 7–8 років",
+      "price_minor": 45000
+     }
     }
    ]
   },
@@ -3344,7 +3529,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бежевий, чорний",
@@ -3357,40 +3542,65 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-009-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Фліска леопардова, розмір 92",
+      "price_minor": 70000
+     }
     },
     {
      "id": "98-104",
      "name": "98/104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-009-98-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Фліска леопардова, розмір 98/104",
+      "price_minor": 70000
+     }
     },
     {
      "id": "110-116",
      "name": "110/116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-009-110-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Фліска леопардова, розмір 110/116",
+      "price_minor": 70000
+     }
     },
     {
      "id": "122-128",
      "name": "122/128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-009-122-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Фліска леопардова, розмір 122/128",
+      "price_minor": 70000
+     }
     },
     {
      "id": "134-140",
      "name": "134/140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-009-134-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Фліска леопардова, розмір 134/140",
+      "price_minor": 70000
+     }
     }
    ]
   },
@@ -3411,7 +3621,7 @@
    "crmId": "",
    "category": "MY5LGK94TWP8Z6VH",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий",
@@ -3423,24 +3633,39 @@
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-010-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня коричнева з мереживом, розмір 116",
+      "price_minor": 152000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-010-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня коричнева з мереживом, розмір 122",
+      "price_minor": 152000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-010-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня коричнева з мереживом, розмір 134",
+      "price_minor": 152000
+     }
     }
    ]
   },
@@ -3461,7 +3686,7 @@
    "crmId": "",
    "category": "MY5LGK94TWP8Z6VH",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий",
@@ -3474,48 +3699,78 @@
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 98",
+      "price_minor": 98000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 104",
+      "price_minor": 98000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 110",
+      "price_minor": 98000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 116",
+      "price_minor": 98000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 122",
+      "price_minor": 98000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-011-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня вельветова з серцем, розмір 128",
+      "price_minor": 98000
+     }
     }
    ]
   },
@@ -3536,7 +3791,7 @@
    "crmId": "",
    "category": "MY5LGK94TWP8Z6VH",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Рожевий",
@@ -3548,32 +3803,52 @@
      "name": "6–9 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-012-6–9-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня святкова рожева, розмір 6–9 міс",
+      "price_minor": 135000
+     }
     },
     {
      "id": "9-12-mis",
      "name": "9–12 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-012-9–12-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня святкова рожева, розмір 9–12 міс",
+      "price_minor": 135000
+     }
     },
     {
      "id": "12-18-mis",
      "name": "12–18 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-012-12–18-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня святкова рожева, розмір 12–18 міс",
+      "price_minor": 135000
+     }
     },
     {
      "id": "18-24-mis",
      "name": "18–24 міс",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-012-18–24-міс",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня святкова рожева, розмір 18–24 міс",
+      "price_minor": 135000
+     }
     }
    ]
   },
@@ -3594,7 +3869,7 @@
    "crmId": "",
    "category": "MY5LGK94YLQAMSLJ",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бордовий",
@@ -3608,48 +3883,78 @@
      "name": "74",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-74",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 74",
+      "price_minor": 280000
+     }
     },
     {
      "id": "80",
      "name": "80",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-80",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 80",
+      "price_minor": 280000
+     }
     },
     {
      "id": "86",
      "name": "86",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-86",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 86",
+      "price_minor": 280000
+     }
     },
     {
      "id": "92",
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 92",
+      "price_minor": 280000
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 98",
+      "price_minor": 280000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-013-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термокомбінезон зимовий H&M, розмір 104",
+      "price_minor": 280000
+     }
     }
    ]
   },
@@ -3670,7 +3975,7 @@
    "crmId": "",
    "category": "MY5LGK94YLQAMSLJ",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Жовтий, синій",
@@ -3684,16 +3989,26 @@
      "name": "86",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-014-86",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект зимовий Joiks: куртка і штани, розмір 86",
+      "price_minor": 541500
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-014-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект зимовий Joiks: куртка і штани, розмір 98",
+      "price_minor": 541500
+     }
     }
    ]
   },
@@ -3714,7 +4029,7 @@
    "crmId": "",
    "category": "MY5LGK94YLQAMSLJ",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий, сірий",
@@ -3727,64 +4042,104 @@
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 104",
+      "price_minor": 280000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 110",
+      "price_minor": 280000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 116",
+      "price_minor": 280000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 122",
+      "price_minor": 280000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 128",
+      "price_minor": 280000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 134",
+      "price_minor": 280000
+     }
     },
     {
      "id": "140",
      "name": "140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 140",
+      "price_minor": 280000
+     }
     },
     {
      "id": "146",
      "name": "146",
      "price": 2900,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-015-146",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка зимова для хлопчика, розмір 146",
+      "price_minor": 290000
+     }
     }
    ]
   },
@@ -3805,7 +4160,7 @@
    "crmId": "",
    "category": "MY5LGK94YLQAMSLJ",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бузковий",
@@ -3817,32 +4172,52 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-016-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка тепла для дівчинки, розмір 92",
+      "price_minor": 250000
+     }
     },
     {
      "id": "98-104",
      "name": "98/104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-016-98-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка тепла для дівчинки, розмір 98/104",
+      "price_minor": 250000
+     }
     },
     {
      "id": "110-116",
      "name": "110/116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-016-110-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка тепла для дівчинки, розмір 110/116",
+      "price_minor": 250000
+     }
     },
     {
      "id": "122-128",
      "name": "122/128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-016-122-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Куртка тепла для дівчинки, розмір 122/128",
+      "price_minor": 250000
+     }
     }
    ]
   },
@@ -3863,7 +4238,7 @@
    "crmId": "",
    "category": "MY5LGK947L9Z3OOB",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Рожевий",
@@ -3877,40 +4252,65 @@
      "name": "18/19",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-017-18-19",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термочеревики H&M, розмір 18/19",
+      "price_minor": 220000
+     }
     },
     {
      "id": "20-21",
      "name": "20/21",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-017-20-21",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термочеревики H&M, розмір 20/21",
+      "price_minor": 220000
+     }
     },
     {
      "id": "22",
      "name": "22",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-017-22",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термочеревики H&M, розмір 22",
+      "price_minor": 220000
+     }
     },
     {
      "id": "23",
      "name": "23",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-017-23",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термочеревики H&M, розмір 23",
+      "price_minor": 220000
+     }
     },
     {
      "id": "24",
      "name": "24",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-017-24",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Термочеревики H&M, розмір 24",
+      "price_minor": 220000
+     }
     }
    ]
   },
@@ -3931,7 +4331,7 @@
    "crmId": "",
    "category": "MY5LGK947L9Z3OOB",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Бежевий",
@@ -3944,24 +4344,39 @@
      "name": "28",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-018-28",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові бежеві, розмір 28",
+      "price_minor": 135000
+     }
     },
     {
      "id": "30",
      "name": "30",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-018-30",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові бежеві, розмір 30",
+      "price_minor": 135000
+     }
     },
     {
      "id": "32",
      "name": "32",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-018-32",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові бежеві, розмір 32",
+      "price_minor": 135000
+     }
     }
    ]
   },
@@ -3982,7 +4397,7 @@
    "crmId": "",
    "category": "MY5LGK947L9Z3OOB",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Коричневий, чорний",
@@ -3996,48 +4411,78 @@
      "name": "17",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-17",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 17",
+      "price_minor": 155000
+     }
     },
     {
      "id": "18",
      "name": "18",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-18",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 18",
+      "price_minor": 155000
+     }
     },
     {
      "id": "19",
      "name": "19",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-19",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 19",
+      "price_minor": 155000
+     }
     },
     {
      "id": "20",
      "name": "20",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-20",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 20",
+      "price_minor": 155000
+     }
     },
     {
      "id": "21",
      "name": "21",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-21",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 21",
+      "price_minor": 155000
+     }
     },
     {
      "id": "22",
      "name": "22",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-019-22",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Угги замшеві, розмір 22",
+      "price_minor": 155000
+     }
     }
    ]
   },
@@ -4058,7 +4503,7 @@
    "crmId": "",
    "category": "MY5LGK947L9Z3OOB",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:40:56.219Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null,
    "color": "Рожевий",
@@ -4071,40 +4516,65 @@
      "name": "23",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-020-23",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові рожеві, розмір 23",
+      "price_minor": 135000
+     }
     },
     {
      "id": "24",
      "name": "24",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-020-24",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові рожеві, розмір 24",
+      "price_minor": 135000
+     }
     },
     {
      "id": "25",
      "name": "25",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-020-25",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові рожеві, розмір 25",
+      "price_minor": 135000
+     }
     },
     {
      "id": "26",
      "name": "26",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-020-26",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові рожеві, розмір 26",
+      "price_minor": 135000
+     }
     },
     {
      "id": "27",
      "name": "27",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-020-27",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Черевики зимові рожеві, розмір 27",
+      "price_minor": 135000
+     }
     }
    ]
   }
