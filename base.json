@@ -11,7 +11,7 @@
    "titleSeparator": "—"
   },
   "orderApiUrl": "https://crm-public.be4huu.workers.dev/api/public/order",
-  "crmUrl": "",
+  "crmUrl": "https://crm.be4huu.workers.dev",
   "reading": {},
   "business": {
    "name": "Happy Kids",
