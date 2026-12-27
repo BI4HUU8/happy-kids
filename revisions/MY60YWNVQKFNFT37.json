@@ -1,0 +1,57 @@
+[
+ {
+  "at": "2026-12-27T15:51:37.396Z",
+  "data": {
+   "slug": "holf-molochnyi-dlia-divchynky",
+   "title": "Гольф молочний для дівчинки",
+   "sku": "HK-027",
+   "price": 650,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Світлий гольф із високим коміром і довгим рукавом.\n\nСпідниця-шорти з фото продається окремо.",
+   "image": "media/holf-molochnyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Молочний",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

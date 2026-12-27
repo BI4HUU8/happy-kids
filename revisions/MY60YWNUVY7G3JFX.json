@@ -1,0 +1,65 @@
+[
+ {
+  "at": "2026-12-27T15:51:37.396Z",
+  "data": {
+   "slug": "pizhama-chervona-v-serdechka",
+   "title": "Піжама червона в сердечка",
+   "sku": "HK-022",
+   "price": 950,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Піжама в класичному стилі: сорочка на ґудзиках із відкладним коміром і штани. Білий кант, дрібні сердечка.",
+   "image": "media/pizhama-chervona-v-sertsechka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNTVFAMCX74",
+   "color": "Червоний",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98-104",
+     "name": "98/104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134-140",
+     "name": "134/140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

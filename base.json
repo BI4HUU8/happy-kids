@@ -4691,6 +4691,739 @@
      }
     }
    ]
+  },
+  {
+   "id": "MY60YWNT5GSXHO80",
+   "slug": "pizhama-h-m-stich",
+   "title": "Піжама H&M «Стіч»",
+   "status": "published",
+   "sku": "HK-021",
+   "price": 750,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "М'яка піжама з принтом «Стіч»: кофта з довгим рукавом і штани.",
+   "image": "media/pizhama-h-m-stich.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNTVFAMCX74",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Рожевий",
+   "brand": "H&M",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNUVY7G3JFX",
+   "slug": "pizhama-chervona-v-serdechka",
+   "title": "Піжама червона в сердечка",
+   "status": "published",
+   "sku": "HK-022",
+   "price": 950,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Піжама в класичному стилі: сорочка на ґудзиках із відкладним коміром і штани. Білий кант, дрібні сердечка.",
+   "image": "media/pizhama-chervona-v-sertsechka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNTVFAMCX74",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Червоний",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98-104",
+     "name": "98/104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134-140",
+     "name": "134/140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNUPCDO6NAF",
+   "slug": "komplekt-pizhama-i-khalat-iz-vedmedykom",
+   "title": "Комплект: піжама й халат із ведмедиком",
+   "status": "published",
+   "sku": "HK-023",
+   "price": 1500,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Бавовняна піжама з ведмедиком і м'який халат із поясом та кишенями. Гарний подарунок.",
+   "image": "media/komplekt-pizhama-i-khalat.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNTVFAMCX74",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Бежевий, коричневий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNVXNWY7AIG",
+   "slug": "spidnytsia-shorty-v-krapochku",
+   "title": "Спідниця-шорти в крапочку",
+   "status": "published",
+   "sku": "HK-024",
+   "price": 850,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Спідниця-шорти в дрібну крапочку.\n\nГольф із фото продається окремо. Чи входить пояс у комплект, уточніть у магазині.",
+   "image": "media/spidnytsia-shorty.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNV0S4LUTHI",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Коричневий",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "6-rokiv",
+     "name": "6 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "10-rokiv",
+     "name": "10 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "12-rokiv",
+     "name": "12 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "14-rokiv",
+     "name": "14 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "16-rokiv",
+     "name": "16 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNVJ9TOA0S0",
+   "slug": "dzhynsy-dlia-khlopchyka",
+   "title": "Джинси для хлопчика",
+   "status": "published",
+   "sku": "HK-025",
+   "price": 1150,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Темно-сині джинси на щодень.\n\nНа фото — разом із сорочкою в клітинку, вона продається окремо.",
+   "image": "media/dzhynsy-dlia-khlopchyka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNV0S4LUTHI",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Синій",
+   "gender": "Для хлопчика",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNVQXG06WY0",
+   "slug": "sorochka-v-klitynku-dlia-khlopchyka",
+   "title": "Сорочка в клітинку для хлопчика",
+   "status": "published",
+   "sku": "HK-026",
+   "price": 790,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Сорочка в клітинку з довгим рукавом і нагрудною кишенею.\n\nДжинси з фото продаються окремо.",
+   "image": "media/sorochka-v-klitynku.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Зелений, білий",
+   "gender": "Для хлопчика",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNVQKFNFT37",
+   "slug": "holf-molochnyi-dlia-divchynky",
+   "title": "Гольф молочний для дівчинки",
+   "status": "published",
+   "sku": "HK-027",
+   "price": 650,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Світлий гольф із високим коміром і довгим рукавом.\n\nСпідниця-шорти з фото продається окремо.",
+   "image": "media/holf-molochnyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Молочний",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNVVKDHVW7D",
+   "slug": "khudi-uteplene-minecraft",
+   "title": "Худі утеплене Minecraft",
+   "status": "published",
+   "sku": "HK-028",
+   "price": 1200,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Утеплене худі з капюшоном, кишенею-кенгуру і принтом Minecraft.",
+   "image": "media/khudi-minecraft.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Сірий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134-140",
+     "name": "134/140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNV6KDH20EZ",
+   "slug": "kostium-uteplenyi-leopardovyi",
+   "title": "Костюм утеплений леопардовий",
+   "status": "published",
+   "sku": "HK-029",
+   "price": 1490,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Утеплений костюм: світшот і штани на манжетах, леопардовий принт.",
+   "image": "media/kostium-uteplenyi-leopardovyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Коричневий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  },
+  {
+   "id": "MY60YWNWDDM7IY07",
+   "slug": "suknia-z-bilym-komirom-i-bantykamy",
+   "title": "Сукня з білим коміром і бантиками",
+   "status": "published",
+   "sku": "HK-030",
+   "price": 1250,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Сукня з довгим рукавом, великим білим коміром і вишитим бантиком. Є два кольори.\n\nПотрібний колір напишіть у примітці до замовлення.",
+   "image": "media/suknia-z-komirtsem-i-bantykamy.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94TWP8Z6VH",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null,
+   "color": "Бежевий, рожевий",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
   }
  ],
  "categories": [
@@ -4764,6 +5497,30 @@
    "created": "2026-12-27T08:36:25.093Z",
    "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
+   "deleted": null
+  },
+  {
+   "id": "MY60YWNTVFAMCX74",
+   "slug": "pizhamy",
+   "title": "Піжами",
+   "status": "published",
+   "description": "Піжами й домашні комплекти для дітей.",
+   "image": "media/pizhama-h-m-stich.webp",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
+   "deleted": null
+  },
+  {
+   "id": "MY60YWNV0S4LUTHI",
+   "slug": "shtany-i-spidnytsi",
+   "title": "Штани й спідниці",
+   "status": "published",
+   "description": "Джинси, штани й спідниці для дітей.",
+   "image": "media/spidnytsia-shorty.webp",
+   "created": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:50:35.224Z",
+   "published": "2026-12-27T15:50:35.224Z",
    "deleted": null
   }
  ],
@@ -4873,6 +5630,18 @@
      "url": "/shop/category/vzuttia",
      "type": "collection",
      "classes": ""
+    },
+    {
+     "label": "Піжами",
+     "url": "/shop/category/pizhamy",
+     "type": "collection",
+     "classes": ""
+    },
+    {
+     "label": "Штани й спідниці",
+     "url": "/shop/category/shtany-i-spidnytsi",
+     "type": "collection",
+     "classes": ""
     }
    ]
   },
@@ -4896,6 +5665,270 @@
   }
  ],
  "media": [
+  {
+   "id": "MY60YA59KY2O09HK",
+   "filename": "suknia-z-komirtsem-i-bantykamy.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/suknia-z-komirtsem-i-bantykamy.webp",
+   "mime": "image/webp",
+   "size": 56244,
+   "width": 610,
+   "height": 763,
+   "original": {
+    "width": 610,
+    "height": 763,
+    "size": 62008
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/suknia-z-komirtsem-i-bantykamy-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 12550
+    }
+   }
+  },
+  {
+   "id": "MY60YA59SSG2XI5Z",
+   "filename": "spidnytsia-shorty.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/spidnytsia-shorty.webp",
+   "mime": "image/webp",
+   "size": 49136,
+   "width": 514,
+   "height": 643,
+   "original": {
+    "width": 514,
+    "height": 643,
+    "size": 53188
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/spidnytsia-shorty-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 8410
+    }
+   }
+  },
+  {
+   "id": "MY60YA5977D0IHVZ",
+   "filename": "sorochka-v-klitynku.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/sorochka-v-klitynku.webp",
+   "mime": "image/webp",
+   "size": 109148,
+   "width": 1167,
+   "height": 1459,
+   "original": {
+    "width": 1167,
+    "height": 1459,
+    "size": 124884
+   },
+   "sizes": {
+    "md": {
+     "src": "media/sorochka-v-klitynku-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 49604
+    },
+    "sm": {
+     "src": "media/sorochka-v-klitynku-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 14430
+    }
+   }
+  },
+  {
+   "id": "MY60YA59ZZA9GMWX",
+   "filename": "pizhama-h-m-stich.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/pizhama-h-m-stich.webp",
+   "mime": "image/webp",
+   "size": 48414,
+   "width": 640,
+   "height": 800,
+   "original": {
+    "width": 640,
+    "height": 800,
+    "size": 53874
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/pizhama-h-m-stich-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 14178
+    }
+   }
+  },
+  {
+   "id": "MY60YA59GJ5A7LCZ",
+   "filename": "pizhama-chervona-v-sertsechka.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/pizhama-chervona-v-sertsechka.webp",
+   "mime": "image/webp",
+   "size": 100058,
+   "width": 1320,
+   "height": 1650,
+   "original": {
+    "width": 1320,
+    "height": 1650,
+    "size": 118184
+   },
+   "sizes": {
+    "md": {
+     "src": "media/pizhama-chervona-v-sertsechka-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 43376
+    },
+    "sm": {
+     "src": "media/pizhama-chervona-v-sertsechka-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 15792
+    }
+   }
+  },
+  {
+   "id": "MY60YA59S5TR02A5",
+   "filename": "kostium-uteplenyi-leopardovyi.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/kostium-uteplenyi-leopardovyi.webp",
+   "mime": "image/webp",
+   "size": 48752,
+   "width": 720,
+   "height": 900,
+   "original": {
+    "width": 720,
+    "height": 900,
+    "size": 55444
+   },
+   "sizes": {
+    "md": {
+     "src": "media/kostium-uteplenyi-leopardovyi-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 37636
+    },
+    "sm": {
+     "src": "media/kostium-uteplenyi-leopardovyi-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 12134
+    }
+   }
+  },
+  {
+   "id": "MY60YA59XXWGK8Y9",
+   "filename": "komplekt-pizhama-i-khalat.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/komplekt-pizhama-i-khalat.webp",
+   "mime": "image/webp",
+   "size": 49974,
+   "width": 640,
+   "height": 800,
+   "original": {
+    "width": 640,
+    "height": 800,
+    "size": 55174
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/komplekt-pizhama-i-khalat-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 13086
+    }
+   }
+  },
+  {
+   "id": "MY60YA59R7U3YJVZ",
+   "filename": "khudi-minecraft.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/khudi-minecraft.webp",
+   "mime": "image/webp",
+   "size": 38934,
+   "width": 617,
+   "height": 771,
+   "original": {
+    "width": 617,
+    "height": 771,
+    "size": 46228
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/khudi-minecraft-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 8798
+    }
+   }
+  },
+  {
+   "id": "MY60YA59BANL48W3",
+   "filename": "holf-molochnyi.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.045Z",
+   "src": "media/holf-molochnyi.webp",
+   "mime": "image/webp",
+   "size": 50930,
+   "width": 583,
+   "height": 729,
+   "original": {
+    "width": 583,
+    "height": 729,
+    "size": 56394
+   },
+   "sizes": {
+    "sm": {
+     "src": "media/holf-molochnyi-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 8484
+    }
+   }
+  },
+  {
+   "id": "MY60YA585ZQU1EUJ",
+   "filename": "dzhynsy-dlia-khlopchyka.webp",
+   "alt": "",
+   "created": "2026-12-27T15:50:06.044Z",
+   "src": "media/dzhynsy-dlia-khlopchyka.webp",
+   "mime": "image/webp",
+   "size": 86292,
+   "width": 983,
+   "height": 1229,
+   "original": {
+    "width": 983,
+    "height": 1229,
+    "size": 97860
+   },
+   "sizes": {
+    "md": {
+     "src": "media/dzhynsy-dlia-khlopchyka-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 47238
+    },
+    "sm": {
+     "src": "media/dzhynsy-dlia-khlopchyka-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 13156
+    }
+   }
+  },
   {
    "id": "MY5N7YFIUKJZYXIZ",
    "filename": "termocherevyky-h-m.webp",

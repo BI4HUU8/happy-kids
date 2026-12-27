@@ -1,0 +1,65 @@
+[
+ {
+  "at": "2026-12-27T15:51:37.396Z",
+  "data": {
+   "slug": "komplekt-pizhama-i-khalat-iz-vedmedykom",
+   "title": "Комплект: піжама й халат із ведмедиком",
+   "sku": "HK-023",
+   "price": 1500,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Бавовняна піжама з ведмедиком і м'який халат із поясом та кишенями. Гарний подарунок.",
+   "image": "media/komplekt-pizhama-i-khalat.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNTVFAMCX74",
+   "color": "Бежевий, коричневий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "at": "2026-12-27T15:51:37.396Z",
+  "data": {
+   "slug": "spidnytsia-shorty-v-krapochku",
+   "title": "Спідниця-шорти в крапочку",
+   "sku": "HK-024",
+   "price": 850,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Спідниця-шорти в дрібну крапочку.\n\nГольф із фото продається окремо. Чи входить пояс у комплект, уточніть у магазині.",
+   "image": "media/spidnytsia-shorty.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNV0S4LUTHI",
+   "color": "Коричневий",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "6-rokiv",
+     "name": "6 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "10-rokiv",
+     "name": "10 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "12-rokiv",
+     "name": "12 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "14-rokiv",
+     "name": "14 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "16-rokiv",
+     "name": "16 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]
