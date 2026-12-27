@@ -21,8 +21,51 @@
    "country": "UA"
   },
   "checkout": {
-   "delivery": [],
-   "payment": []
+   "delivery": [
+    {
+     "id": "np-branch",
+     "type": "np_branch",
+     "label": "Нова Пошта — відділення",
+     "note": "Вартість — за тарифами перевізника",
+     "enabled": true
+    },
+    {
+     "id": "np-postomat",
+     "type": "np_postomat",
+     "label": "Нова Пошта — поштомат",
+     "note": "",
+     "enabled": true
+    },
+    {
+     "id": "np-courier",
+     "type": "np_courier",
+     "label": "Кур'єр Нової Пошти",
+     "note": "Доставка за адресою",
+     "enabled": true
+    },
+    {
+     "id": "pickup",
+     "type": "pickup",
+     "label": "Самовивіз",
+     "note": "Черкаси, бульвар Шевченка, 222",
+     "enabled": true
+    }
+   ],
+   "payment": [
+    {
+     "id": "cod",
+     "label": "Накладений платіж",
+     "note": "Оплата при отриманні, комісія — за тарифами перевізника",
+     "enabled": true
+    },
+    {
+     "id": "card",
+     "label": "Передоплата на карту",
+     "note": "Реквізити надішлемо після підтвердження замовлення",
+     "enabled": true
+    }
+   ],
+   "paymentDefault": "cod"
   },
   "texts": {
    "home": "Головна",
