@@ -139,7 +139,6 @@ h2 { text-align: center; }
 .media img, .media-img { width: 100%; max-width: none; height: 100%; max-height: none; object-fit: cover; }
 .media-img { display: block; }
 .media iframe { display: block; width: 100%; height: 100%; border: 0; }
-.ratio-4x5 { aspect-ratio: 4 / 5; }
 }
 @layer lib {
 .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: var(--fs-base); }
@@ -262,6 +261,9 @@ h2 { text-align: center; }
 .product-options__item input:disabled + span { color: var(--color-muted, inherit); background: linear-gradient(to top right, transparent calc(50% - .5px), var(--color-border) 50%, transparent calc(50% + .5px)); }
 .product-options__note { margin: 8px 0 0; font-size: var(--fs-sm, 14px); font-weight: 600; }
 .product-options__note:empty { display: none; }
+.ratio-auto { aspect-ratio: auto; }
+.ratio-auto img, .ratio-auto .media-img { width: 100%; height: auto; }
+.product-main.ratio-auto img { max-height: 90svh; object-fit: contain; }
 .product-zoom { display: block; cursor: zoom-in; }
 .lightbox { position: fixed; inset: 0; z-index: 1000; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; background: rgb(0 0 0 / .92); color: #fff; }
 .lightbox[hidden] { display: none; }
@@ -496,7 +498,7 @@ lb.querySelector(".lightbox__close").focus();
 <main id="main" class="page-blocks">
 <section class="wrap sec product-detail">
 <nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/verkhnii-odiah/">Верхній одяг</a></li><li><span aria-current="page">Куртка зимова для хлопчика</span></li></ol></nav><p class="product-back"><a class="link" href="../../shop/">← До каталогу</a></p>
-<div class="split"><div class="stack"><figure class="media ratio-4x5 product-main"><a class="media-img product-zoom" href="../../media/kurtka-zymova-khlopchyk.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/kurtka-zymova-khlopchyk-800.webp" alt="Куртка зимова для хлопчика" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
+<div class="split"><div class="stack"><figure class="media ratio-auto product-main"><a class="media-img product-zoom" href="../../media/kurtka-zymova-khlopchyk.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/kurtka-zymova-khlopchyk-800.webp" alt="Куртка зимова для хлопчика" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
 <div class="stack product-info"><h1 class="display d3">Куртка зимова для хлопчика</h1><p class="meta">Артикул: HK-015</p>
 <div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span><span data-price-now>від 2 800 ₴</span></span></div>
 <fieldset class="product-options" data-options data-currency="UAH"><legend>Розмір</legend><div class="product-options__list"><label class="product-options__item"><input type="radio" name="option" value="104" data-crm-id="HK-015-104" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 104" data-price-minor="280000" autocomplete="off"><span>104</span></label><label class="product-options__item"><input type="radio" name="option" value="110" data-crm-id="HK-015-110" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 110" data-price-minor="280000" autocomplete="off"><span>110</span></label><label class="product-options__item"><input type="radio" name="option" value="116" data-crm-id="HK-015-116" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 116" data-price-minor="280000" autocomplete="off"><span>116</span></label><label class="product-options__item"><input type="radio" name="option" value="122" data-crm-id="HK-015-122" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 122" data-price-minor="280000" autocomplete="off"><span>122</span></label><label class="product-options__item"><input type="radio" name="option" value="128" data-crm-id="HK-015-128" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 128" data-price-minor="280000" autocomplete="off"><span>128</span></label><label class="product-options__item"><input type="radio" name="option" value="134" data-crm-id="HK-015-134" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 134" data-price-minor="280000" autocomplete="off"><span>134</span></label><label class="product-options__item"><input type="radio" name="option" value="140" data-crm-id="HK-015-140" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 140" data-price-minor="280000" autocomplete="off"><span>140</span></label><label class="product-options__item"><input type="radio" name="option" value="146" data-crm-id="HK-015-146" data-sku="HK-015" data-title="Куртка зимова для хлопчика, розмір 146" data-price-minor="290000" autocomplete="off"><span>146</span></label></div><p class="product-options__note" data-options-note role="status"></p></fieldset>

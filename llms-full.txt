@@ -8,6 +8,7 @@
 
 ## Сторінки
 
+- [ТЕСТ галерея](https://bi4huu8.github.io/happy-kids/test-halereia/): Дитячий одяг і взуття відомих брендів у Черкасах
 - [Головна](https://bi4huu8.github.io/happy-kids/): Дитячий одяг і взуття відомих брендів у Черкасах
 - [Про нас](https://bi4huu8.github.io/happy-kids/pro-nas/): Happy Kids — магазин дитячого одягу і взуття в Черкасах. Тут є речі відомих брендів для дітей від народження до 10 років: чоловічки й комбінезони, костюми,…
 - [Доставка і оплата](https://bi4huu8.github.io/happy-kids/dostavka-i-oplata/): Сайт тестовий, тож умови нижче — зразок. Справжні умови магазину уточнюйте в Instagram: [happy kids ck](https://www.instagram.com/happy kids ck/). Доставка…

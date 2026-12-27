@@ -139,7 +139,6 @@ h2 { text-align: center; }
 .media img, .media-img { width: 100%; max-width: none; height: 100%; max-height: none; object-fit: cover; }
 .media-img { display: block; }
 .media iframe { display: block; width: 100%; height: 100%; border: 0; }
-.ratio-4x5 { aspect-ratio: 4 / 5; }
 }
 @layer lib {
 .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: var(--fs-base); }
@@ -262,6 +261,9 @@ h2 { text-align: center; }
 .product-options__item input:disabled + span { color: var(--color-muted, inherit); background: linear-gradient(to top right, transparent calc(50% - .5px), var(--color-border) 50%, transparent calc(50% + .5px)); }
 .product-options__note { margin: 8px 0 0; font-size: var(--fs-sm, 14px); font-weight: 600; }
 .product-options__note:empty { display: none; }
+.ratio-auto { aspect-ratio: auto; }
+.ratio-auto img, .ratio-auto .media-img { width: 100%; height: auto; }
+.product-main.ratio-auto img { max-height: 90svh; object-fit: contain; }
 .product-zoom { display: block; cursor: zoom-in; }
 .lightbox { position: fixed; inset: 0; z-index: 1000; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; background: rgb(0 0 0 / .92); color: #fff; }
 .lightbox[hidden] { display: none; }
@@ -496,7 +498,7 @@ lb.querySelector(".lightbox__close").focus();
 <main id="main" class="page-blocks">
 <section class="wrap sec product-detail">
 <nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/kostiumy-i-kofty/">Костюми й кофти</a></li><li><span aria-current="page">Лонгслів вафельний для хлопчика</span></li></ol></nav><p class="product-back"><a class="link" href="../../shop/">← До каталогу</a></p>
-<div class="split"><div class="stack"><figure class="media ratio-4x5 product-main"><a class="media-img product-zoom" href="../../media/longsliv-vafelnyi.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/longsliv-vafelnyi-800.webp" alt="Лонгслів вафельний для хлопчика" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
+<div class="split"><div class="stack"><figure class="media ratio-auto product-main"><a class="media-img product-zoom" href="../../media/longsliv-vafelnyi.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/longsliv-vafelnyi-800.webp" alt="Лонгслів вафельний для хлопчика" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
 <div class="stack product-info"><h1 class="display d3">Лонгслів вафельний для хлопчика</h1><p class="meta">Артикул: HK-008</p>
 <div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>450 ₴</span></div>
 <fieldset class="product-options" data-options data-currency="UAH"><legend>Розмір</legend><div class="product-options__list"><label class="product-options__item"><input type="radio" name="option" value="12–18 міс" data-crm-id="HK-008-12–18-міс" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 12–18 міс" data-price-minor="45000" autocomplete="off"><span>12–18 міс</span></label><label class="product-options__item"><input type="radio" name="option" value="18–24 міс" data-crm-id="HK-008-18–24-міс" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 18–24 міс" data-price-minor="45000" autocomplete="off"><span>18–24 міс</span></label><label class="product-options__item"><input type="radio" name="option" value="2–3 роки" data-crm-id="HK-008-2–3-роки" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 2–3 роки" data-price-minor="45000" autocomplete="off"><span>2–3 роки</span></label><label class="product-options__item"><input type="radio" name="option" value="3–4 роки" data-crm-id="HK-008-3–4-роки" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 3–4 роки" data-price-minor="45000" autocomplete="off"><span>3–4 роки</span></label><label class="product-options__item"><input type="radio" name="option" value="4–5 років" data-crm-id="HK-008-4–5-років" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 4–5 років" data-price-minor="45000" autocomplete="off"><span>4–5 років</span></label><label class="product-options__item"><input type="radio" name="option" value="5–6 років" data-crm-id="HK-008-5–6-років" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 5–6 років" data-price-minor="45000" autocomplete="off"><span>5–6 років</span></label><label class="product-options__item"><input type="radio" name="option" value="6–7 років" data-crm-id="HK-008-6–7-років" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 6–7 років" data-price-minor="45000" autocomplete="off"><span>6–7 років</span></label><label class="product-options__item"><input type="radio" name="option" value="7–8 років" data-crm-id="HK-008-7–8-років" data-sku="HK-008" data-title="Лонгслів вафельний для хлопчика, розмір 7–8 років" data-price-minor="45000" autocomplete="off"><span>7–8 років</span></label></div><p class="product-options__note" data-options-note role="status"></p></fieldset>

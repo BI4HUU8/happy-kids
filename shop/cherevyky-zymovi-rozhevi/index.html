@@ -139,7 +139,6 @@ h2 { text-align: center; }
 .media img, .media-img { width: 100%; max-width: none; height: 100%; max-height: none; object-fit: cover; }
 .media-img { display: block; }
 .media iframe { display: block; width: 100%; height: 100%; border: 0; }
-.ratio-4x5 { aspect-ratio: 4 / 5; }
 }
 @layer lib {
 .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: var(--fs-base); }
@@ -262,6 +261,9 @@ h2 { text-align: center; }
 .product-options__item input:disabled + span { color: var(--color-muted, inherit); background: linear-gradient(to top right, transparent calc(50% - .5px), var(--color-border) 50%, transparent calc(50% + .5px)); }
 .product-options__note { margin: 8px 0 0; font-size: var(--fs-sm, 14px); font-weight: 600; }
 .product-options__note:empty { display: none; }
+.ratio-auto { aspect-ratio: auto; }
+.ratio-auto img, .ratio-auto .media-img { width: 100%; height: auto; }
+.product-main.ratio-auto img { max-height: 90svh; object-fit: contain; }
 .product-zoom { display: block; cursor: zoom-in; }
 .lightbox { position: fixed; inset: 0; z-index: 1000; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; background: rgb(0 0 0 / .92); color: #fff; }
 .lightbox[hidden] { display: none; }
@@ -496,7 +498,7 @@ lb.querySelector(".lightbox__close").focus();
 <main id="main" class="page-blocks">
 <section class="wrap sec product-detail">
 <nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/vzuttia/">Взуття</a></li><li><span aria-current="page">Черевики зимові рожеві</span></li></ol></nav><p class="product-back"><a class="link" href="../../shop/">← До каталогу</a></p>
-<div class="split"><div class="stack"><figure class="media ratio-4x5 product-main"><a class="media-img product-zoom" href="../../media/cherevyky-zymovi-rozhevi.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/cherevyky-zymovi-rozhevi-800.webp" alt="Черевики зимові рожеві" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
+<div class="split"><div class="stack"><figure class="media ratio-auto product-main"><a class="media-img product-zoom" href="../../media/cherevyky-zymovi-rozhevi.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/cherevyky-zymovi-rozhevi-800.webp" alt="Черевики зимові рожеві" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
 <div class="stack product-info"><h1 class="display d3">Черевики зимові рожеві</h1><p class="meta">Артикул: HK-020</p>
 <div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>1 350 ₴</span></div>
 <fieldset class="product-options" data-options data-currency="UAH"><legend>Розмір</legend><div class="product-options__list"><label class="product-options__item"><input type="radio" name="option" value="23" data-crm-id="HK-020-23" data-sku="HK-020" data-title="Черевики зимові рожеві, розмір 23" data-price-minor="135000" autocomplete="off"><span>23</span></label><label class="product-options__item"><input type="radio" name="option" value="24" data-crm-id="HK-020-24" data-sku="HK-020" data-title="Черевики зимові рожеві, розмір 24" data-price-minor="135000" autocomplete="off"><span>24</span></label><label class="product-options__item"><input type="radio" name="option" value="25" data-crm-id="HK-020-25" data-sku="HK-020" data-title="Черевики зимові рожеві, розмір 25" data-price-minor="135000" autocomplete="off"><span>25</span></label><label class="product-options__item"><input type="radio" name="option" value="26" data-crm-id="HK-020-26" data-sku="HK-020" data-title="Черевики зимові рожеві, розмір 26" data-price-minor="135000" autocomplete="off"><span>26</span></label><label class="product-options__item"><input type="radio" name="option" value="27" data-crm-id="HK-020-27" data-sku="HK-020" data-title="Черевики зимові рожеві, розмір 27" data-price-minor="135000" autocomplete="off"><span>27</span></label></div><p class="product-options__note" data-options-note role="status"></p></fieldset>
