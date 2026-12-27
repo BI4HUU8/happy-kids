@@ -1,0 +1,50 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "kombinezon-flisovyi-gap-z-vedmedykamy",
+   "title": "Комбінезон флісовий GAP з ведмедиками",
+   "sku": "HK-002",
+   "price": 1300,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Комбінезон на флісі з капюшоном і кишенею-кенгуру. Можна носити окремо або вдягати під зимовий комбінезон. Гарний подарунок для малюка.",
+   "image": "media/kombinezon-gap-vedmedyky.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK92AD2MP5R1",
+   "color": "Бежевий",
+   "brand": "GAP",
+   "gender": "Унісекс",
+   "age": "Немовлята",
+   "variants": [
+    {
+     "id": "0-3-mis",
+     "name": "0–3 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "3-6-mis",
+     "name": "3–6 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "6-12-mis",
+     "name": "6–12 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

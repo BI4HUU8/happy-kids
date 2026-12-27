@@ -1,0 +1,57 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "suknia-sviatkova-rozheva",
+   "title": "Сукня святкова рожева",
+   "sku": "HK-012",
+   "price": 1350,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Святкова сукня для найменших: ліф із об'ємними трояндами, довгий рукав і пишна спідниця.",
+   "image": "media/suknia-sviatkova-rozheva.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94TWP8Z6VH",
+   "color": "Рожевий",
+   "gender": "Жіноче",
+   "age": "Малюки",
+   "variants": [
+    {
+     "id": "6-9-mis",
+     "name": "6–9 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "9-12-mis",
+     "name": "9–12 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "12-18-mis",
+     "name": "12–18 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "18-24-mis",
+     "name": "18–24 міс",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "kurtka-zymova-dlia-khlopchyka",
+   "title": "Куртка зимова для хлопчика",
+   "sku": "HK-015",
+   "price": 2800,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Зимова стьобана куртка з трьох кольорів, кишені на блискавках.\n\nЧи входить шапка з фото в комплект, уточніть у магазині.",
+   "image": "media/kurtka-zymova-khlopchyk.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94YLQAMSLJ",
+   "color": "Коричневий, сірий",
+   "gender": "Чоловіче",
+   "age": "Діти",
+   "season": "Зима",
+   "variants": [
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "146",
+     "name": "146",
+     "price": 2900,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

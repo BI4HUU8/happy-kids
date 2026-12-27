@@ -1,0 +1,58 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "kostium-gap-uteplenyi",
+   "title": "Костюм GAP утеплений",
+   "sku": "HK-007",
+   "price": 2100,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Утеплений костюм: худі з великим логотипом і кишенею-кенгуру та штани. Оригінал із США.",
+   "image": "media/kostium-gap-uteplenyi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Чорний",
+   "brand": "GAP",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "6-7-rokiv",
+     "name": "6–7 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "8-rokiv",
+     "name": "8 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "10-rokiv",
+     "name": "10 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "12-rokiv",
+     "name": "12 років",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

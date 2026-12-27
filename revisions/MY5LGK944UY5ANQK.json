@@ -1,0 +1,67 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "termocherevyky-h-m",
+   "title": "Термочеревики H&M",
+   "sku": "HK-017",
+   "price": 2200,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Теплі водовідштовхувальні термочеревики зі шнурівкою на фіксаторі.",
+   "image": "media/termocherevyky-hm.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK947L9Z3OOB",
+   "color": "Рожевий",
+   "brand": "H&M",
+   "gender": "Жіноче",
+   "age": "Малюки",
+   "season": "Зима",
+   "variants": [
+    {
+     "id": "18-19",
+     "name": "18/19",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "20-21",
+     "name": "20/21",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "22",
+     "name": "22",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "23",
+     "name": "23",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "24",
+     "name": "24",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

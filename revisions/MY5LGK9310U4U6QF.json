@@ -1,0 +1,23 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "peliushka-flaneleva",
+   "title": "Пелюшка фланелева",
+   "sku": "HK-004",
+   "price": 150,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Тепла фланелева пелюшка. Ціна — за одну штуку.\n\nПринтів багато: ведмедики, машинки, зірочки, однотонні. Бажаний напишіть у примітці до замовлення.",
+   "image": "media/peliushka-flaneleva.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK92AD2MP5R1",
+   "gender": "Унісекс",
+   "age": "Немовлята",
+   "material": "Фланель"
+  }
+ }
+]

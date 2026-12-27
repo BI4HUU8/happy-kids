@@ -1,0 +1,65 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "kostium-na-flisi-minni",
+   "title": "Костюм на флісі «Мінні»",
+   "sku": "HK-005",
+   "price": 1100,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Теплий костюм для дівчинки: світшот і штани на флісі. Великий горох і аплікація з Мінні Маус.",
+   "image": "media/kostium-minnie-flis.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Бежевий",
+   "gender": "Жіноче",
+   "age": "Малюки",
+   "variants": [
+    {
+     "id": "80",
+     "name": "80",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "86",
+     "name": "86",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

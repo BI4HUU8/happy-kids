@@ -1,0 +1,74 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "suknia-velvetova-z-sertsem",
+   "title": "Сукня вельветова з серцем",
+   "sku": "HK-011",
+   "price": 980,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Вельветова сукня з контрастним нагрудником, рюшами й вишитим серцем. На свято й на щодень.",
+   "image": "media/suknia-velvetova-sertse.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94TWP8Z6VH",
+   "color": "Коричневий",
+   "gender": "Жіноче",
+   "age": "Діти",
+   "material": "Вельвет",
+   "variants": [
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

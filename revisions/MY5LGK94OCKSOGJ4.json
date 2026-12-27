@@ -1,0 +1,49 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "suknia-korychneva-z-merezhyvom",
+   "title": "Сукня коричнева з мереживом",
+   "sku": "HK-010",
+   "price": 1520,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Сукня з довгим рукавом, відкладним коміром і мереживною тасьмою на талії. Застібається на ґудзики спереду.",
+   "image": "media/suknia-z-merezhyvom.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94TWP8Z6VH",
+   "color": "Коричневий",
+   "gender": "Жіноче",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

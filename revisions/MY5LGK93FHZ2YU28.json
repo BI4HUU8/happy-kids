@@ -1,0 +1,75 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "romper-flisovyi-joiks",
+   "title": "Ромпер флісовий Joiks",
+   "sku": "HK-003",
+   "price": 895,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Теплий флісовий ромпер на довгій блискавці, з коміром-стійкою. Принт — ведмедики.",
+   "image": "media/romper-flisovyi-joiks.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK92AD2MP5R1",
+   "color": "Коричневий",
+   "brand": "Joiks",
+   "gender": "Унісекс",
+   "age": "Немовлята",
+   "material": "Фліс",
+   "variants": [
+    {
+     "id": "62",
+     "name": "62",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "68",
+     "name": "68",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "74",
+     "name": "74",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "80",
+     "name": "80",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "86",
+     "name": "86",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]

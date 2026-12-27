@@ -1,0 +1,75 @@
+[
+ {
+  "at": "2026-12-27T08:37:14.252Z",
+  "data": {
+   "slug": "uhhy-zamshevi",
+   "title": "Угги замшеві",
+   "sku": "HK-019",
+   "price": 1550,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Дуже теплі угги з натуральної замші, всередині — овчина.\n\nПотрібний колір напишіть у примітці до замовлення.",
+   "image": "media/uhhy-zamshevi.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK947L9Z3OOB",
+   "color": "Коричневий, чорний",
+   "gender": "Унісекс",
+   "age": "Малюки",
+   "season": "Зима",
+   "material": "Натуральна замша, всередині овчина",
+   "variants": [
+    {
+     "id": "17",
+     "name": "17",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "18",
+     "name": "18",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "19",
+     "name": "19",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "20",
+     "name": "20",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "21",
+     "name": "21",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    },
+    {
+     "id": "22",
+     "name": "22",
+     "price": null,
+     "sku": "",
+     "crmId": "",
+     "inStock": true
+    }
+   ]
+  }
+ }
+]
