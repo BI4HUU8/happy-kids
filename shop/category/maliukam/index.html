@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap">
 <style>
-@layer astro.images, reset, base, legacy, lib, blocks, chrome;
+@layer images, reset, base, legacy, lib, blocks, chrome;
 @layer reset {
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
 }
@@ -55,9 +55,9 @@ main { flex: 1; }
 main:focus { outline: none; }
 main, section[id] { scroll-margin-top: 88px; }
 body a { text-decoration: none !important; }
-a:where(:not([class*=emdash]):not([class*=ec-])) { color: currentColor; text-decoration: none; }
+a { color: currentColor; text-decoration: none; }
 p a:not([class]), li a:not([class]) { color: var(--color-brand); }
-:where(:not([class*=emdash]):not([class*=ec-])):focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
 img { display: block; max-width: 100%; height: auto; }
 ul { list-style: none; }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: var(--font-weight-heading); letter-spacing: -.01em; text-wrap: balance; line-height: 1.3; }
@@ -142,6 +142,7 @@ h2 { text-align: center; }
 .topbar--brand { --topbar-bg: var(--color-brand); --topbar-text: color-mix(in srgb, var(--color-on-brand) 82%, transparent); --topbar-strong: var(--color-on-brand); }
 .topbar__inner { width: min(100% - var(--sheet-inset) * 2, var(--wide-width) + 40px); justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 38px; margin-inline: auto; padding-inline: 24px 10px; display: flex; }
 .topbar__group { flex-wrap: wrap; align-items: center; gap: 4px 20px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; }
+.topbar__links { flex: none; gap: 4px 16px; margin-inline-start: auto; }
 .topbar__group li { align-items: center; gap: 6px; min-width: 0; display: flex; }
 .topbar__group svg { opacity: .8; flex: none; width: 15px; height: 15px; }
 .topbar__text span { text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
@@ -150,8 +151,12 @@ h2 { text-align: center; }
 .topbar .topbar__icon { width: 28px; height: 28px; transition: background-color var(--transition-fast), color var(--transition-fast); border-radius: 50%; place-items: center; display: grid; }
 .topbar .topbar__icon:hover { background: var(--topbar-hover); }
 .topbar .topbar__icon svg { opacity: 1; }
+.topbar__links li:has(.topbar__icon)+li:has(.topbar__icon) { margin-inline-start: -12px; }
 @media (width<=760px) {
 .topbar__inner { padding-inline: 16px 8px; }
+}
+@media (width<=420px) {
+.topbar__links { margin-inline: auto; }
 }
 }
 @layer chrome {
@@ -218,90 +223,94 @@ h2 { text-align: center; }
 }
 }
 @layer legacy {
-@layer astro.images {
-:where([data-astro-image]) { height: auto; }
+@layer images {
+:where([data-image]) { height: auto; }
 }
-@layer astro.images {
-:where([data-astro-image=full-width]) { width: 100%; }
+@layer images {
+:where([data-image=full-width]) { width: 100%; }
 }
-@layer astro.images {
-:where([data-astro-image=constrained]) { max-width: 100%; }
+@layer images {
+:where([data-image=constrained]) { max-width: 100%; }
 }
-@layer astro.images {
-[data-astro-image-fit=fill] { object-fit: fill; }
+@layer images {
+[data-image-fit=fill] { object-fit: fill; }
 }
-@layer astro.images {
-[data-astro-image-fit=contain] { object-fit: contain; }
+@layer images {
+[data-image-fit=contain] { object-fit: contain; }
 }
-@layer astro.images {
-[data-astro-image-fit=cover] { object-fit: cover; }
+@layer images {
+[data-image-fit=cover] { object-fit: cover; }
 }
-@layer astro.images {
-[data-astro-image-fit=scale-down] { object-fit: scale-down; }
+@layer images {
+[data-image-fit=scale-down] { object-fit: scale-down; }
 }
-@layer astro.images {
-[data-astro-image-pos=top] { object-position: top; }
+@layer images {
+[data-image-pos=top] { object-position: top; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom] { object-position: bottom; }
+@layer images {
+[data-image-pos=bottom] { object-position: bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=left] { object-position: left; }
+@layer images {
+[data-image-pos=left] { object-position: left; }
 }
-@layer astro.images {
-[data-astro-image-pos=right] { object-position: right; }
+@layer images {
+[data-image-pos=right] { object-position: right; }
 }
-@layer astro.images {
-[data-astro-image-pos=center] { object-position: center; }
+@layer images {
+[data-image-pos=center] { object-position: center; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-left] { object-position: top left; }
+@layer images {
+[data-image-pos=top-left] { object-position: top left; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-right] { object-position: top right; }
+@layer images {
+[data-image-pos=top-right] { object-position: top right; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-center] { object-position: top center; }
+@layer images {
+[data-image-pos=top-center] { object-position: top center; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-left] { object-position: bottom left; }
+@layer images {
+[data-image-pos=bottom-left] { object-position: bottom left; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-right] { object-position: bottom right; }
+@layer images {
+[data-image-pos=bottom-right] { object-position: bottom right; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-center] { object-position: bottom center; }
+@layer images {
+[data-image-pos=bottom-center] { object-position: bottom center; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-top] { object-position: left top; }
+@layer images {
+[data-image-pos=left-top] { object-position: left top; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-bottom] { object-position: left bottom; }
+@layer images {
+[data-image-pos=left-bottom] { object-position: left bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-center] { object-position: left center; }
+@layer images {
+[data-image-pos=left-center] { object-position: left center; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-top] { object-position: right top; }
+@layer images {
+[data-image-pos=right-top] { object-position: right top; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-bottom] { object-position: right bottom; }
+@layer images {
+[data-image-pos=right-bottom] { object-position: right bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-center] { object-position: right center; }
+@layer images {
+[data-image-pos=right-center] { object-position: right center; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-top] { object-position: center top; }
+@layer images {
+[data-image-pos=center-top] { object-position: center top; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-bottom] { object-position: center bottom; }
+@layer images {
+[data-image-pos=center-bottom] { object-position: center bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-left] { object-position: center left; }
+@layer images {
+[data-image-pos=center-left] { object-position: center left; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-right] { object-position: center right; }
+@layer images {
+[data-image-pos=center-right] { object-position: center right; }
 }
+}
+@layer legacy {
+.categories__empty { color: var(--color-muted); }
+.categories__empty a { text-underline-offset: 3px; margin-inline-start: 6px; text-decoration: underline; }
 }
 @layer legacy {
 .page-header { padding-block-start: clamp(56px, 7vw, 104px); }
@@ -494,7 +503,7 @@ document.addEventListener("keydown", (e) => { const g = e.key === "Escape" && gr
 <div class="nav__panel" id="nav-panel" hidden><a href="../../../">Головна</a><a href="../../../shop/">Каталог</a><a href="../../../pro-nas/">Про нас</a><a href="../../../dostavka-i-oplata/">Доставка і оплата</a><a href="../../../contact/">Контакти</a></div>
 </nav></header>
 <main id="main" class="page-blocks">
-<section class="wrap sec page-header"><nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../../">Головна</a></li><li><a href="../../../shop/">Каталог</a></li><li><span aria-current="page">Малюкам</span></li></ol></nav><header class="head"><h1 class="display d2">Малюкам</h1><p class="lead">Чоловічки, комбінезони й пелюшки для найменших.</p></header></section><section class="sec"><div class="wrap"><form class="shop-filter" data-shop-filter="" aria-label="Фільтри" hidden=""><details class="shop-filter__group"><summary>Колір</summary><div class="shop-filter__list"><label><input type="checkbox" name="color" value="Бежевий" autocomplete="off"><span>Бежевий</span></label><label><input type="checkbox" name="color" value="Коричневий" autocomplete="off"><span>Коричневий</span></label><label><input type="checkbox" name="color" value="Рожевий" autocomplete="off"><span>Рожевий</span></label><label><input type="checkbox" name="color" value="Фуксія" autocomplete="off"><span>Фуксія</span></label></div></details><details class="shop-filter__group"><summary>Для кого</summary><div class="shop-filter__list"><label><input type="checkbox" name="gender" value="Для дівчинки" autocomplete="off"><span>Для дівчинки</span></label><label><input type="checkbox" name="gender" value="Унісекс" autocomplete="off"><span>Унісекс</span></label></div></details><details class="shop-filter__group"><summary>Розмір</summary><div class="shop-filter__list"><label><input type="checkbox" name="variants" value="56" autocomplete="off"><span>56</span></label><label><input type="checkbox" name="variants" value="62" autocomplete="off"><span>62</span></label><label><input type="checkbox" name="variants" value="68" autocomplete="off"><span>68</span></label><label><input type="checkbox" name="variants" value="74" autocomplete="off"><span>74</span></label><label><input type="checkbox" name="variants" value="80" autocomplete="off"><span>80</span></label><label><input type="checkbox" name="variants" value="86" autocomplete="off"><span>86</span></label><label><input type="checkbox" name="variants" value="92" autocomplete="off"><span>92</span></label><label><input type="checkbox" name="variants" value="0–3 міс" autocomplete="off"><span>0–3 міс</span></label><label><input type="checkbox" name="variants" value="3–6 міс" autocomplete="off"><span>3–6 міс</span></label><label><input type="checkbox" name="variants" value="6–12 міс" autocomplete="off"><span>6–12 міс</span></label></div></details><select class="shop-filter__sort" data-filter-sort="" aria-label="Сортування" autocomplete="off"><option value="">Звичайний порядок</option><option value="cheap">Спочатку дешевші</option><option value="dear">Спочатку дорожчі</option></select><p class="shop-filter__foot" data-filter-foot="" hidden=""><span data-filter-found="" role="status"></span><button class="shop-filter__reset" type="button" data-filter-reset="">Скинути фільтри</button></p></form><ul class="grid grid--tiles" role="list" style="--cols: 4"><li class="shop-item" data-price="490" data-fv="{&quot;color&quot;:[&quot;Коричневий&quot;,&quot;Рожевий&quot;,&quot;Фуксія&quot;],&quot;gender&quot;:[&quot;Для дівчинки&quot;],&quot;variants&quot;:[&quot;56&quot;,&quot;62&quot;,&quot;68&quot;,&quot;74&quot;,&quot;80&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/cholovichok-bavovnianyi-next/" tabindex="-1" aria-hidden="true"><img src="../../../media/cholovichok-next.webp" alt="Чоловічок бавовняний Next" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="1215" height="1519" srcset="../../../media/cholovichok-next-300.webp 240w, ../../../media/cholovichok-next-800.webp 640w, ../../../media/cholovichok-next.webp 1215w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/cholovichok-bavovnianyi-next/">Чоловічок бавовняний Next</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>490&nbsp;₴</span></div><p class="card__options">56, 62, 68, 74, 80</p><a class="btn btn--sm" href="../../../shop/cholovichok-bavovnianyi-next/" aria-label="Обрати розмір: Чоловічок бавовняний Next">Обрати розмір</a></div></article></li><li class="shop-item" data-price="1300" data-fv="{&quot;color&quot;:[&quot;Бежевий&quot;],&quot;gender&quot;:[&quot;Унісекс&quot;],&quot;variants&quot;:[&quot;0–3 міс&quot;,&quot;3–6 міс&quot;,&quot;6–12 міс&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/" tabindex="-1" aria-hidden="true"><img src="../../../media/kombinezon-gap-vedmedyky.webp" alt="Комбінезон флісовий GAP з ведмедиками" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="640" height="800" srcset="../../../media/kombinezon-gap-vedmedyky-300.webp 240w, ../../../media/kombinezon-gap-vedmedyky.webp 640w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/">Комбінезон флісовий GAP з ведмедиками</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>1&nbsp;300&nbsp;₴</span></div><p class="card__options">0–3 міс, 3–6 міс, 6–12 міс</p><a class="btn btn--sm" href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/" aria-label="Обрати розмір: Комбінезон флісовий GAP з ведмедиками">Обрати розмір</a></div></article></li><li class="shop-item" data-price="895" data-fv="{&quot;color&quot;:[&quot;Коричневий&quot;],&quot;gender&quot;:[&quot;Унісекс&quot;],&quot;variants&quot;:[&quot;62&quot;,&quot;68&quot;,&quot;74&quot;,&quot;80&quot;,&quot;86&quot;,&quot;92&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/romper-flisovyi-joiks/" tabindex="-1" aria-hidden="true"><img src="../../../media/romper-flisovyi-joiks.webp" alt="Ромпер флісовий Joiks" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="1290" height="1613" srcset="../../../media/romper-flisovyi-joiks-300.webp 240w, ../../../media/romper-flisovyi-joiks-800.webp 640w, ../../../media/romper-flisovyi-joiks.webp 1290w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/romper-flisovyi-joiks/">Ромпер флісовий Joiks</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>895&nbsp;₴</span></div><p class="card__options">62, 68, 74, 80, 86, 92</p><a class="btn btn--sm" href="../../../shop/romper-flisovyi-joiks/" aria-label="Обрати розмір: Ромпер флісовий Joiks">Обрати розмір</a></div></article></li><li class="shop-item" data-price="150" data-fv="{&quot;gender&quot;:[&quot;Унісекс&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/peliushka-flaneleva/" tabindex="-1" aria-hidden="true"><img src="../../../media/peliushka-flaneleva.webp" alt="Пелюшка фланелева" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="1215" height="1519" srcset="../../../media/peliushka-flaneleva-300.webp 240w, ../../../media/peliushka-flaneleva-800.webp 640w, ../../../media/peliushka-flaneleva.webp 1215w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/peliushka-flaneleva/">Пелюшка фланелева</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>150&nbsp;₴</span></div><button class="btn btn--sm" type="button" data-add-to-cart="" data-product-slug="peliushka-flaneleva" data-product-id="MY5LGK9310U4U6QF" data-product-crm-id="HK-004" data-product-currency="UAH" data-product-sku="HK-004" data-product-title="Пелюшка фланелева" data-product-price-minor="15000" data-product-image="../../../media/peliushka-flaneleva-300.webp" aria-label="Додати в кошик: Пелюшка фланелева">Додати в кошик</button></div></article></li></ul><p class="categories__empty shop-filter__none" data-filter-none="" hidden="">За цими фільтрами товарів немає.</p></div></section>
+<section class="wrap sec page-header"><nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../../">Головна</a></li><li><a href="../../../shop/">Каталог</a></li><li><span aria-current="page">Малюкам</span></li></ol></nav><header class="head"><h1 class="display d2">Малюкам</h1><p class="lead">Чоловічки, комбінезони й пелюшки для найменших.</p></header></section><section class="sec"><div class="wrap"><form class="shop-filter" data-shop-filter="" aria-label="Фільтри" hidden=""><details class="shop-filter__group"><summary>Колір</summary><div class="shop-filter__list"><label><input type="checkbox" name="color" value="Бежевий" autocomplete="off"><span>Бежевий</span></label><label><input type="checkbox" name="color" value="Коричневий" autocomplete="off"><span>Коричневий</span></label><label><input type="checkbox" name="color" value="Рожевий" autocomplete="off"><span>Рожевий</span></label><label><input type="checkbox" name="color" value="Фуксія" autocomplete="off"><span>Фуксія</span></label></div></details><details class="shop-filter__group"><summary>Для кого</summary><div class="shop-filter__list"><label><input type="checkbox" name="gender" value="Для дівчинки" autocomplete="off"><span>Для дівчинки</span></label><label><input type="checkbox" name="gender" value="Унісекс" autocomplete="off"><span>Унісекс</span></label></div></details><details class="shop-filter__group"><summary>Розмір</summary><div class="shop-filter__list"><label><input type="checkbox" name="variants" value="56" autocomplete="off"><span>56</span></label><label><input type="checkbox" name="variants" value="62" autocomplete="off"><span>62</span></label><label><input type="checkbox" name="variants" value="68" autocomplete="off"><span>68</span></label><label><input type="checkbox" name="variants" value="74" autocomplete="off"><span>74</span></label><label><input type="checkbox" name="variants" value="80" autocomplete="off"><span>80</span></label><label><input type="checkbox" name="variants" value="86" autocomplete="off"><span>86</span></label><label><input type="checkbox" name="variants" value="92" autocomplete="off"><span>92</span></label><label><input type="checkbox" name="variants" value="0–3 міс" autocomplete="off"><span>0–3 міс</span></label><label><input type="checkbox" name="variants" value="3–6 міс" autocomplete="off"><span>3–6 міс</span></label><label><input type="checkbox" name="variants" value="6–12 міс" autocomplete="off"><span>6–12 міс</span></label></div></details><select class="shop-filter__sort" data-filter-sort="" aria-label="Сортування" autocomplete="off"><option value="">Звичайний порядок</option><option value="cheap">Спочатку дешевші</option><option value="dear">Спочатку дорожчі</option></select><p class="shop-filter__foot" data-filter-foot="" hidden=""><span data-filter-found="" role="status"></span><button class="shop-filter__reset" type="button" data-filter-reset="">Скинути фільтри</button></p></form><ul class="grid grid--tiles" role="list" style="--cols: 4"><li class="shop-item" data-price="490" data-fv="{&quot;color&quot;:[&quot;Коричневий&quot;,&quot;Рожевий&quot;,&quot;Фуксія&quot;],&quot;gender&quot;:[&quot;Для дівчинки&quot;],&quot;variants&quot;:[&quot;56&quot;,&quot;62&quot;,&quot;68&quot;,&quot;74&quot;,&quot;80&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/cholovichok-bavovnianyi-next/" tabindex="-1" aria-hidden="true"><img src="../../../media/cholovichok-next.webp" alt="Чоловічок бавовняний Next" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="1215" height="1519" srcset="../../../media/cholovichok-next-300.webp 240w, ../../../media/cholovichok-next-800.webp 640w, ../../../media/cholovichok-next.webp 1215w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/cholovichok-bavovnianyi-next/">Чоловічок бавовняний Next</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>490&nbsp;₴</span></div><p class="card__options">56, 62, 68, 74, 80</p><a class="btn btn--sm" href="../../../shop/cholovichok-bavovnianyi-next/" aria-label="Обрати розмір: Чоловічок бавовняний Next">Обрати розмір</a></div></article></li><li class="shop-item" data-price="1300" data-fv="{&quot;color&quot;:[&quot;Бежевий&quot;],&quot;gender&quot;:[&quot;Унісекс&quot;],&quot;variants&quot;:[&quot;0–3 міс&quot;,&quot;3–6 міс&quot;,&quot;6–12 міс&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/" tabindex="-1" aria-hidden="true"><img src="../../../media/kombinezon-gap-vedmedyky.webp" alt="Комбінезон флісовий GAP з ведмедиками" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="640" height="800" srcset="../../../media/kombinezon-gap-vedmedyky-300.webp 240w, ../../../media/kombinezon-gap-vedmedyky.webp 640w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/">Комбінезон флісовий GAP з ведмедиками</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>1&nbsp;300&nbsp;₴</span></div><p class="card__options">0–3 міс, 3–6 міс, 6–12 міс</p><a class="btn btn--sm" href="../../../shop/kombinezon-flisovyi-gap-z-vedmedykamy/" aria-label="Обрати розмір: Комбінезон флісовий GAP з ведмедиками">Обрати розмір</a></div></article></li><li class="shop-item" data-price="895" data-fv="{&quot;color&quot;:[&quot;Коричневий&quot;],&quot;gender&quot;:[&quot;Унісекс&quot;],&quot;variants&quot;:[&quot;62&quot;,&quot;68&quot;,&quot;74&quot;,&quot;80&quot;,&quot;86&quot;,&quot;92&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/romper-flisovyi-joiks/" tabindex="-1" aria-hidden="true"><img src="../../../media/romper-flisovyi-joiks.webp" alt="Ромпер флісовий Joiks" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="1290" height="1613" srcset="../../../media/romper-flisovyi-joiks-300.webp 240w, ../../../media/romper-flisovyi-joiks-800.webp 640w, ../../../media/romper-flisovyi-joiks.webp 1290w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/romper-flisovyi-joiks/">Ромпер флісовий Joiks</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>895&nbsp;₴</span></div><p class="card__options">62, 68, 74, 80, 86, 92</p><a class="btn btn--sm" href="../../../shop/romper-flisovyi-joiks/" aria-label="Обрати розмір: Ромпер флісовий Joiks">Обрати розмір</a></div></article></li><li class="shop-item" data-price="150" data-fv="{&quot;gender&quot;:[&quot;Унісекс&quot;]}"><article><a class="media zoom ratio-auto" href="../../../shop/peliushka-flaneleva/" tabindex="-1" aria-hidden="true"><img src="../../../media/peliushka-flaneleva.webp" alt="Пелюшка фланелева" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="1215" height="1519" srcset="../../../media/peliushka-flaneleva-300.webp 240w, ../../../media/peliushka-flaneleva-800.webp 640w, ../../../media/peliushka-flaneleva.webp 1215w" sizes="auto, (max-width: 640px) 100vw, 50vw"></a><div class="stack"><h3 class="title"><a href="../../../shop/peliushka-flaneleva/">Пелюшка фланелева</a></h3><div class="price"><span class="strong"><span class="visually-hidden">Ціна: </span>150&nbsp;₴</span></div><button class="btn btn--sm" type="button" data-add-to-cart="" data-product-slug="peliushka-flaneleva" data-product-id="MY5LGK9310U4U6QF" data-product-crm-id="HK-004" data-product-currency="UAH" data-product-sku="HK-004" data-product-title="Пелюшка фланелева" data-product-price-minor="15000" data-product-image="../../../media/peliushka-flaneleva-300.webp" aria-label="Додати в кошик: Пелюшка фланелева">Додати в кошик</button></div></article></li></ul><p class="categories__empty shop-filter__none" data-filter-none="" hidden="">За цими фільтрами товарів немає.</p></div></section>
 
 </main>
 <footer class="site-footer "><div class="wrap">

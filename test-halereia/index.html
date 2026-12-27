@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap">
 <style>
-@layer astro.images, reset, base, legacy, lib, blocks, chrome;
+@layer images, reset, base, legacy, lib, blocks, chrome;
 @layer reset {
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
 }
@@ -55,9 +55,9 @@ main { flex: 1; }
 main:focus { outline: none; }
 main, section[id] { scroll-margin-top: 88px; }
 body a { text-decoration: none !important; }
-a:where(:not([class*=emdash]):not([class*=ec-])) { color: currentColor; text-decoration: none; }
+a { color: currentColor; text-decoration: none; }
 p a:not([class]), li a:not([class]) { color: var(--color-brand); }
-:where(:not([class*=emdash]):not([class*=ec-])):focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
 img { display: block; max-width: 100%; height: auto; }
 ul { list-style: none; }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: var(--font-weight-heading); letter-spacing: -.01em; text-wrap: balance; line-height: 1.3; }
@@ -113,6 +113,7 @@ h2 { text-align: center; }
 .topbar--brand { --topbar-bg: var(--color-brand); --topbar-text: color-mix(in srgb, var(--color-on-brand) 82%, transparent); --topbar-strong: var(--color-on-brand); }
 .topbar__inner { width: min(100% - var(--sheet-inset) * 2, var(--wide-width) + 40px); justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 38px; margin-inline: auto; padding-inline: 24px 10px; display: flex; }
 .topbar__group { flex-wrap: wrap; align-items: center; gap: 4px 20px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; }
+.topbar__links { flex: none; gap: 4px 16px; margin-inline-start: auto; }
 .topbar__group li { align-items: center; gap: 6px; min-width: 0; display: flex; }
 .topbar__group svg { opacity: .8; flex: none; width: 15px; height: 15px; }
 .topbar__text span { text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
@@ -121,8 +122,12 @@ h2 { text-align: center; }
 .topbar .topbar__icon { width: 28px; height: 28px; transition: background-color var(--transition-fast), color var(--transition-fast); border-radius: 50%; place-items: center; display: grid; }
 .topbar .topbar__icon:hover { background: var(--topbar-hover); }
 .topbar .topbar__icon svg { opacity: 1; }
+.topbar__links li:has(.topbar__icon)+li:has(.topbar__icon) { margin-inline-start: -12px; }
 @media (width<=760px) {
 .topbar__inner { padding-inline: 16px 8px; }
+}
+@media (width<=420px) {
+.topbar__links { margin-inline: auto; }
 }
 }
 @layer chrome {
@@ -189,89 +194,89 @@ h2 { text-align: center; }
 }
 }
 @layer legacy {
-@layer astro.images {
-:where([data-astro-image]) { height: auto; }
+@layer images {
+:where([data-image]) { height: auto; }
 }
-@layer astro.images {
-:where([data-astro-image=full-width]) { width: 100%; }
+@layer images {
+:where([data-image=full-width]) { width: 100%; }
 }
-@layer astro.images {
-:where([data-astro-image=constrained]) { max-width: 100%; }
+@layer images {
+:where([data-image=constrained]) { max-width: 100%; }
 }
-@layer astro.images {
-[data-astro-image-fit=fill] { object-fit: fill; }
+@layer images {
+[data-image-fit=fill] { object-fit: fill; }
 }
-@layer astro.images {
-[data-astro-image-fit=contain] { object-fit: contain; }
+@layer images {
+[data-image-fit=contain] { object-fit: contain; }
 }
-@layer astro.images {
-[data-astro-image-fit=cover] { object-fit: cover; }
+@layer images {
+[data-image-fit=cover] { object-fit: cover; }
 }
-@layer astro.images {
-[data-astro-image-fit=scale-down] { object-fit: scale-down; }
+@layer images {
+[data-image-fit=scale-down] { object-fit: scale-down; }
 }
-@layer astro.images {
-[data-astro-image-pos=top] { object-position: top; }
+@layer images {
+[data-image-pos=top] { object-position: top; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom] { object-position: bottom; }
+@layer images {
+[data-image-pos=bottom] { object-position: bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=left] { object-position: left; }
+@layer images {
+[data-image-pos=left] { object-position: left; }
 }
-@layer astro.images {
-[data-astro-image-pos=right] { object-position: right; }
+@layer images {
+[data-image-pos=right] { object-position: right; }
 }
-@layer astro.images {
-[data-astro-image-pos=center] { object-position: center; }
+@layer images {
+[data-image-pos=center] { object-position: center; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-left] { object-position: top left; }
+@layer images {
+[data-image-pos=top-left] { object-position: top left; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-right] { object-position: top right; }
+@layer images {
+[data-image-pos=top-right] { object-position: top right; }
 }
-@layer astro.images {
-[data-astro-image-pos=top-center] { object-position: top center; }
+@layer images {
+[data-image-pos=top-center] { object-position: top center; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-left] { object-position: bottom left; }
+@layer images {
+[data-image-pos=bottom-left] { object-position: bottom left; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-right] { object-position: bottom right; }
+@layer images {
+[data-image-pos=bottom-right] { object-position: bottom right; }
 }
-@layer astro.images {
-[data-astro-image-pos=bottom-center] { object-position: bottom center; }
+@layer images {
+[data-image-pos=bottom-center] { object-position: bottom center; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-top] { object-position: left top; }
+@layer images {
+[data-image-pos=left-top] { object-position: left top; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-bottom] { object-position: left bottom; }
+@layer images {
+[data-image-pos=left-bottom] { object-position: left bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=left-center] { object-position: left center; }
+@layer images {
+[data-image-pos=left-center] { object-position: left center; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-top] { object-position: right top; }
+@layer images {
+[data-image-pos=right-top] { object-position: right top; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-bottom] { object-position: right bottom; }
+@layer images {
+[data-image-pos=right-bottom] { object-position: right bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=right-center] { object-position: right center; }
+@layer images {
+[data-image-pos=right-center] { object-position: right center; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-top] { object-position: center top; }
+@layer images {
+[data-image-pos=center-top] { object-position: center top; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-bottom] { object-position: center bottom; }
+@layer images {
+[data-image-pos=center-bottom] { object-position: center bottom; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-left] { object-position: center left; }
+@layer images {
+[data-image-pos=center-left] { object-position: center left; }
 }
-@layer astro.images {
-[data-astro-image-pos=center-right] { object-position: center right; }
+@layer images {
+[data-image-pos=center-right] { object-position: center right; }
 }
 }
 @layer chrome {
@@ -371,7 +376,7 @@ S.update();
 </nav></header>
 <main id="main" class="page-blocks">
 <h1 class="visually-hidden">ТЕСТ галерея</h1>
-<section class="wrap sec"><ul class="grid grid--sized" role="list" style="--min: 240px"><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/termocherevyky-h-m.webp" alt="" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="640" height="1136" srcset="../media/termocherevyky-h-m-300.webp 169w, ../media/termocherevyky-h-m-800.webp 451w, ../media/termocherevyky-h-m.webp 640w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/banner-golovna.webp" alt="Рожева святкова сукня, зимова куртка й рожеві зимові черевики" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="2100" height="900" srcset="../media/banner-golovna-300.webp 300w, ../media/banner-golovna-800.webp 800w, ../media/banner-golovna.webp 2100w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/uhhy-zamshevi.webp" alt="" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="1217" height="1521" srcset="../media/uhhy-zamshevi-300.webp 240w, ../media/uhhy-zamshevi-800.webp 640w, ../media/uhhy-zamshevi.webp 1217w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/suknia-velvetova-sertse.webp" alt="" loading="lazy" decoding="async" data-astro-image="constrained" data-astro-image-fit="cover" data-astro-image-pos="center" width="720" height="900" srcset="../media/suknia-velvetova-sertse-300.webp 240w, ../media/suknia-velvetova-sertse-800.webp 640w, ../media/suknia-velvetova-sertse.webp 720w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li></ul></section>
+<section class="wrap sec"><ul class="grid grid--sized" role="list" style="--min: 240px"><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/termocherevyky-h-m.webp" alt="" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="640" height="1136" srcset="../media/termocherevyky-h-m-300.webp 169w, ../media/termocherevyky-h-m-800.webp 451w, ../media/termocherevyky-h-m.webp 640w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/banner-golovna.webp" alt="Рожева святкова сукня, зимова куртка й рожеві зимові черевики" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="2100" height="900" srcset="../media/banner-golovna-300.webp 300w, ../media/banner-golovna-800.webp 800w, ../media/banner-golovna.webp 2100w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/uhhy-zamshevi.webp" alt="" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="1217" height="1521" srcset="../media/uhhy-zamshevi-300.webp 240w, ../media/uhhy-zamshevi-800.webp 640w, ../media/uhhy-zamshevi.webp 1217w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li><li><figure class="media settle ratio-auto"><div class="media-img"><img src="../media/suknia-velvetova-sertse.webp" alt="" loading="lazy" decoding="async" data-image="constrained" data-image-fit="cover" data-image-pos="center" width="720" height="900" srcset="../media/suknia-velvetova-sertse-300.webp 240w, ../media/suknia-velvetova-sertse-800.webp 640w, ../media/suknia-velvetova-sertse.webp 720w" sizes="auto, (max-width: 640px) 100vw, 50vw"></div></figure></li></ul></section>
 
 </main>
 <footer class="site-footer "><div class="wrap">

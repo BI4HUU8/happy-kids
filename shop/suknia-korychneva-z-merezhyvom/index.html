@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap">
 <style>
-@layer astro.images, reset, base, legacy, lib, blocks, chrome;
+@layer images, reset, base, legacy, lib, blocks, chrome;
 @layer reset {
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
 }
@@ -58,9 +58,9 @@ main { flex: 1; }
 main:focus { outline: none; }
 main, section[id] { scroll-margin-top: 88px; }
 body a { text-decoration: none !important; }
-a:where(:not([class*=emdash]):not([class*=ec-])) { color: currentColor; text-decoration: none; }
+a { color: currentColor; text-decoration: none; }
 p a:not([class]), li a:not([class]) { color: var(--color-brand); }
-:where(:not([class*=emdash]):not([class*=ec-])):focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
 img { display: block; max-width: 100%; height: auto; }
 ul { list-style: none; }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: var(--font-weight-heading); letter-spacing: -.01em; text-wrap: balance; line-height: 1.3; }
@@ -153,6 +153,7 @@ h2 { text-align: center; }
 .topbar--brand { --topbar-bg: var(--color-brand); --topbar-text: color-mix(in srgb, var(--color-on-brand) 82%, transparent); --topbar-strong: var(--color-on-brand); }
 .topbar__inner { width: min(100% - var(--sheet-inset) * 2, var(--wide-width) + 40px); justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 38px; margin-inline: auto; padding-inline: 24px 10px; display: flex; }
 .topbar__group { flex-wrap: wrap; align-items: center; gap: 4px 20px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; }
+.topbar__links { flex: none; gap: 4px 16px; margin-inline-start: auto; }
 .topbar__group li { align-items: center; gap: 6px; min-width: 0; display: flex; }
 .topbar__group svg { opacity: .8; flex: none; width: 15px; height: 15px; }
 .topbar__text span { text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
@@ -161,8 +162,12 @@ h2 { text-align: center; }
 .topbar .topbar__icon { width: 28px; height: 28px; transition: background-color var(--transition-fast), color var(--transition-fast); border-radius: 50%; place-items: center; display: grid; }
 .topbar .topbar__icon:hover { background: var(--topbar-hover); }
 .topbar .topbar__icon svg { opacity: 1; }
+.topbar__links li:has(.topbar__icon)+li:has(.topbar__icon) { margin-inline-start: -12px; }
 @media (width<=760px) {
 .topbar__inner { padding-inline: 16px 8px; }
+}
+@media (width<=420px) {
+.topbar__links { margin-inline: auto; }
 }
 }
 @layer chrome {
