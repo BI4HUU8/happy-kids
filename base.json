@@ -3,7 +3,7 @@
  "site": {
   "title": "Happy Kids",
   "tagline": "Дитячий одяг і взуття відомих брендів у Черкасах",
-  "url": "",
+  "url": "https://bi4huu8.github.io/happy-kids",
   "social": {},
   "seo": {
    "titleSeparator": "—"
@@ -2458,9 +2458,9 @@
    "id": "START-ABOUT",
    "slug": "pro-nas",
    "title": "Про нас",
-   "status": "draft",
-   "updated": "2026-12-27T08:38:19.000Z",
-   "published": null,
+   "status": "published",
+   "updated": "2026-12-27T08:39:25.422Z",
+   "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
     {
@@ -2480,9 +2480,9 @@
    "id": "START-DELIVERY",
    "slug": "dostavka-i-oplata",
    "title": "Доставка і оплата",
-   "status": "draft",
-   "updated": "2026-12-27T08:38:19.000Z",
-   "published": null,
+   "status": "published",
+   "updated": "2026-12-27T08:39:25.422Z",
+   "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
     {
@@ -2502,9 +2502,9 @@
    "id": "START-CONTACT",
    "slug": "contact",
    "title": "Контакти",
-   "status": "draft",
-   "updated": "2026-12-27T08:38:19.000Z",
-   "published": null,
+   "status": "published",
+   "updated": "2026-12-27T08:39:25.422Z",
+   "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
     {
@@ -2534,9 +2534,9 @@
    "id": "START-PRIVACY",
    "slug": "privacy",
    "title": "Політика конфіденційності",
-   "status": "draft",
-   "updated": "2026-12-27T08:38:19.000Z",
-   "published": null,
+   "status": "published",
+   "updated": "2026-12-27T08:39:25.422Z",
+   "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
     {
@@ -2644,9 +2644,9 @@
    "id": "START-SIZES",
    "slug": "yak-obraty-rozmir",
    "title": "Як обрати розмір",
-   "status": "draft",
-   "updated": "2026-12-27T08:38:19.000Z",
-   "published": null,
+   "status": "published",
+   "updated": "2026-12-27T08:39:25.422Z",
+   "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
     {
@@ -4068,7 +4068,7 @@
    "image": null,
    "updated": "2026-12-27T08:29:33.122Z",
    "published": "2026-12-27T08:29:33.122Z",
-   "deleted": null,
+   "deleted": "2026-12-27T08:39:27.339Z",
    "size_chart": "Розмір | Груди, см | Талія, см | Стегна, см\nS | 84–88 | 66–70 | 92–96\nM | 88–92 | 70–74 | 96–100\nL | 92–96 | 74–78 | 100–104"
   },
   {
@@ -4244,7 +4244,20 @@
   {
    "name": "footer_support",
    "label": "Контакти",
-   "items": []
+   "items": [
+    {
+     "label": "Про нас",
+     "url": "/pro-nas",
+     "type": "page",
+     "classes": ""
+    },
+    {
+     "label": "Контакти",
+     "url": "/contact",
+     "type": "page",
+     "classes": ""
+    }
+   ]
   }
  ],
  "media": [
