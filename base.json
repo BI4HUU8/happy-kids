@@ -4,14 +4,22 @@
   "title": "Happy Kids",
   "tagline": "Дитячий одяг і взуття відомих брендів у Черкасах",
   "url": "https://bi4huu8.github.io/happy-kids",
-  "social": {},
+  "social": {
+   "instagram": "https://www.instagram.com/happy_kids_ck/"
+  },
   "seo": {
    "titleSeparator": "—"
   },
-  "orderApiUrl": "",
+  "orderApiUrl": "https://crm-public.be4huu.workers.dev/api/public/order",
   "crmUrl": "",
   "reading": {},
-  "business": {},
+  "business": {
+   "name": "Happy Kids",
+   "street": "бульвар Шевченка, 222",
+   "city": "Черкаси",
+   "postal": "18001",
+   "country": "UA"
+  },
   "checkout": {
    "delivery": [],
    "payment": []
