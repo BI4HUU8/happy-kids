@@ -7,6 +7,7 @@
 <meta name="description" content="Комбінезон на флісі з капюшоном і кишенею-кенгуру. Можна носити окремо або вдягати під зимовий комбінезон. Гарний подарунок для малюка.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <script>try{var t=localStorage.getItem("site-theme");if(t==="light"||t==="dark")document.documentElement.classList.add(t)}catch(e){}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://bi4huu8.github.io/happy-kids/shop/kombinezon-flisovyi-gap-z-vedmedykamy/">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Happy Kids">
@@ -153,7 +154,6 @@ h2 { text-align: center; }
 .topbar--brand { --topbar-bg: var(--color-brand); --topbar-text: color-mix(in srgb, var(--color-on-brand) 82%, transparent); --topbar-strong: var(--color-on-brand); }
 .topbar__inner { width: min(100% - var(--sheet-inset) * 2, var(--wide-width) + 40px); justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 38px; margin-inline: auto; padding-inline: 24px 10px; display: flex; }
 .topbar__group { flex-wrap: wrap; align-items: center; gap: 4px 20px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; }
-.topbar__group--links { flex: none; gap: 4px 16px; margin-inline-start: auto; }
 .topbar__group li { align-items: center; gap: 6px; min-width: 0; display: flex; }
 .topbar__group svg { opacity: .8; flex: none; width: 15px; height: 15px; }
 .topbar__text span { text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
@@ -162,12 +162,8 @@ h2 { text-align: center; }
 .topbar .topbar__icon { width: 28px; height: 28px; transition: background-color var(--transition-fast), color var(--transition-fast); border-radius: 50%; place-items: center; display: grid; }
 .topbar .topbar__icon:hover { background: var(--topbar-hover); }
 .topbar .topbar__icon svg { opacity: 1; }
-.topbar__group--links li:has(.topbar__icon)+li:has(.topbar__icon) { margin-inline-start: -12px; }
 @media (width<=760px) {
 .topbar__inner { padding-inline: 16px 8px; }
-}
-@media (width<=420px) {
-.topbar__group--links { margin-inline: auto; }
 }
 }
 @layer chrome {
@@ -371,7 +367,7 @@ let it = c.find((x) => S.same(x, { slug: d.productSlug, variant: d.productVarian
 if (it) it.qty = Math.min(S.max, it.qty + 1);
 else {
 const card = b.closest("article");
-c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: 1, url: card ? (card.querySelector("a[href]") || {}).href : location.href, ...(d.productVariant ? { variant: d.productVariant } : {}) });
+c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: 1, ...(d.productImage ? { img: new URL(d.productImage, location.href).href } : {}), url: card ? (card.querySelector("a[href]") || {}).href : location.href, ...(d.productVariant ? { variant: d.productVariant } : {}) });
 }
 it.big = "productBig" in d; // не вміщується в поштомат
 S.save(c);
@@ -492,7 +488,7 @@ lb.querySelector(".lightbox__close").focus();
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти до вмісту</a>
-<div class="topbar topbar--brand "><div class="topbar__inner"><ul class="topbar__group topbar__group--info" role="list"><li class="topbar__text"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Тестовий магазин: замовлення не виконуються</span></li></ul><ul class="topbar__group topbar__group--links" role="list"><li><a class="topbar__icon" href="https://www.instagram.com/happy_kids_ck/" aria-label="Instagram" target="_blank" rel="noopener"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></li></ul></div></div><header class="site-header "><nav class="nav" aria-label="Головне меню">
+<div class="topbar topbar--brand "><div class="topbar__inner"><ul class="topbar__group topbar__info" role="list"><li class="topbar__text"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Тестовий магазин: замовлення не виконуються</span></li></ul><ul class="topbar__group topbar__links" role="list"><li><a class="topbar__icon" href="https://www.instagram.com/happy_kids_ck/" aria-label="Instagram" target="_blank" rel="noopener"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></li></ul></div></div><header class="site-header "><nav class="nav" aria-label="Головне меню">
 <a class="nav__logo" href="../../">Happy Kids</a>
 <div class="nav__links"><a href="../../">Головна</a><a href="../../shop/">Каталог</a><a href="../../pro-nas/">Про нас</a><a href="../../dostavka-i-oplata/">Доставка і оплата</a><a href="../../contact/">Контакти</a></div>
 <div class="nav__actions"><a class="nav__cart" href="../../cart/" aria-label="Кошик"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.5L22 7H6"/></svg><span class="nav__cart-count" data-cart-count hidden>0</span></a><button class="nav__menu-btn" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Меню"><span class="nav__menu-open"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="nav__menu-close"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span></button></div>
@@ -505,7 +501,7 @@ lb.querySelector(".lightbox__close").focus();
 <div class="stack product-info"><h1 class="display d3">Комбінезон флісовий GAP з ведмедиками</h1><p class="meta">Артикул: HK-002</p>
 <div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>1 300 ₴</span></div>
 <fieldset class="product-options" data-options data-currency="UAH"><legend>Розмір</legend><div class="product-options__list"><label class="product-options__item"><input type="radio" name="option" value="0–3 міс" data-crm-id="HK-002-0–3-міс" data-sku="HK-002" data-title="Комбінезон флісовий GAP з ведмедиками, розмір 0–3 міс" data-price-minor="130000" autocomplete="off"><span>0–3 міс</span></label><label class="product-options__item"><input type="radio" name="option" value="3–6 міс" data-crm-id="HK-002-3–6-міс" data-sku="HK-002" data-title="Комбінезон флісовий GAP з ведмедиками, розмір 3–6 міс" data-price-minor="130000" autocomplete="off"><span>3–6 міс</span></label><label class="product-options__item"><input type="radio" name="option" value="6–12 міс" data-crm-id="HK-002-6–12-міс" data-sku="HK-002" data-title="Комбінезон флісовий GAP з ведмедиками, розмір 6–12 міс" data-price-minor="130000" autocomplete="off"><span>6–12 міс</span></label></div><p class="product-options__note" data-options-note role="status"></p></fieldset>
-<div class="row"><button class="btn btn--lg" type="button" data-add-to-cart data-product-slug="kombinezon-flisovyi-gap-z-vedmedykamy" data-product-id="MY5LGK92TCCRT7JW" data-product-crm-id="" data-product-currency="UAH" data-product-sku="HK-002" data-product-title="Комбінезон флісовий GAP з ведмедиками" data-product-price-minor="130000" data-product-options aria-label="Додати в кошик: Комбінезон флісовий GAP з ведмедиками">Додати в кошик</button></div>
+<div class="row"><button class="btn btn--lg" type="button" data-add-to-cart data-product-slug="kombinezon-flisovyi-gap-z-vedmedykamy" data-product-id="MY5LGK92TCCRT7JW" data-product-crm-id="" data-product-currency="UAH" data-product-sku="HK-002" data-product-title="Комбінезон флісовий GAP з ведмедиками" data-product-price-minor="130000" data-product-options data-product-image="../../media/kombinezon-gap-vedmedyky-300.webp" aria-label="Додати в кошик: Комбінезон флісовий GAP з ведмедиками">Додати в кошик</button></div>
 <div class="prose"><p>Комбінезон на флісі з капюшоном і кишенею-кенгуру. Можна носити окремо або вдягати під зимовий комбінезон. Гарний подарунок для малюка.</p></div><dl class="product-specs"><div><dt>Колір</dt><dd>Бежевий</dd></div><div><dt>Бренд</dt><dd>GAP</dd></div><div><dt>Для кого</dt><dd>Унісекс</dd></div><div><dt>Вік</dt><dd>Немовлята</dd></div><div><dt>Категорія</dt><dd>Малюкам</dd></div></dl></div></div></section>
 </main>
 <footer class="site-footer "><div class="wrap">
