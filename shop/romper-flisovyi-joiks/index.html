@@ -264,7 +264,9 @@ h2 { text-align: center; }
 .product-options__note:empty { display: none; }
 .ratio-auto { aspect-ratio: auto; }
 .ratio-auto img, .ratio-auto .media-img { width: 100%; height: auto; }
-.product-main.ratio-auto img { max-height: 90svh; object-fit: contain; }
+.product-main.ratio-auto { width: fit-content; max-width: 100%; margin-inline: auto; }
+.product-main.ratio-auto .media-img { width: auto; }
+.product-main.ratio-auto img { width: auto; max-width: 100%; max-height: 90svh; }
 .product-zoom { display: block; cursor: zoom-in; }
 .lightbox { position: fixed; inset: 0; z-index: 1000; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; background: rgb(0 0 0 / .92); color: #fff; }
 .lightbox[hidden] { display: none; }
