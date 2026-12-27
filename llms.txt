@@ -23,6 +23,8 @@
 - [Сукні](https://bi4huu8.github.io/happy-kids/shop/category/sukni/): Сукні на свято й на щодень.
 - [Верхній одяг](https://bi4huu8.github.io/happy-kids/shop/category/verkhnii-odiah/): Зимові куртки, комбінезони й комплекти.
 - [Взуття](https://bi4huu8.github.io/happy-kids/shop/category/vzuttia/): Зимові черевики, термочеревики й угги.
+- [Піжами](https://bi4huu8.github.io/happy-kids/shop/category/pizhamy/): Піжами й домашні комплекти для дітей.
+- [Штани й спідниці](https://bi4huu8.github.io/happy-kids/shop/category/shtany-i-spidnytsi/): Джинси, штани й спідниці для дітей.
 
 ## Товари
 
@@ -46,3 +48,13 @@
 - [Черевики зимові бежеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-bezhevi/): 1 350 ₴, в наявності
 - [Угги замшеві](https://bi4huu8.github.io/happy-kids/shop/uhhy-zamshevi/): 1 550 ₴, в наявності
 - [Черевики зимові рожеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-rozhevi/): 1 350 ₴, в наявності
+- [Піжама H&M «Стіч»](https://bi4huu8.github.io/happy-kids/shop/pizhama-h-m-stich/): 750 ₴, в наявності, H&M
+- [Піжама червона в сердечка](https://bi4huu8.github.io/happy-kids/shop/pizhama-chervona-v-serdechka/): 950 ₴, в наявності
+- [Комплект: піжама й халат із ведмедиком](https://bi4huu8.github.io/happy-kids/shop/komplekt-pizhama-i-khalat-iz-vedmedykom/): 1 500 ₴, в наявності
+- [Спідниця-шорти в крапочку](https://bi4huu8.github.io/happy-kids/shop/spidnytsia-shorty-v-krapochku/): 850 ₴, в наявності
+- [Джинси для хлопчика](https://bi4huu8.github.io/happy-kids/shop/dzhynsy-dlia-khlopchyka/): 1 150 ₴, в наявності
+- [Сорочка в клітинку для хлопчика](https://bi4huu8.github.io/happy-kids/shop/sorochka-v-klitynku-dlia-khlopchyka/): 790 ₴, в наявності
+- [Гольф молочний для дівчинки](https://bi4huu8.github.io/happy-kids/shop/holf-molochnyi-dlia-divchynky/): 650 ₴, в наявності
+- [Худі утеплене Minecraft](https://bi4huu8.github.io/happy-kids/shop/khudi-uteplene-minecraft/): 1 200 ₴, в наявності
+- [Костюм утеплений леопардовий](https://bi4huu8.github.io/happy-kids/shop/kostium-uteplenyi-leopardovyi/): 1 490 ₴, в наявності
+- [Сукня з білим коміром і бантиками](https://bi4huu8.github.io/happy-kids/shop/suknia-z-bilym-komirom-i-bantykamy/): 1 250 ₴, в наявності
