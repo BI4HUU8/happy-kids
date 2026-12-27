@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-12-27T15:52:12.421Z",
+  "data": {
+   "slug": "khudi-uteplene-minecraft",
+   "title": "Худі утеплене Minecraft",
+   "sku": "HK-028",
+   "price": 1200,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Утеплене худі з капюшоном, кишенею-кенгуру і принтом Minecraft.",
+   "image": "media/khudi-minecraft.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Сірий",
+   "gender": "Унісекс",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "110-116",
+     "name": "110/116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-028-110-116",
+     "inStock": true
+    },
+    {
+     "id": "122-128",
+     "name": "122/128",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-028-122-128",
+     "inStock": true
+    },
+    {
+     "id": "134-140",
+     "name": "134/140",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-028-134-140",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T15:51:37.396Z",
   "data": {
    "slug": "khudi-uteplene-minecraft",

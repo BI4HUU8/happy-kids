@@ -1,5 +1,101 @@
 [
  {
+  "at": "2026-12-27T15:52:12.421Z",
+  "data": {
+   "slug": "dzhynsy-dlia-khlopchyka",
+   "title": "Джинси для хлопчика",
+   "sku": "HK-025",
+   "price": 1150,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Темно-сині джинси на щодень.\n\nНа фото — разом із сорочкою в клітинку, вона продається окремо.",
+   "image": "media/dzhynsy-dlia-khlopchyka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY60YWNV0S4LUTHI",
+   "color": "Синій",
+   "gender": "Для хлопчика",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-92",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-98",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-104",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-110",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-116",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-122",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-128",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-134",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-025-140",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T15:51:37.396Z",
   "data": {
    "slug": "dzhynsy-dlia-khlopchyka",

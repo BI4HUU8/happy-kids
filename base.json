@@ -4709,7 +4709,7 @@
    "crmId": "",
    "category": "MY60YWNTVFAMCX74",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Рожевий",
@@ -4722,72 +4722,117 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 92",
+      "price_minor": 75000
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 98",
+      "price_minor": 75000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 104",
+      "price_minor": 75000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 110",
+      "price_minor": 75000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 116",
+      "price_minor": 75000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 122",
+      "price_minor": 75000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 128",
+      "price_minor": 75000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 134",
+      "price_minor": 75000
+     }
     },
     {
      "id": "140",
      "name": "140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-021-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама H&M «Стіч», розмір 140",
+      "price_minor": 75000
+     }
     }
    ]
   },
@@ -4808,7 +4853,7 @@
    "crmId": "",
    "category": "MY60YWNTVFAMCX74",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Червоний",
@@ -4820,40 +4865,65 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-022-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама червона в сердечка, розмір 92",
+      "price_minor": 95000
+     }
     },
     {
      "id": "98-104",
      "name": "98/104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-022-98-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама червона в сердечка, розмір 98/104",
+      "price_minor": 95000
+     }
     },
     {
      "id": "110-116",
      "name": "110/116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-022-110-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама червона в сердечка, розмір 110/116",
+      "price_minor": 95000
+     }
     },
     {
      "id": "122-128",
      "name": "122/128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-022-122-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама червона в сердечка, розмір 122/128",
+      "price_minor": 95000
+     }
     },
     {
      "id": "134-140",
      "name": "134/140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-022-134-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Піжама червона в сердечка, розмір 134/140",
+      "price_minor": 95000
+     }
     }
    ]
   },
@@ -4874,7 +4944,7 @@
    "crmId": "",
    "category": "MY60YWNTVFAMCX74",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Бежевий, коричневий",
@@ -4886,40 +4956,65 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-023-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект: піжама й халат із ведмедиком, розмір 92",
+      "price_minor": 150000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-023-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект: піжама й халат із ведмедиком, розмір 104",
+      "price_minor": 150000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-023-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект: піжама й халат із ведмедиком, розмір 110",
+      "price_minor": 150000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-023-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект: піжама й халат із ведмедиком, розмір 116",
+      "price_minor": 150000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-023-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Комплект: піжама й халат із ведмедиком, розмір 122",
+      "price_minor": 150000
+     }
     }
    ]
   },
@@ -4940,7 +5035,7 @@
    "crmId": "",
    "category": "MY60YWNV0S4LUTHI",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Коричневий",
@@ -4952,40 +5047,65 @@
      "name": "6 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-024-6-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Спідниця-шорти в крапочку, розмір 6 років",
+      "price_minor": 85000
+     }
     },
     {
      "id": "10-rokiv",
      "name": "10 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-024-10-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Спідниця-шорти в крапочку, розмір 10 років",
+      "price_minor": 85000
+     }
     },
     {
      "id": "12-rokiv",
      "name": "12 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-024-12-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Спідниця-шорти в крапочку, розмір 12 років",
+      "price_minor": 85000
+     }
     },
     {
      "id": "14-rokiv",
      "name": "14 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-024-14-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Спідниця-шорти в крапочку, розмір 14 років",
+      "price_minor": 85000
+     }
     },
     {
      "id": "16-rokiv",
      "name": "16 років",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-024-16-років",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Спідниця-шорти в крапочку, розмір 16 років",
+      "price_minor": 85000
+     }
     }
    ]
   },
@@ -5006,7 +5126,7 @@
    "crmId": "",
    "category": "MY60YWNV0S4LUTHI",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Синій",
@@ -5018,72 +5138,117 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 92",
+      "price_minor": 115000
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 98",
+      "price_minor": 115000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 104",
+      "price_minor": 115000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 110",
+      "price_minor": 115000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 116",
+      "price_minor": 115000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 122",
+      "price_minor": 115000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 128",
+      "price_minor": 115000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 134",
+      "price_minor": 115000
+     }
     },
     {
      "id": "140",
      "name": "140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-025-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Джинси для хлопчика, розмір 140",
+      "price_minor": 115000
+     }
     }
    ]
   },
@@ -5104,7 +5269,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Зелений, білий",
@@ -5116,72 +5281,117 @@
      "name": "92",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-92",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 92",
+      "price_minor": 79000
+     }
     },
     {
      "id": "98",
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 98",
+      "price_minor": 79000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 104",
+      "price_minor": 79000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 110",
+      "price_minor": 79000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 116",
+      "price_minor": 79000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 122",
+      "price_minor": 79000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 128",
+      "price_minor": 79000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 134",
+      "price_minor": 79000
+     }
     },
     {
      "id": "140",
      "name": "140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-026-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сорочка в клітинку для хлопчика, розмір 140",
+      "price_minor": 79000
+     }
     }
    ]
   },
@@ -5202,7 +5412,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Молочний",
@@ -5214,32 +5424,52 @@
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-027-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Гольф молочний для дівчинки, розмір 116",
+      "price_minor": 65000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-027-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Гольф молочний для дівчинки, розмір 122",
+      "price_minor": 65000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-027-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Гольф молочний для дівчинки, розмір 128",
+      "price_minor": 65000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-027-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Гольф молочний для дівчинки, розмір 134",
+      "price_minor": 65000
+     }
     }
    ]
   },
@@ -5260,7 +5490,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Сірий",
@@ -5272,24 +5502,39 @@
      "name": "110/116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-028-110-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Худі утеплене Minecraft, розмір 110/116",
+      "price_minor": 120000
+     }
     },
     {
      "id": "122-128",
      "name": "122/128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-028-122-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Худі утеплене Minecraft, розмір 122/128",
+      "price_minor": 120000
+     }
     },
     {
      "id": "134-140",
      "name": "134/140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-028-134-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Худі утеплене Minecraft, розмір 134/140",
+      "price_minor": 120000
+     }
     }
    ]
   },
@@ -5310,7 +5555,7 @@
    "crmId": "",
    "category": "MY5LGK93TZZ1Q1XC",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Коричневий",
@@ -5322,48 +5567,78 @@
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 110",
+      "price_minor": 149000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 116",
+      "price_minor": 149000
+     }
     },
     {
      "id": "122",
      "name": "122",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-122",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 122",
+      "price_minor": 149000
+     }
     },
     {
      "id": "128",
      "name": "128",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-128",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 128",
+      "price_minor": 149000
+     }
     },
     {
      "id": "134",
      "name": "134",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-134",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 134",
+      "price_minor": 149000
+     }
     },
     {
      "id": "140",
      "name": "140",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-029-140",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Костюм утеплений леопардовий, розмір 140",
+      "price_minor": 149000
+     }
     }
    ]
   },
@@ -5384,7 +5659,7 @@
    "crmId": "",
    "category": "MY5LGK94TWP8Z6VH",
    "created": "2026-12-27T15:50:35.224Z",
-   "updated": "2026-12-27T15:50:35.224Z",
+   "updated": "2026-12-27T15:52:12.419Z",
    "published": "2026-12-27T15:50:35.224Z",
    "deleted": null,
    "color": "Бежевий, рожевий",
@@ -5396,32 +5671,52 @@
      "name": "98",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-030-98",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня з білим коміром і бантиками, розмір 98",
+      "price_minor": 125000
+     }
     },
     {
      "id": "104",
      "name": "104",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-030-104",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня з білим коміром і бантиками, розмір 104",
+      "price_minor": 125000
+     }
     },
     {
      "id": "110",
      "name": "110",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-030-110",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня з білим коміром і бантиками, розмір 110",
+      "price_minor": 125000
+     }
     },
     {
      "id": "116",
      "name": "116",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "HK-030-116",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "Сукня з білим коміром і бантиками, розмір 116",
+      "price_minor": 125000
+     }
     }
    ]
   }

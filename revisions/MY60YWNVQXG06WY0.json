@@ -1,5 +1,101 @@
 [
  {
+  "at": "2026-12-27T15:52:12.421Z",
+  "data": {
+   "slug": "sorochka-v-klitynku-dlia-khlopchyka",
+   "title": "Сорочка в клітинку для хлопчика",
+   "sku": "HK-026",
+   "price": 790,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Сорочка в клітинку з довгим рукавом і нагрудною кишенею.\n\nДжинси з фото продаються окремо.",
+   "image": "media/sorochka-v-klitynku.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK93TZZ1Q1XC",
+   "color": "Зелений, білий",
+   "gender": "Для хлопчика",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "92",
+     "name": "92",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-92",
+     "inStock": true
+    },
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-98",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-104",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-110",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-116",
+     "inStock": true
+    },
+    {
+     "id": "122",
+     "name": "122",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-122",
+     "inStock": true
+    },
+    {
+     "id": "128",
+     "name": "128",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-128",
+     "inStock": true
+    },
+    {
+     "id": "134",
+     "name": "134",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-134",
+     "inStock": true
+    },
+    {
+     "id": "140",
+     "name": "140",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-026-140",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T15:51:37.396Z",
   "data": {
    "slug": "sorochka-v-klitynku-dlia-khlopchyka",

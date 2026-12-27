@@ -1,5 +1,61 @@
 [
  {
+  "at": "2026-12-27T15:52:12.421Z",
+  "data": {
+   "slug": "suknia-z-bilym-komirom-i-bantykamy",
+   "title": "Сукня з білим коміром і бантиками",
+   "sku": "HK-030",
+   "price": 1250,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Сукня з довгим рукавом, великим білим коміром і вишитим бантиком. Є два кольори.\n\nПотрібний колір напишіть у примітці до замовлення.",
+   "image": "media/suknia-z-komirtsem-i-bantykamy.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY5LGK94TWP8Z6VH",
+   "color": "Бежевий, рожевий",
+   "gender": "Для дівчинки",
+   "age": "Діти",
+   "variants": [
+    {
+     "id": "98",
+     "name": "98",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-030-98",
+     "inStock": true
+    },
+    {
+     "id": "104",
+     "name": "104",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-030-104",
+     "inStock": true
+    },
+    {
+     "id": "110",
+     "name": "110",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-030-110",
+     "inStock": true
+    },
+    {
+     "id": "116",
+     "name": "116",
+     "price": null,
+     "sku": "",
+     "crmId": "HK-030-116",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "синхронізація з CRM"
+ },
+ {
   "at": "2026-12-27T15:51:37.396Z",
   "data": {
    "slug": "suknia-z-bilym-komirom-i-bantykamy",
