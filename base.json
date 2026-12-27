@@ -2413,20 +2413,23 @@
    "slug": "home",
    "title": "Головна",
    "status": "published",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:29:33.122Z",
    "deleted": null,
    "blocks": [
     {
      "_type": "marketing_hero",
      "_key": "hero",
-     "summary": "Happy Kids",
+     "summary": "Дитячий одяг і взуття відомих брендів",
      "values": {
-      "headline": "Happy Kids",
-      "subheadline": "Дитячий одяг і взуття відомих брендів у Черкасах",
+      "headline": "Дитячий одяг і взуття відомих брендів",
+      "subheadline": "Від народження до 10 років. Магазин у Черкасах: бульвар Шевченка, 222.",
       "primary_cta_label": "До каталогу",
       "primary_cta_url": "/shop",
-      "centered": true
+      "centered": false,
+      "secondary_cta_label": "Ми в Instagram",
+      "secondary_cta_url": "https://www.instagram.com/happy_kids_ck/",
+      "image": "media/kurtka-zymova-khlopchyk.webp"
      }
     },
     {
@@ -2441,9 +2444,9 @@
     {
      "_type": "shop_products",
      "_key": "products",
-     "summary": "Товари",
+     "summary": "Усі товари",
      "values": {
-      "headline": "Товари",
+      "headline": "Усі товари",
       "subheadline": "",
       "category_slug": "",
       "limit": 24
@@ -2456,7 +2459,7 @@
    "slug": "pro-nas",
    "title": "Про нас",
    "status": "draft",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": null,
    "deleted": null,
    "blocks": [
@@ -2467,7 +2470,7 @@
      "values": {
       "headline": "Про нас",
       "body": {
-       "pt": "Розкажіть, що ви продаєте, для кого й чому вам можна довіряти.\n\n- Скільки років працюєте\n- Звідки товар\n- Які гарантії даєте"
+       "pt": "Happy Kids — магазин дитячого одягу і взуття в Черкасах. Тут є речі відомих брендів для дітей від народження до 10 років: чоловічки й комбінезони, костюми, сукні, куртки, зимове взуття.\n\nПриходьте на примірку: **бульвар Шевченка, 222, Черкаси**.\n\nНовинки зʼявляються в Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/).\n\n## Про цей сайт\n\nЦе тестова версія магазину: 20 товарів, фото й ціни взято з Instagram Happy Kids. Замовлення з цього сайту не виконуються, а наявність і ціни можуть відрізнятися."
       }
      }
     }
@@ -2478,7 +2481,7 @@
    "slug": "dostavka-i-oplata",
    "title": "Доставка і оплата",
    "status": "draft",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": null,
    "deleted": null,
    "blocks": [
@@ -2489,7 +2492,7 @@
      "values": {
       "headline": "Доставка і оплата",
       "body": {
-       "pt": "## Доставка\n\nПерелічіть способи доставки, терміни й вартість.\n\n## Оплата\n\nПерелічіть способи оплати.\n\n## Повернення\n\nОпишіть, як повернути або обміняти товар."
+       "pt": "Сайт тестовий, тож умови нижче — зразок. Справжні умови магазину уточнюйте в Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/).\n\n## Доставка\n\n- Нова Пошта: відділення, поштомат або курʼєр — за тарифами перевізника\n- Самовивіз: Черкаси, бульвар Шевченка, 222\n\n## Оплата\n\n- Накладений платіж — під час отримання\n- Передоплата на карту — реквізити надсилаємо після підтвердження замовлення\n\n## Обмін і повернення\n\nУмови обміну й повернення магазин повідомляє під час підтвердження замовлення."
       }
      }
     }
@@ -2500,7 +2503,7 @@
    "slug": "contact",
    "title": "Контакти",
    "status": "draft",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": null,
    "deleted": null,
    "blocks": [
@@ -2510,7 +2513,7 @@
      "summary": "Контакти",
      "values": {
       "headline": "Контакти",
-      "subheadline": "",
+      "subheadline": "Черкаси, бульвар Шевченка, 222",
       "centered": true
      }
     },
@@ -2521,7 +2524,7 @@
      "values": {
       "headline": "Як з нами звʼязатися",
       "body": {
-       "pt": "- Телефон:\n- Email:\n- Адреса:\n- Години роботи:"
+       "pt": "- Адреса: бульвар Шевченка, 222, Черкаси, 18001\n- Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/)"
       }
      }
     }
@@ -2532,7 +2535,7 @@
    "slug": "privacy",
    "title": "Політика конфіденційності",
    "status": "draft",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": null,
    "deleted": null,
    "blocks": [
@@ -2543,7 +2546,7 @@
      "values": {
       "headline": "Політика конфіденційності",
       "body": {
-       "pt": "Поясніть покупцям, які персональні дані ви отримуєте і навіщо. Опублікуйте цю сторінку до того, як почнете приймати замовлення: кошик посилається на неї в згоді на обробку даних.\n\n## Хто відповідає за ваші дані\n\nВкажіть володільця даних і контакт для запитів.\n\n## Які дані ми отримуємо\n\n- імʼя, телефон та email, вказані в замовленні;\n- місто й адреса доставки;\n- товари, сума, спосіб доставки й оплати.\n\n## Кому ми передаємо дані\n\nПерелічіть служби доставки та сервіси, якими користуєтеся.\n\n## Скільки ми їх зберігаємо\n\nВкажіть строк і як попросити видалити дані."
+       "pt": "Це тестовий магазин. Замовлення з нього не виконуються, тому не вказуйте справжніх даних, якщо не хочете їх передавати.\n\n## Хто відповідає за ваші дані\n\nДані з форм цього сайту отримує розробник сайту. Запити щодо даних: [business.website.ua@gmail.com](mailto:business.website.ua@gmail.com).\n\n## Які дані ми отримуємо\n\n- імʼя, прізвище, телефон та email, вказані в замовленні;\n- місто й адреса доставки;\n- товари, сума, спосіб доставки й оплати.\n\n## Навіщо\n\nЛише щоб перевірити, як працює оформлення замовлення. Для реклами дані не використовуємо.\n\n## Кому ми передаємо дані\n\nДані зберігаються в нашій CRM на серверах Cloudflare. Пошук міст і відділень у кошику йде через довідник Нової Пошти.\n\n## Ваші права\n\nВи можете попросити показати, виправити або видалити свої дані — напишіть на адресу вище."
       }
      }
     }
@@ -2580,7 +2583,7 @@
    "slug": "cart",
    "title": "Ваш кошик",
    "status": "published",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:29:33.122Z",
    "deleted": null,
    "blocks": [
@@ -2595,7 +2598,7 @@
       "each_label": "за шт.",
       "remove_label": "Видалити",
       "total_label": "Разом:",
-      "payment_note": "Онлайн-оплати немає. Після відправки замовлення ми зв'яжемося з вами для підтвердження.",
+      "payment_note": "Це тестовий магазин: замовлення не виконуються. Онлайн-оплати немає.",
       "form_heading": "Контактні дані",
       "name_label": "Ім'я",
       "email_label": "Email",
@@ -2604,7 +2607,7 @@
       "consent_text": "Я погоджуюся на обробку моїх персональних даних для виконання замовлення.",
       "consent_link_label": "Політика конфіденційності",
       "submit_label": "Надіслати замовлення",
-      "success_message": "Замовлення прийнято! Ми зв'яжемося з вами найближчим часом.",
+      "success_message": "Тестове замовлення прийнято. Воно не виконується.",
       "reference_label": "Номер замовлення:",
       "price_changed_message": "Ціни змінилися. Перевірте оновлену суму та надішліть замовлення ще раз.",
       "error_message": "Не вдалося надіслати замовлення. Спробуйте ще раз."
@@ -2642,7 +2645,7 @@
    "slug": "yak-obraty-rozmir",
    "title": "Як обрати розмір",
    "status": "draft",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": null,
    "deleted": null,
    "blocks": [
@@ -2653,7 +2656,7 @@
      "values": {
       "headline": "Як обрати розмір",
       "body": {
-       "pt": "Зніміть мірки сантиметровою стрічкою поверх тонкої білизни й порівняйте їх із таблицею розмірів на сторінці товару.\n\n- **Груди** — по найвиступаючих точках, стрічка горизонтально\n- **Талія** — по найвужчому місцю, не затягуючи\n- **Стегна** — по найширшому місцю\n- **Стопа** — від пʼяти до найдовшого пальця, стоячи; міряйте обидві ноги й беріть більшу\n\nРозкажіть тут, як сидять ваші речі: у розмір, вільно чи щільно.\n\nЯкщо мірки між двома розмірами — порадьте, який брати, і напишіть, як обміняти річ, що не підійшла."
+       "pt": "## Одяг\n\nРозмір 98 або 104 — це зріст дитини в сантиметрах. Подвійний розмір, як-от 98/104, підходить на обидва значення.\n\n- Поміряйте зріст без взуття, біля стіни\n- Зріст між двома розмірами — беріть більший\n- Розмір за віком («4–5 років», «12–18 міс») — лише орієнтир, звіряйте його зі зростом\n\n## Взуття\n\n- Поставте дитину на аркуш і обведіть обидві стопи\n- Виміряйте відстань від пʼяти до найдовшого пальця і беріть більше значення\n- Для зимового взуття залиште запас на теплу шкарпетку\n\nСумніваєтеся — приходьте на примірку: Черкаси, бульвар Шевченка, 222."
       }
      }
     }
@@ -4073,10 +4076,10 @@
    "slug": "maliukam",
    "title": "Малюкам",
    "status": "published",
-   "description": "",
-   "image": null,
+   "description": "Чоловічки, комбінезони й пелюшки для найменших.",
+   "image": "media/kombinezon-gap-vedmedyky.webp",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null
   },
@@ -4085,10 +4088,10 @@
    "slug": "kostiumy-i-kofty",
    "title": "Костюми й кофти",
    "status": "published",
-   "description": "",
-   "image": null,
+   "description": "Теплі костюми, фліски й лонгсліви на щодень.",
+   "image": "media/kostium-minnie-flis.webp",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null
   },
@@ -4097,10 +4100,10 @@
    "slug": "sukni",
    "title": "Сукні",
    "status": "published",
-   "description": "",
-   "image": null,
+   "description": "Сукні на свято й на щодень.",
+   "image": "media/suknia-velvetova-sertse.webp",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null
   },
@@ -4109,10 +4112,10 @@
    "slug": "verkhnii-odiah",
    "title": "Верхній одяг",
    "status": "published",
-   "description": "",
-   "image": null,
+   "description": "Зимові куртки, комбінезони й комплекти.",
+   "image": "media/termokombinezon-hm.webp",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null
   },
@@ -4121,10 +4124,10 @@
    "slug": "vzuttia",
    "title": "Взуття",
    "status": "published",
-   "description": "",
-   "image": null,
+   "description": "Зимові черевики, термочеревики й угги.",
+   "image": "media/uhhy-zamshevi.webp",
    "created": "2026-12-27T08:36:25.093Z",
-   "updated": "2026-12-27T08:36:25.093Z",
+   "updated": "2026-12-27T08:38:19.000Z",
    "published": "2026-12-27T08:36:25.093Z",
    "deleted": null
   }
@@ -4171,8 +4174,8 @@
    "label": "Категорії",
    "items": [
     {
-     "label": "Приклад категорії",
-     "url": "/shop/category/pryklad-katehorii",
+     "label": "Малюкам",
+     "url": "/shop/category/maliukam",
      "type": "collection",
      "classes": ""
     }
@@ -4745,37 +4748,37 @@
   }
  ],
  "theme": {
-  "brandLight": "",
-  "brandDark": "",
-  "radius": "",
+  "brandLight": "#ab3560",
+  "brandDark": "#f5a3b8",
+  "radius": "lg",
   "fontBody": "",
   "fontSizeBase": 0,
   "glows": true,
   "customCss": "",
-  "bgLight": "",
-  "bgDark": "",
-  "surfaceLight": "",
-  "surfaceDark": "",
-  "sunkenLight": "",
-  "sunkenDark": "",
-  "textLight": "",
-  "textDark": "",
-  "textSecondaryLight": "",
-  "textSecondaryDark": "",
-  "mutedLight": "",
-  "mutedDark": "",
-  "onBrandLight": "",
-  "onBrandDark": "",
-  "accentLight": "",
-  "accentDark": "",
-  "nightLight": "",
-  "nightDark": "",
-  "onNightLight": "",
-  "onNightDark": "",
+  "bgLight": "#fffaf8",
+  "bgDark": "#1b1415",
+  "surfaceLight": "#ffffff",
+  "surfaceDark": "#271d1f",
+  "sunkenLight": "#fcece6",
+  "sunkenDark": "#211819",
+  "textLight": "#3a2824",
+  "textDark": "#f7ebe8",
+  "textSecondaryLight": "#5d4640",
+  "textSecondaryDark": "#dcc7c2",
+  "mutedLight": "#77605a",
+  "mutedDark": "#b49e99",
+  "onBrandLight": "#ffffff",
+  "onBrandDark": "#3a0f1d",
+  "accentLight": "#256b5b",
+  "accentDark": "#8fd3c0",
+  "nightLight": "#3a2326",
+  "nightDark": "#120c0d",
+  "onNightLight": "#fcece6",
+  "onNightDark": "#f7ebe8",
   "footerStyle": "columns",
   "enabled": true,
-  "fontDisplay": "",
-  "fontHeading": "",
+  "fontDisplay": "rounded",
+  "fontHeading": "rounded",
   "fontBodyCustom": "",
   "fontDisplayCustom": "",
   "fontHeadingCustom": "",
@@ -4790,9 +4793,9 @@
   "fontWeightNav": "",
   "navUppercase": false,
   "headerStyle": "glass",
-  "topbarEnabled": false,
-  "topbarStyle": "sunken",
-  "topbarText": "",
+  "topbarEnabled": true,
+  "topbarStyle": "brand",
+  "topbarText": "Тестовий магазин: замовлення не виконуються",
   "topbarPhone": "",
   "topbarEmail": "",
   "topbarAddress": "",
