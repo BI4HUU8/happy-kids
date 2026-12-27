@@ -1,0 +1,43 @@
+[
+ {
+  "at": "2026-12-27T09:26:52.123Z",
+  "data": {
+   "slug": "test-halereia",
+   "title": "ТЕСТ галерея",
+   "blocks": [
+    {
+     "_type": "marketing_gallery",
+     "_key": "oe4itxvw",
+     "summary": "",
+     "values": {
+      "images": [
+       {
+        "image": {
+         "image": "media/termocherevyky-h-m.webp"
+        }
+       },
+       {
+        "image": {
+         "image": "media/banner-golovna.webp"
+        }
+       },
+       {
+        "image": {
+         "image": "media/uhhy-zamshevi.webp"
+        }
+       },
+       {
+        "image": {
+         "image": "media/suknia-velvetova-sertse.webp"
+        }
+       }
+      ],
+      "size": "m",
+      "ratio": "auto"
+     }
+    }
+   ],
+   "crmId": "test-halereia"
+  }
+ }
+]
