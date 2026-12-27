@@ -4783,6 +4783,36 @@
  ],
  "media": [
   {
+   "id": "MY5LPGBV7S906F4O",
+   "filename": "banner-golovna.jpg",
+   "alt": "Рожева святкова сукня, зимова куртка й рожеві зимові черевики",
+   "created": "2026-12-27T08:43:19.915Z",
+   "src": "media/banner-golovna.webp",
+   "mime": "image/webp",
+   "size": 116040,
+   "width": 2100,
+   "height": 900,
+   "original": {
+    "width": 2100,
+    "height": 900,
+    "size": 204097
+   },
+   "sizes": {
+    "md": {
+     "src": "media/banner-golovna-800.webp",
+     "width": 800,
+     "height": 343,
+     "size": 31086
+    },
+    "sm": {
+     "src": "media/banner-golovna-300.webp",
+     "width": 300,
+     "height": 129,
+     "size": 9012
+    }
+   }
+  },
+  {
    "id": "MY5LF29HK12ZYWYR",
    "filename": "cherevyky-zymovi-rozhevi.jpg",
    "alt": "",
