@@ -28,6 +28,9 @@
 <meta name="twitter:image" content="https://bi4huu8.github.io/happy-kids/media/peliushka-flaneleva.webp">
 <meta name="twitter:image:alt" content="Пелюшка фланелева">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://bi4huu8.github.io/happy-kids/#organization","name":"Happy Kids","url":"https://bi4huu8.github.io/happy-kids/","description":"Дитячий одяг і взуття відомих брендів у Черкасах","address":{"@type":"PostalAddress","streetAddress":"бульвар Шевченка, 222","addressLocality":"Черкаси","postalCode":"18001","addressCountry":"UA"},"sameAs":["https://www.instagram.com/happy_kids_ck/"]},{"@type":"WebSite","@id":"https://bi4huu8.github.io/happy-kids/#website","url":"https://bi4huu8.github.io/happy-kids/","name":"Happy Kids","description":"Дитячий одяг і взуття відомих брендів у Черкасах","inLanguage":"uk","publisher":{"@id":"https://bi4huu8.github.io/happy-kids/#organization"}},{"@type":"ItemPage","@id":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/#webpage","url":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/","name":"Пелюшка фланелева","description":"Тепла фланелева пелюшка. Ціна — за одну штуку. Принтів багато: ведмедики, машинки, зірочки, однотонні. Бажаний напишіть у примітці до замовлення.","inLanguage":"uk","isPartOf":{"@id":"https://bi4huu8.github.io/happy-kids/#website"},"datePublished":"2026-12-27T08:36:25.093Z","dateModified":"2026-12-27T08:40:56.219Z","primaryImageOfPage":{"@type":"ImageObject","url":"https://bi4huu8.github.io/happy-kids/media/peliushka-flaneleva.webp"},"breadcrumb":{"@id":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/#breadcrumb"},"mainEntity":{"@id":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/#product"}},{"@type":"BreadcrumbList","@id":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://bi4huu8.github.io/happy-kids/"},{"@type":"ListItem","position":2,"name":"Каталог","item":"https://bi4huu8.github.io/happy-kids/shop/"},{"@type":"ListItem","position":3,"name":"Малюкам","item":"https://bi4huu8.github.io/happy-kids/shop/category/maliukam/"},{"@type":"ListItem","position":4,"name":"Пелюшка фланелева","item":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/"}]},{"@type":"Product","@id":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/#product","name":"Пелюшка фланелева","description":"Тепла фланелева пелюшка. Ціна — за одну штуку. Принтів багато: ведмедики, машинки, зірочки, однотонні. Бажаний напишіть у примітці до замовлення.","sku":"HK-004","image":["https://bi4huu8.github.io/happy-kids/media/peliushka-flaneleva.webp"],"category":"Малюкам","url":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/","material":"Фланель","audience":{"@type":"PeopleAudience","suggestedGender":"unisex","suggestedMinAge":0.25,"suggestedMaxAge":1},"offers":{"@type":"Offer","url":"https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/","price":150,"priceCurrency":"UAH","availability":"https://schema.org/InStock","seller":{"@id":"https://bi4huu8.github.io/happy-kids/#organization"}}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap">
 <style>
 @layer astro.images, reset, base, legacy, lib, blocks, chrome;
 @layer reset {
@@ -284,8 +287,13 @@ h2 { text-align: center; }
   --color-accent: light-dark(#256b5b, #8fd3c0);
   --color-night: light-dark(#3a2326, #120c0d);
   --color-on-night: light-dark(#fcece6, #f7ebe8);
-  --font-display: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', Calibri, sans-serif;
-  --font-heading: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', Calibri, sans-serif;
+  --font-body: 'Nunito', sans-serif;
+  --font-display: 'Nunito', sans-serif;
+  --font-heading: 'Nunito', sans-serif;
+  --font-weight-heading: 700;
+  --font-weight-display: 700;
+  --font-nav: 'Nunito', sans-serif;
+  --font-weight-nav: 600;
   --radius: 16px;
   --radius-lg: 24px;
   --radius-xl: 28px;
@@ -323,7 +331,7 @@ panel.addEventListener("click", (e) => e.target.closest("a") && set(false));
 (function cartState(S) {
 const { $$ } = S;
 const SYM = { UAH: "₴", USD: "$", EUR: "€", PLN: "zł" };
-S.money = (minor, cur) => (SYM[cur] || cur + " ") + (minor / 100).toLocaleString("uk-UA", { maximumFractionDigits: 2 });
+S.money = (minor, cur) => (minor / 100).toLocaleString("uk-UA", { maximumFractionDigits: 2 }) + " " + (SYM[cur] || cur + " ");
 S.max = 999; // стільки штук одного товару приймає сервер (MAX_QTY у crm-public)
 S.same = (a, b) => a.slug === b.slug && (a.variant || "") === (b.variant || ""); // різні розміри одного товару — різні рядки кошика
 S.load = () => { try { return JSON.parse(localStorage.getItem("site-cart") || "[]").filter((x) => x && x.slug && x.qty > 0); } catch (e) { return []; } };
@@ -454,7 +462,7 @@ lb.querySelector(".lightbox__close").focus();
 <nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/maliukam/">Малюкам</a></li><li><span aria-current="page">Пелюшка фланелева</span></li></ol></nav><p class="product-back"><a class="link" href="../../shop/">← До каталогу</a></p>
 <div class="split"><div class="stack"><figure class="media ratio-4x5 product-main"><a class="media-img product-zoom" href="../../media/peliushka-flaneleva.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/peliushka-flaneleva-800.webp" alt="Пелюшка фланелева" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
 <div class="stack product-info"><h1 class="display d3">Пелюшка фланелева</h1><p class="meta">Артикул: HK-004</p>
-<div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>₴150</span></div>
+<div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>150 ₴</span></div>
 <div class="row"><button class="btn btn--lg" type="button" data-add-to-cart data-product-slug="peliushka-flaneleva" data-product-id="MY5LGK9310U4U6QF" data-product-crm-id="HK-004" data-product-currency="UAH" data-product-sku="HK-004" data-product-title="Пелюшка фланелева" data-product-price-minor="15000" aria-label="Додати в кошик: Пелюшка фланелева">Додати в кошик</button></div>
 <div class="prose"><p>Тепла фланелева пелюшка. Ціна — за одну штуку.</p>
 <p>Принтів багато: ведмедики, машинки, зірочки, однотонні. Бажаний напишіть у примітці до замовлення.</p></div><dl class="product-specs"><div><dt>Для кого</dt><dd>Унісекс</dd></div><div><dt>Вік</dt><dd>Немовлята</dd></div><div><dt>Склад</dt><dd>Фланель</dd></div><div><dt>Категорія</dt><dd>Малюкам</dd></div></dl></div></div></section>

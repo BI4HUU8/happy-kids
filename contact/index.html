@@ -19,6 +19,9 @@
 <meta name="twitter:title" content="Контакти">
 <meta name="twitter:description" content="- Адреса: бульвар Шевченка, 222, Черкаси, 18001 - Instagram: [happy kids ck](https://www.instagram.com/happy kids ck/)">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://bi4huu8.github.io/happy-kids/#organization","name":"Happy Kids","url":"https://bi4huu8.github.io/happy-kids/","description":"Дитячий одяг і взуття відомих брендів у Черкасах","address":{"@type":"PostalAddress","streetAddress":"бульвар Шевченка, 222","addressLocality":"Черкаси","postalCode":"18001","addressCountry":"UA"},"sameAs":["https://www.instagram.com/happy_kids_ck/"]},{"@type":"WebSite","@id":"https://bi4huu8.github.io/happy-kids/#website","url":"https://bi4huu8.github.io/happy-kids/","name":"Happy Kids","description":"Дитячий одяг і взуття відомих брендів у Черкасах","inLanguage":"uk","publisher":{"@id":"https://bi4huu8.github.io/happy-kids/#organization"}},{"@type":"ContactPage","@id":"https://bi4huu8.github.io/happy-kids/contact/#webpage","url":"https://bi4huu8.github.io/happy-kids/contact/","name":"Контакти","description":"- Адреса: бульвар Шевченка, 222, Черкаси, 18001 - Instagram: [happy kids ck](https://www.instagram.com/happy kids ck/)","inLanguage":"uk","isPartOf":{"@id":"https://bi4huu8.github.io/happy-kids/#website"},"datePublished":"2026-12-27T08:39:25.422Z","dateModified":"2026-12-27T08:39:25.422Z","breadcrumb":{"@id":"https://bi4huu8.github.io/happy-kids/contact/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://bi4huu8.github.io/happy-kids/contact/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://bi4huu8.github.io/happy-kids/"},{"@type":"ListItem","position":2,"name":"Контакти","item":"https://bi4huu8.github.io/happy-kids/contact/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap">
 <style>
 @layer astro.images, reset, base, legacy, lib, blocks, chrome;
 @layer reset {
@@ -232,8 +235,13 @@ h2 { text-align: center; }
   --color-accent: light-dark(#256b5b, #8fd3c0);
   --color-night: light-dark(#3a2326, #120c0d);
   --color-on-night: light-dark(#fcece6, #f7ebe8);
-  --font-display: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', Calibri, sans-serif;
-  --font-heading: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', Calibri, sans-serif;
+  --font-body: 'Nunito', sans-serif;
+  --font-display: 'Nunito', sans-serif;
+  --font-heading: 'Nunito', sans-serif;
+  --font-weight-heading: 700;
+  --font-weight-display: 700;
+  --font-nav: 'Nunito', sans-serif;
+  --font-weight-nav: 600;
   --radius: 16px;
   --radius-lg: 24px;
   --radius-xl: 28px;
@@ -271,7 +279,7 @@ panel.addEventListener("click", (e) => e.target.closest("a") && set(false));
 (function cartState(S) {
 const { $$ } = S;
 const SYM = { UAH: "₴", USD: "$", EUR: "€", PLN: "zł" };
-S.money = (minor, cur) => (SYM[cur] || cur + " ") + (minor / 100).toLocaleString("uk-UA", { maximumFractionDigits: 2 });
+S.money = (minor, cur) => (minor / 100).toLocaleString("uk-UA", { maximumFractionDigits: 2 }) + " " + (SYM[cur] || cur + " ");
 S.max = 999; // стільки штук одного товару приймає сервер (MAX_QTY у crm-public)
 S.same = (a, b) => a.slug === b.slug && (a.variant || "") === (b.variant || ""); // різні розміри одного товару — різні рядки кошика
 S.load = () => { try { return JSON.parse(localStorage.getItem("site-cart") || "[]").filter((x) => x && x.slug && x.qty > 0); } catch (e) { return []; } };

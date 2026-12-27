@@ -25,26 +25,26 @@
 
 ## Товари
 
-- [Чоловічок бавовняний Next](https://bi4huu8.github.io/happy-kids/shop/cholovichok-bavovnianyi-next/): ₴490, в наявності, Next
-- [Комбінезон флісовий GAP з ведмедиками](https://bi4huu8.github.io/happy-kids/shop/kombinezon-flisovyi-gap-z-vedmedykamy/): ₴1 300, в наявності, GAP
-- [Ромпер флісовий Joiks](https://bi4huu8.github.io/happy-kids/shop/romper-flisovyi-joiks/): ₴895, в наявності, Joiks
-- [Пелюшка фланелева](https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/): ₴150, в наявності
-- [Костюм на флісі «Мінні»](https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minni/): ₴1 100, в наявності
-- [Костюм на флісі Minecraft](https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minecraft/): ₴1 500, в наявності
-- [Костюм GAP утеплений](https://bi4huu8.github.io/happy-kids/shop/kostium-gap-uteplenyi/): ₴2 100, в наявності, GAP
-- [Лонгслів вафельний для хлопчика](https://bi4huu8.github.io/happy-kids/shop/lonhsliv-vafelnyi-dlia-khlopchyka/): ₴450, в наявності
-- [Фліска леопардова](https://bi4huu8.github.io/happy-kids/shop/fliska-leopardova/): ₴700, в наявності
-- [Сукня коричнева з мереживом](https://bi4huu8.github.io/happy-kids/shop/suknia-korychneva-z-merezhyvom/): ₴1 520, в наявності
-- [Сукня вельветова з серцем](https://bi4huu8.github.io/happy-kids/shop/suknia-velvetova-z-sertsem/): ₴980, в наявності
-- [Сукня святкова рожева](https://bi4huu8.github.io/happy-kids/shop/suknia-sviatkova-rozheva/): ₴1 350, в наявності
-- [Термокомбінезон зимовий H&M](https://bi4huu8.github.io/happy-kids/shop/termokombinezon-zymovyi-h-m/): ₴2 800, в наявності, H&M
-- [Комплект зимовий Joiks: куртка і штани](https://bi4huu8.github.io/happy-kids/shop/komplekt-zymovyi-joiks-kurtka-i-shtany/): ₴5 415, в наявності, Joiks
-- [Куртка зимова для хлопчика](https://bi4huu8.github.io/happy-kids/shop/kurtka-zymova-dlia-khlopchyka/): від ₴2 800, в наявності
-- [Куртка тепла для дівчинки](https://bi4huu8.github.io/happy-kids/shop/kurtka-tepla-dlia-divchynky/): ₴2 500, в наявності
-- [Термочеревики H&M](https://bi4huu8.github.io/happy-kids/shop/termocherevyky-h-m/): ₴2 200, в наявності, H&M
-- [Черевики зимові бежеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-bezhevi/): ₴1 350, в наявності
-- [Угги замшеві](https://bi4huu8.github.io/happy-kids/shop/uhhy-zamshevi/): ₴1 550, в наявності
-- [Черевики зимові рожеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-rozhevi/): ₴1 350, в наявності
+- [Чоловічок бавовняний Next](https://bi4huu8.github.io/happy-kids/shop/cholovichok-bavovnianyi-next/): 490 ₴, в наявності, Next
+- [Комбінезон флісовий GAP з ведмедиками](https://bi4huu8.github.io/happy-kids/shop/kombinezon-flisovyi-gap-z-vedmedykamy/): 1 300 ₴, в наявності, GAP
+- [Ромпер флісовий Joiks](https://bi4huu8.github.io/happy-kids/shop/romper-flisovyi-joiks/): 895 ₴, в наявності, Joiks
+- [Пелюшка фланелева](https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/): 150 ₴, в наявності
+- [Костюм на флісі «Мінні»](https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minni/): 1 100 ₴, в наявності
+- [Костюм на флісі Minecraft](https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minecraft/): 1 500 ₴, в наявності
+- [Костюм GAP утеплений](https://bi4huu8.github.io/happy-kids/shop/kostium-gap-uteplenyi/): 2 100 ₴, в наявності, GAP
+- [Лонгслів вафельний для хлопчика](https://bi4huu8.github.io/happy-kids/shop/lonhsliv-vafelnyi-dlia-khlopchyka/): 450 ₴, в наявності
+- [Фліска леопардова](https://bi4huu8.github.io/happy-kids/shop/fliska-leopardova/): 700 ₴, в наявності
+- [Сукня коричнева з мереживом](https://bi4huu8.github.io/happy-kids/shop/suknia-korychneva-z-merezhyvom/): 1 520 ₴, в наявності
+- [Сукня вельветова з серцем](https://bi4huu8.github.io/happy-kids/shop/suknia-velvetova-z-sertsem/): 980 ₴, в наявності
+- [Сукня святкова рожева](https://bi4huu8.github.io/happy-kids/shop/suknia-sviatkova-rozheva/): 1 350 ₴, в наявності
+- [Термокомбінезон зимовий H&M](https://bi4huu8.github.io/happy-kids/shop/termokombinezon-zymovyi-h-m/): 2 800 ₴, в наявності, H&M
+- [Комплект зимовий Joiks: куртка і штани](https://bi4huu8.github.io/happy-kids/shop/komplekt-zymovyi-joiks-kurtka-i-shtany/): 5 415 ₴, в наявності, Joiks
+- [Куртка зимова для хлопчика](https://bi4huu8.github.io/happy-kids/shop/kurtka-zymova-dlia-khlopchyka/): від 2 800 ₴, в наявності
+- [Куртка тепла для дівчинки](https://bi4huu8.github.io/happy-kids/shop/kurtka-tepla-dlia-divchynky/): 2 500 ₴, в наявності
+- [Термочеревики H&M](https://bi4huu8.github.io/happy-kids/shop/termocherevyky-h-m/): 2 200 ₴, в наявності, H&M
+- [Черевики зимові бежеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-bezhevi/): 1 350 ₴, в наявності
+- [Угги замшеві](https://bi4huu8.github.io/happy-kids/shop/uhhy-zamshevi/): 1 550 ₴, в наявності
+- [Черевики зимові рожеві](https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-rozhevi/): 1 350 ₴, в наявності
 
 ---
 
@@ -101,7 +101,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Чоловічок бавовняний Next
 Адреса: https://bi4huu8.github.io/happy-kids/shop/cholovichok-bavovnianyi-next/
 
-- Ціна: ₴490
+- Ціна: 490 ₴
 - Наявність: є
 - Бренд: Next
 - Артикул: HK-001
@@ -117,7 +117,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Комбінезон флісовий GAP з ведмедиками
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kombinezon-flisovyi-gap-z-vedmedykamy/
 
-- Ціна: ₴1 300
+- Ціна: 1 300 ₴
 - Наявність: є
 - Бренд: GAP
 - Артикул: HK-002
@@ -132,7 +132,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Ромпер флісовий Joiks
 Адреса: https://bi4huu8.github.io/happy-kids/shop/romper-flisovyi-joiks/
 
-- Ціна: ₴895
+- Ціна: 895 ₴
 - Наявність: є
 - Бренд: Joiks
 - Артикул: HK-003
@@ -148,7 +148,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Пелюшка фланелева
 Адреса: https://bi4huu8.github.io/happy-kids/shop/peliushka-flaneleva/
 
-- Ціна: ₴150
+- Ціна: 150 ₴
 - Наявність: є
 - Артикул: HK-004
 - Для кого: Унісекс
@@ -161,7 +161,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Костюм на флісі «Мінні»
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minni/
 
-- Ціна: ₴1 100
+- Ціна: 1 100 ₴
 - Наявність: є
 - Артикул: HK-005
 - Колір: Бежевий
@@ -175,7 +175,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Костюм на флісі Minecraft
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kostium-na-flisi-minecraft/
 
-- Ціна: ₴1 500
+- Ціна: 1 500 ₴
 - Наявність: є
 - Артикул: HK-006
 - Колір: Зелений
@@ -189,7 +189,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Костюм GAP утеплений
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kostium-gap-uteplenyi/
 
-- Ціна: ₴2 100
+- Ціна: 2 100 ₴
 - Наявність: є
 - Бренд: GAP
 - Артикул: HK-007
@@ -204,7 +204,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Лонгслів вафельний для хлопчика
 Адреса: https://bi4huu8.github.io/happy-kids/shop/lonhsliv-vafelnyi-dlia-khlopchyka/
 
-- Ціна: ₴450
+- Ціна: 450 ₴
 - Наявність: є
 - Артикул: HK-008
 - Колір: Коричневий, бежевий, зелений
@@ -218,7 +218,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Фліска леопардова
 Адреса: https://bi4huu8.github.io/happy-kids/shop/fliska-leopardova/
 
-- Ціна: ₴700
+- Ціна: 700 ₴
 - Наявність: є
 - Артикул: HK-009
 - Колір: Бежевий, чорний
@@ -233,7 +233,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Сукня коричнева з мереживом
 Адреса: https://bi4huu8.github.io/happy-kids/shop/suknia-korychneva-z-merezhyvom/
 
-- Ціна: ₴1 520
+- Ціна: 1 520 ₴
 - Наявність: є
 - Артикул: HK-010
 - Колір: Коричневий
@@ -247,7 +247,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Сукня вельветова з серцем
 Адреса: https://bi4huu8.github.io/happy-kids/shop/suknia-velvetova-z-sertsem/
 
-- Ціна: ₴980
+- Ціна: 980 ₴
 - Наявність: є
 - Артикул: HK-011
 - Колір: Коричневий
@@ -262,7 +262,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Сукня святкова рожева
 Адреса: https://bi4huu8.github.io/happy-kids/shop/suknia-sviatkova-rozheva/
 
-- Ціна: ₴1 350
+- Ціна: 1 350 ₴
 - Наявність: є
 - Артикул: HK-012
 - Колір: Рожевий
@@ -276,7 +276,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Термокомбінезон зимовий H&M
 Адреса: https://bi4huu8.github.io/happy-kids/shop/termokombinezon-zymovyi-h-m/
 
-- Ціна: ₴2 800
+- Ціна: 2 800 ₴
 - Наявність: є
 - Бренд: H&M
 - Артикул: HK-013
@@ -292,7 +292,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Комплект зимовий Joiks: куртка і штани
 Адреса: https://bi4huu8.github.io/happy-kids/shop/komplekt-zymovyi-joiks-kurtka-i-shtany/
 
-- Ціна: ₴5 415
+- Ціна: 5 415 ₴
 - Наявність: є
 - Бренд: Joiks
 - Артикул: HK-014
@@ -308,7 +308,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Куртка зимова для хлопчика
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kurtka-zymova-dlia-khlopchyka/
 
-- Ціна: від ₴2 800
+- Ціна: від 2 800 ₴
 - Наявність: є
 - Артикул: HK-015
 - Колір: Коричневий, сірий
@@ -323,7 +323,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Куртка тепла для дівчинки
 Адреса: https://bi4huu8.github.io/happy-kids/shop/kurtka-tepla-dlia-divchynky/
 
-- Ціна: ₴2 500
+- Ціна: 2 500 ₴
 - Наявність: є
 - Артикул: HK-016
 - Колір: Бузковий
@@ -337,7 +337,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Термочеревики H&M
 Адреса: https://bi4huu8.github.io/happy-kids/shop/termocherevyky-h-m/
 
-- Ціна: ₴2 200
+- Ціна: 2 200 ₴
 - Наявність: є
 - Бренд: H&M
 - Артикул: HK-017
@@ -353,7 +353,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Черевики зимові бежеві
 Адреса: https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-bezhevi/
 
-- Ціна: ₴1 350
+- Ціна: 1 350 ₴
 - Наявність: є
 - Артикул: HK-018
 - Колір: Бежевий
@@ -368,7 +368,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Угги замшеві
 Адреса: https://bi4huu8.github.io/happy-kids/shop/uhhy-zamshevi/
 
-- Ціна: ₴1 550
+- Ціна: 1 550 ₴
 - Наявність: є
 - Артикул: HK-019
 - Колір: Коричневий, чорний
@@ -384,7 +384,7 @@ Happy Kids — магазин дитячого одягу і взуття в Ч�
 ## Черевики зимові рожеві
 Адреса: https://bi4huu8.github.io/happy-kids/shop/cherevyky-zymovi-rozhevi/
 
-- Ціна: ₴1 350
+- Ціна: 1 350 ₴
 - Наявність: є
 - Артикул: HK-020
 - Колір: Рожевий
