@@ -2540,7 +2540,7 @@
    "id": "MY5N8RPBB8TJRNGW",
    "slug": "test-halereia",
    "title": "ТЕСТ галерея",
-   "status": "published",
+   "status": "draft",
    "blocks": [
     {
      "_type": "marketing_gallery",
@@ -2576,7 +2576,7 @@
    ],
    "crmId": "test-halereia",
    "created": "2026-12-27T09:26:50.598Z",
-   "updated": "2026-12-27T09:26:50.598Z",
+   "updated": "2026-12-28T10:06:14.067Z",
    "published": "2026-12-27T09:26:50.598Z",
    "deleted": null
   },
