@@ -218,7 +218,11 @@
    "pageNext": "Далі",
    "catalogLoading": "Завантажуємо всі товари…",
    "catalogError": "Не вдалося завантажити всі товари. Перевірте інтернет і спробуйте ще раз.",
-   "pauseLogos": "Зупинити рух логотипів"
+   "pauseLogos": "Зупинити рух логотипів",
+   "contactWayLabel": "Зручний спосіб зв'язку",
+   "contactWays": "Дзвінок, Telegram, Viber, WhatsApp, Instagram",
+   "contactLogin": "Ваш логін",
+   "carrierBranch": "Склад або відділення (номер чи адреса)"
   }
  },
  "collections": [
@@ -279,7 +283,8 @@
        "marketing_video",
        "shop_cart",
        "site_footer",
-       "marketing_map"
+       "marketing_map",
+       "marketing_form"
       ],
       "retiredTypes": [],
       "minItems": 0,
@@ -2675,7 +2680,7 @@
    "slug": "contact",
    "title": "Контакти",
    "status": "published",
-   "updated": "2026-12-27T08:39:25.422Z",
+   "updated": "2026-12-29T19:39:26.895Z",
    "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
@@ -2698,6 +2703,15 @@
       "body": {
        "pt": "- Адреса: бульвар Шевченка, 222, Черкаси, 18001\n- Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/)"
       }
+     }
+    },
+    {
+     "_type": "marketing_map",
+     "_key": "db2vdc1g",
+     "summary": "Де нас знайти",
+     "values": {
+      "headline": "Де нас знайти",
+      "address": "Черкаси, бульвар Шевченка, 222"
      }
     }
    ]

@@ -1,0 +1,71 @@
+[
+ {
+  "at": "2026-12-29T19:39:26.897Z",
+  "data": {
+   "slug": "contact",
+   "title": "Контакти",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "contact-hero",
+     "summary": "Контакти",
+     "values": {
+      "headline": "Контакти",
+      "subheadline": "Черкаси, бульвар Шевченка, 222",
+      "centered": true
+     }
+    },
+    {
+     "_type": "marketing_text",
+     "_key": "contact-text",
+     "summary": "Як з нами звʼязатися",
+     "values": {
+      "headline": "Як з нами звʼязатися",
+      "body": {
+       "pt": "- Адреса: бульвар Шевченка, 222, Черкаси, 18001\n- Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/)"
+      }
+     }
+    },
+    {
+     "_type": "marketing_map",
+     "_key": "db2vdc1g",
+     "summary": "Де нас знайти",
+     "values": {
+      "headline": "Де нас знайти",
+      "address": "Черкаси, бульвар Шевченка, 222"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T08:39:25.422Z",
+  "data": {
+   "slug": "contact",
+   "title": "Контакти",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "contact-hero",
+     "summary": "Контакти",
+     "values": {
+      "headline": "Контакти",
+      "subheadline": "Черкаси, бульвар Шевченка, 222",
+      "centered": true
+     }
+    },
+    {
+     "_type": "marketing_text",
+     "_key": "contact-text",
+     "summary": "Як з нами звʼязатися",
+     "values": {
+      "headline": "Як з нами звʼязатися",
+      "body": {
+       "pt": "- Адреса: бульвар Шевченка, 222, Черкаси, 18001\n- Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/)"
+      }
+     }
+    }
+   ]
+  }
+ }
+]
