@@ -3924,7 +3924,7 @@
    "slug": "product-template",
    "title": "Товар",
    "status": "published",
-   "updated": "2026-12-30T10:39:40.957Z",
+   "updated": "2026-12-30T20:42:14.000Z",
    "published": "2026-12-27T08:29:33.122Z",
    "deleted": null,
    "blocks": [
@@ -3934,7 +3934,7 @@
      "summary": "Додати в кошик",
      "values": {
       "button_label": "Додати в кошик",
-      "back_label": "← До каталогу",
+      "back_label": "",
       "back_url": "/shop",
       "payment_note": "",
       "unavailable_label": "Немає в наявності",
