@@ -876,6 +876,7 @@ return li;
 S.buy = (g) => {
 if (!g.a) { const no = document.createElement("span"); no.className = "card__soldout"; no.textContent = "Немає в наявності"; return no; }
 if (g.o) { const a = link(g); a.className = "btn btn--sm"; a.textContent = "Обрати розмір"; return a; }
+if (g.n) { const a = link(g); a.className = "btn btn--sm"; a.textContent = "Детальніше"; return a; }
 const b = document.createElement("button");
 b.type = "button";
 b.className = "btn btn--sm";
@@ -986,7 +987,7 @@ let it = c.find((x) => S.same(x, { slug: d.productSlug, variant: d.productVarian
 if (it) it.qty = now ? Math.max(it.qty, n) : Math.min(S.max, it.qty + n); // «Купити зараз» двічі — не подвійне замовлення
 else {
 const card = b.closest("article");
-c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: n, ...(d.productImage ? { img: new URL(d.productImage, location.href).href } : {}), url: d.productUrl || (card ? (card.querySelector("a[href]") || {}).href : location.href), ...(d.productVariant ? { variant: d.productVariant } : {}) });
+c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: n, ...(d.productFeed ? { feed: d.productFeed } : {}), ...(d.productImage ? { img: new URL(d.productImage, location.href).href } : {}), url: d.productUrl || (card ? (card.querySelector("a[href]") || {}).href : location.href), ...(d.productVariant ? { variant: d.productVariant } : {}) });
 }
 it.big = "productBig" in d; // не вміщується в поштомат
 S.save(c);
@@ -1020,7 +1021,7 @@ box.querySelector("[data-options-note]").textContent = "Спершу обері�
 box.querySelector("input:not(:disabled)")?.focus();
 return null;
 }
-return { productVariant: i.value, productTitle: i.dataset.title, productCrmId: i.dataset.crmId, productSku: i.dataset.sku, productPriceMinor: i.dataset.priceMinor };
+return { productVariant: i.value, productTitle: i.dataset.title, productCrmId: i.dataset.crmId, productSku: i.dataset.sku, productPriceMinor: i.dataset.priceMinor, ...(i.dataset.feed ? { productFeed: i.dataset.feed } : {}) };
 };
 })(S);
 (function gallery({ $$, root }) {

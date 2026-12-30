@@ -410,7 +410,6 @@ h2 { text-align: center; }
 .nav__cart-count[hidden] { display: none; }
 .nav__logo { display: flex; align-items: center; }
 .product-detail .split { --align: start; margin-block-start: 20px; }
-.product-back { font-size: var(--fs-sm, 14px); }
 .product-info { gap: 16px; }
 .product-price { font-size: 1.35em; }
 .breadcrumbs { font-size: var(--fs-sm, 14px); margin-block-end: 12px; }
@@ -775,6 +774,7 @@ return li;
 S.buy = (g) => {
 if (!g.a) { const no = document.createElement("span"); no.className = "card__soldout"; no.textContent = "Немає в наявності"; return no; }
 if (g.o) { const a = link(g); a.className = "btn btn--sm"; a.textContent = "Обрати розмір"; return a; }
+if (g.n) { const a = link(g); a.className = "btn btn--sm"; a.textContent = "Детальніше"; return a; }
 const b = document.createElement("button");
 b.type = "button";
 b.className = "btn btn--sm";
@@ -885,7 +885,7 @@ let it = c.find((x) => S.same(x, { slug: d.productSlug, variant: d.productVarian
 if (it) it.qty = now ? Math.max(it.qty, n) : Math.min(S.max, it.qty + n); // «Купити зараз» двічі — не подвійне замовлення
 else {
 const card = b.closest("article");
-c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: n, ...(d.productImage ? { img: new URL(d.productImage, location.href).href } : {}), url: d.productUrl || (card ? (card.querySelector("a[href]") || {}).href : location.href), ...(d.productVariant ? { variant: d.productVariant } : {}) });
+c.push(it = { slug: d.productSlug, id: d.productId, crmId: d.productCrmId || "", sku: d.productSku || "", title: d.productTitle, price: +d.productPriceMinor || 0, currency: d.productCurrency || "UAH", qty: n, ...(d.productFeed ? { feed: d.productFeed } : {}), ...(d.productImage ? { img: new URL(d.productImage, location.href).href } : {}), url: d.productUrl || (card ? (card.querySelector("a[href]") || {}).href : location.href), ...(d.productVariant ? { variant: d.productVariant } : {}) });
 }
 it.big = "productBig" in d; // не вміщується в поштомат
 S.save(c);
@@ -919,7 +919,7 @@ box.querySelector("[data-options-note]").textContent = "Спершу обері�
 box.querySelector("input:not(:disabled)")?.focus();
 return null;
 }
-return { productVariant: i.value, productTitle: i.dataset.title, productCrmId: i.dataset.crmId, productSku: i.dataset.sku, productPriceMinor: i.dataset.priceMinor };
+return { productVariant: i.value, productTitle: i.dataset.title, productCrmId: i.dataset.crmId, productSku: i.dataset.sku, productPriceMinor: i.dataset.priceMinor, ...(i.dataset.feed ? { productFeed: i.dataset.feed } : {}) };
 };
 })(S);
 (function gallery({ $$, root }) {
@@ -1226,7 +1226,7 @@ later(Number(L.delay) * 1000);
 </nav></header>
 <main id="main" class="page-blocks">
 <section class="wrap sec product-detail">
-<nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/kostiumy-i-kofty/">Костюми й кофти</a></li><li><span aria-current="page">Костюм на флісі «Мінні»</span></li></ol></nav><p class="product-back"><a class="link" href="../../shop/">← До каталогу</a></p>
+<nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../../">Головна</a></li><li><a href="../../shop/">Каталог</a></li><li><a href="../../shop/category/kostiumy-i-kofty/">Костюми й кофти</a></li><li><span aria-current="page">Костюм на флісі «Мінні»</span></li></ol></nav>
 <div class="split"><div class="stack"><figure class="media ratio-auto product-main"><a class="media-img product-zoom" href="../../media/kostium-minnie-flis.webp" data-gallery-zoom aria-label="Відкрити фото на весь екран"><img src="../../media/kostium-minnie-flis.webp" alt="Костюм на флісі «Мінні»" fetchpriority="high" decoding="async" width="640" height="800" data-gallery-main></a></figure></div>
 <div class="stack product-info"><h1 class="display d3">Костюм на флісі «Мінні»</h1><p class="meta">Артикул: HK-005</p>
 <div class="price product-price"><span class="strong"><span class="visually-hidden">Ціна: </span>1 100 ₴</span></div>
