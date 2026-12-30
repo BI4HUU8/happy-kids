@@ -1,0 +1,225 @@
+[
+ {
+  "at": "2026-12-30T10:39:40.959Z",
+  "data": {
+   "slug": "home",
+   "title": "Головна",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "hero",
+     "summary": "Дитячий одяг і взуття відомих брендів",
+     "values": {
+      "headline": "Дитячий одяг і взуття відомих брендів",
+      "subheadline": "Від народження до 10 років. Магазин у Черкасах: бульвар Шевченка, 222.",
+      "primary_cta_label": "До каталогу",
+      "primary_cta_url": "/shop",
+      "centered": false,
+      "secondary_cta_label": "Ми в Instagram",
+      "secondary_cta_url": "https://www.instagram.com/happy_kids_ck/",
+      "image": "media/banner-golovna.webp"
+     }
+    },
+    {
+     "_type": "shop_categories",
+     "_key": "categories",
+     "summary": "Категорії",
+     "values": {
+      "headline": "Категорії",
+      "subheadline": ""
+     }
+    },
+    {
+     "_type": "shop_carousel",
+     "_key": "1nnptvf2",
+     "summary": "Новинки",
+     "values": {
+      "headline": "Новинки",
+      "link_label": "Увесь каталог",
+      "link_url": "/shop",
+      "source": "new",
+      "limit": 10
+     }
+    },
+    {
+     "_type": "marketing_slider",
+     "_key": "mxv2tmm6",
+     "summary": "Тепло навіть у мороз, Щоб ніжки не мерзли і Затишні вечори",
+     "values": {
+      "slides": [
+       {
+        "title": "Тепло навіть у мороз",
+        "eyebrow": "Верхній одяг",
+        "text": "Комбінезони, куртки й комплекти зі штанами.",
+        "button_label": "Обрати верхній одяг",
+        "button_url": "/shop/category/verkhnii-odiah",
+        "image": {
+         "image": "media/komplekt-zymovyi-joiks.webp"
+        }
+       },
+       {
+        "title": "Щоб ніжки не мерзли",
+        "eyebrow": "Взуття",
+        "text": "Черевики, термочеревики й угги.",
+        "button_label": "Обрати взуття",
+        "button_url": "/shop/category/vzuttia",
+        "image": {
+         "image": "media/cherevyky-zymovi-bezhevi.webp"
+        }
+       },
+       {
+        "title": "Затишні вечори",
+        "eyebrow": "Піжами",
+        "text": "Мʼякі піжами й халат із ведмедиком.",
+        "button_label": "Обрати піжаму",
+        "button_url": "/shop/category/pizhamy",
+        "image": {
+         "image": "media/pizhama-chervona-v-sertsechka.webp"
+        }
+       }
+      ],
+      "interval": "6"
+     }
+    },
+    {
+     "_type": "shop_tabs",
+     "_key": "yw1vnsi3",
+     "summary": "Добірки",
+     "values": {
+      "headline": "Добірки",
+      "tabs": [
+       {
+        "category_slug": "sukni"
+       },
+       {
+        "category_slug": "verkhnii-odiah"
+       },
+       {
+        "category_slug": "vzuttia"
+       },
+       {
+        "category_slug": "pizhamy"
+       }
+      ],
+      "limit": 4
+     }
+    },
+    {
+     "_type": "shop_look",
+     "_key": "3di03bkl",
+     "summary": "Готовий образ.",
+     "values": {
+      "headline": "Готовий образ.",
+      "image": {
+       "image": "media/spidnytsia-shorty.webp"
+      },
+      "points": [
+       {
+        "product_slug": "holf-molochnyi-dlia-divchynky",
+        "x": 48,
+        "y": 24
+       },
+       {
+        "product_slug": "spidnytsia-shorty-v-krapochku",
+        "x": 46,
+        "y": 72
+       }
+      ],
+      "subheadline": "Натисніть на позначку, щоб побачити річ і ціну."
+     }
+    },
+    {
+     "_type": "marketing_before_after",
+     "_key": "utfskin7",
+     "summary": "Мінні чи Minecraft?",
+     "values": {
+      "headline": "Мінні чи Minecraft?",
+      "pairs": [
+       {
+        "before": {
+         "image": "media/kostium-minnie-flis.webp"
+        },
+        "after": {
+         "image": "media/kostium-minecraft-flis.webp"
+        }
+       }
+      ],
+      "ratio": "4x5",
+      "subheadline": "Два теплі костюми на флісі: посуньте повзунок і порівняйте.",
+      "before_label": "Мінні",
+      "after_label": "Minecraft"
+     }
+    },
+    {
+     "_type": "marketing_countdown",
+     "_key": "byxnh9vn",
+     "summary": "До весни ще є час",
+     "values": {
+      "headline": "До весни ще є час",
+      "body": "Куртки, комбінезони й тепле взуття ще знадобляться.",
+      "until": "2027-03-01T00:00",
+      "button_label": "Верхній одяг",
+      "button_url": "/shop/category/verkhnii-odiah",
+      "tone": "soft",
+      "eyebrow": "Зимовий сезон"
+     }
+    },
+    {
+     "_type": "shop_products",
+     "_key": "products",
+     "summary": "Усі товари",
+     "values": {
+      "headline": "Усі товари",
+      "subheadline": "",
+      "category_slug": "",
+      "limit": 24
+     }
+    }
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T08:43:41.000Z",
+  "data": {
+   "slug": "home",
+   "title": "Головна",
+   "blocks": [
+    {
+     "_type": "marketing_hero",
+     "_key": "hero",
+     "summary": "Дитячий одяг і взуття відомих брендів",
+     "values": {
+      "headline": "Дитячий одяг і взуття відомих брендів",
+      "subheadline": "Від народження до 10 років. Магазин у Черкасах: бульвар Шевченка, 222.",
+      "primary_cta_label": "До каталогу",
+      "primary_cta_url": "/shop",
+      "centered": false,
+      "secondary_cta_label": "Ми в Instagram",
+      "secondary_cta_url": "https://www.instagram.com/happy_kids_ck/",
+      "image": "media/banner-golovna.webp"
+     }
+    },
+    {
+     "_type": "shop_categories",
+     "_key": "categories",
+     "summary": "Категорії",
+     "values": {
+      "headline": "Категорії",
+      "subheadline": ""
+     }
+    },
+    {
+     "_type": "shop_products",
+     "_key": "products",
+     "summary": "Усі товари",
+     "values": {
+      "headline": "Усі товари",
+      "subheadline": "",
+      "category_slug": "",
+      "limit": 24
+     }
+    }
+   ]
+  }
+ }
+]

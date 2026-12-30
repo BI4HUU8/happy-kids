@@ -1,0 +1,91 @@
+[
+ {
+  "at": "2026-12-30T10:39:40.959Z",
+  "data": {
+   "slug": "product-template",
+   "title": "Товар",
+   "blocks": [
+    {
+     "_type": "shop_product_detail",
+     "_key": "product-detail",
+     "summary": "Додати в кошик",
+     "values": {
+      "button_label": "Додати в кошик",
+      "back_label": "← До каталогу",
+      "back_url": "/shop",
+      "payment_note": "",
+      "unavailable_label": "Немає в наявності",
+      "show_gallery": true,
+      "show_description": true
+     }
+    },
+    {
+     "_type": "marketing_tabs",
+     "_key": "1yqrehce",
+     "summary": "Розмір, Доставка і Оплата",
+     "values": {
+      "tabs": [
+       {
+        "title": "Розмір",
+        "body": "Розмір 98 або 104 — це зріст дитини в сантиметрах. Подвійний розмір, як-от 98/104, підходить на обидва значення.",
+        "points": "Зріст між двома розмірами — беріть більший\nРозмір за віком — лише орієнтир, звіряйте його зі зростом",
+        "link_label": "Як поміряти дитину",
+        "link_url": "#pamiatka-rozmir"
+       },
+       {
+        "title": "Доставка",
+        "body": "Сайт тестовий, тож умови — зразок.",
+        "points": "Нова Пошта: відділення, поштомат або курʼєр — за тарифами перевізника\nСамовивіз: Черкаси, бульвар Шевченка, 222",
+        "link_label": "Докладніше про доставку",
+        "link_url": "/dostavka-i-oplata"
+       },
+       {
+        "title": "Оплата",
+        "body": "Сайт тестовий, тож умови — зразок.",
+        "points": "Накладений платіж — під час отримання на Новій Пошті\nОплата в магазині — для самовивозу\nПередоплата на карту — реквізити надсилаємо після підтвердження замовлення",
+        "link_label": "Докладніше про оплату",
+        "link_url": "/dostavka-i-oplata"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "marketing_popup",
+     "_key": "usrwrpfs",
+     "summary": "Як поміряти дитину",
+     "values": {
+      "headline": "Як поміряти дитину",
+      "body": "Одяг: поміряйте зріст без взуття, біля стіни.\n\nВзуття: поставте дитину на аркуш, обведіть обидві стопи й виміряйте відстань від пʼяти до найдовшого пальця. Беріть більше значення.",
+      "button_label": "Усе про розміри",
+      "button_url": "/yak-obraty-rozmir",
+      "delay": "link",
+      "anchor_id": "pamiatka-rozmir"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T08:29:33.122Z",
+  "data": {
+   "slug": "product-template",
+   "title": "Товар",
+   "blocks": [
+    {
+     "_type": "shop_product_detail",
+     "_key": "product-detail",
+     "summary": "Додати в кошик",
+     "values": {
+      "button_label": "Додати в кошик",
+      "back_label": "← До каталогу",
+      "back_url": "/shop",
+      "payment_note": "",
+      "unavailable_label": "Немає в наявності",
+      "show_gallery": true,
+      "show_description": true
+     }
+    }
+   ]
+  }
+ }
+]

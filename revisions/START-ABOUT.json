@@ -1,0 +1,117 @@
+[
+ {
+  "at": "2026-12-30T10:39:40.959Z",
+  "data": {
+   "slug": "pro-nas",
+   "title": "Про нас",
+   "blocks": [
+    {
+     "_type": "marketing_text",
+     "_key": "about",
+     "summary": "Про нас",
+     "values": {
+      "headline": "Про нас",
+      "body": {
+       "pt": "Happy Kids — магазин дитячого одягу і взуття в Черкасах. Тут є речі відомих брендів для дітей від народження до 10 років: чоловічки й комбінезони, костюми, сукні, куртки, зимове взуття.\n\nПриходьте на примірку: **бульвар Шевченка, 222, Черкаси**.\n\nНовинки зʼявляються в Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/).\n\n## Про цей сайт\n\nЦе тестова версія магазину: 20 товарів, фото й ціни взято з Instagram Happy Kids. Замовлення з цього сайту не виконуються, а наявність і ціни можуть відрізнятися."
+      }
+     }
+    },
+    {
+     "_type": "marketing_tiles",
+     "_key": "u2m3qpxh",
+     "summary": "Що є в магазині",
+     "values": {
+      "headline": "Що є в магазині",
+      "tiles": [
+       {
+        "title": "Малюкам",
+        "text": "Чоловічки, ромпери й комбінезони",
+        "url": "/shop/category/maliukam",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/kombinezon-gap-vedmedyky.webp"
+        },
+        "size": "big"
+       },
+       {
+        "title": "Сукні",
+        "url": "/shop/category/sukni",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/suknia-sviatkova-rozheva.webp"
+        }
+       },
+       {
+        "title": "Взуття",
+        "url": "/shop/category/vzuttia",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/uhhy-zamshevi.webp"
+        }
+       },
+       {
+        "title": "Костюми й кофти",
+        "url": "/shop/category/kostiumy-i-kofty",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/kostium-gap-uteplenyi.webp"
+        },
+        "size": "wide"
+       },
+       {
+        "title": "Піжами",
+        "url": "/shop/category/pizhamy",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/pizhama-h-m-stich.webp"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "_type": "marketing_price_list",
+     "_key": "6zn8dxdb",
+     "summary": "Орієнтовні ціни",
+     "values": {
+      "headline": "Орієнтовні ціни",
+      "groups": [
+       {
+        "title": "Одяг",
+        "rows": "Костюми й кофти | від 450 ₴\nПіжами | від 750 ₴\nШтани й спідниці | від 850 ₴\nСукні | від 980 ₴\nВерхній одяг | від 2 500 ₴ | куртки, комбінезони, комплекти"
+       },
+       {
+        "title": "Малюкам і взуття",
+        "rows": "Пелюшка фланелева | 150 ₴\nЧоловічок бавовняний | 490 ₴\nРомпери й комбінезони | від 895 ₴\nВзуття | від 1 350 ₴ | черевики, термочеревики, угги"
+       }
+      ],
+      "note": "За каталогом на 30.12.2026. Сайт тестовий: справжні ціни уточнюйте в магазині.",
+      "cta_label": "До каталогу",
+      "cta_url": "/shop",
+      "columns": "2"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T08:39:25.422Z",
+  "data": {
+   "slug": "pro-nas",
+   "title": "Про нас",
+   "blocks": [
+    {
+     "_type": "marketing_text",
+     "_key": "about",
+     "summary": "Про нас",
+     "values": {
+      "headline": "Про нас",
+      "body": {
+       "pt": "Happy Kids — магазин дитячого одягу і взуття в Черкасах. Тут є речі відомих брендів для дітей від народження до 10 років: чоловічки й комбінезони, костюми, сукні, куртки, зимове взуття.\n\nПриходьте на примірку: **бульвар Шевченка, 222, Черкаси**.\n\nНовинки зʼявляються в Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/).\n\n## Про цей сайт\n\nЦе тестова версія магазину: 20 товарів, фото й ціни взято з Instagram Happy Kids. Замовлення з цього сайту не виконуються, а наявність і ціни можуть відрізнятися."
+      }
+     }
+    }
+   ]
+  }
+ }
+]

@@ -222,8 +222,51 @@
    "contactWayLabel": "Зручний спосіб зв'язку",
    "contactWays": "Дзвінок, Telegram, Viber, WhatsApp, Instagram",
    "contactLogin": "Ваш логін",
-   "carrierBranch": "Склад або відділення (номер чи адреса)"
-  }
+   "carrierBranch": "Склад або відділення (номер чи адреса)",
+   "search": "Пошук",
+   "searchAll": "Усі результати",
+   "wishlist": "Бажане",
+   "wishAdd": "Додати в бажане",
+   "wishDone": "Додано в бажане",
+   "wishEmpty": "Тут поки порожньо. Натисніть сердечко біля товару, щоб зберегти його.",
+   "compare": "Порівняння",
+   "compareAdd": "Порівняти",
+   "compareDone": "Додано до порівняння",
+   "compareEmpty": "Тут поки порожньо. Додайте товари, щоб порівняти їх.",
+   "compareFull": "Порівняти можна до {n} товарів: спершу приберіть один.",
+   "openList": "Переглянути",
+   "quickView": "Швидкий перегляд",
+   "listRemove": "Прибрати",
+   "saleBadge": "−{n}%",
+   "newBadge": "Новинка",
+   "saleEnds": "Акція діє до {date}",
+   "daysShort": "дн",
+   "quantity": "Кількість",
+   "buyNow": "Купити зараз",
+   "share": "Поділитися",
+   "linkCopied": "Посилання скопійовано",
+   "related": "Схожі товари",
+   "recent": "Ви переглядали",
+   "checkout": "Оформити замовлення",
+   "keepShopping": "Продовжити покупки",
+   "freeLeft": "До безкоштовної доставки ще {price}",
+   "freeDone": "Доставка безкоштовна",
+   "priceMin": "Від",
+   "priceMax": "До",
+   "filterShow": "Показати",
+   "onSale": "Зі знижкою",
+   "quickMenu": "Швидке меню",
+   "toTop": "Нагору",
+   "loadError": "Не вдалося завантажити. Перевірте інтернет і спробуйте ще раз.",
+   "railPrev": "Попередні",
+   "railNext": "Наступні",
+   "slideNumber": "Слайд {n}",
+   "slidePause": "Зупинити гортання",
+   "photoBefore": "До",
+   "photoAfter": "Після",
+   "compareHandle": "Межа між фото «до» і «після»"
+  },
+  "features": {}
  },
  "collections": [
   {
@@ -284,7 +327,17 @@
        "shop_cart",
        "site_footer",
        "marketing_map",
-       "marketing_form"
+       "marketing_form",
+       "marketing_slider",
+       "marketing_tiles",
+       "shop_carousel",
+       "shop_tabs",
+       "marketing_countdown",
+       "marketing_before_after",
+       "shop_look",
+       "marketing_tabs",
+       "marketing_price_list",
+       "marketing_popup"
       ],
       "retiredTypes": [],
       "minItems": 0,
@@ -484,6 +537,20 @@
      "validation": {
       "min": 0
      }
+    },
+    {
+     "required": false,
+     "validation": null,
+     "slug": "sale_until",
+     "label": "Акція діє до",
+     "type": "date"
+    },
+    {
+     "required": false,
+     "validation": null,
+     "slug": "badge",
+     "label": "Позначка на фото",
+     "type": "string"
     },
     {
      "slug": "variants",
@@ -2538,6 +2605,847 @@
      "type": "string"
     }
    ]
+  },
+  {
+   "type": "marketing_slider",
+   "label": "Слайдер",
+   "description": "Великі банери, що гортаються: фото, заголовок і кнопка",
+   "icon": "image",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "slides",
+     "label": "Слайди",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 8,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Заголовок",
+       "type": "string",
+       "required": true
+      },
+      {
+       "slug": "eyebrow",
+       "label": "Підпис над заголовком",
+       "type": "string"
+      },
+      {
+       "slug": "text",
+       "label": "Текст",
+       "type": "text"
+      },
+      {
+       "slug": "button_label",
+       "label": "Кнопка: напис",
+       "type": "string"
+      },
+      {
+       "slug": "button_url",
+       "label": "Кнопка: посилання",
+       "type": "string"
+      },
+      {
+       "slug": "image",
+       "label": "Фото",
+       "type": "image"
+      }
+     ]
+    },
+    {
+     "slug": "height",
+     "label": "Висота",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Середня"
+      ],
+      [
+       "low",
+       "Низька"
+      ],
+      [
+       "tall",
+       "На весь екран"
+      ]
+     ]
+    },
+    {
+     "slug": "interval",
+     "label": "Гортання",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Лише вручну"
+      ],
+      [
+       "4",
+       "Саме, кожні 4 секунди"
+      ],
+      [
+       "6",
+       "Саме, кожні 6 секунд"
+      ],
+      [
+       "10",
+       "Саме, кожні 10 секунд"
+      ]
+     ]
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_tiles",
+   "label": "Банери плиткою",
+   "description": "Кілька банерів різного розміру: текст поверх фото, увесь банер — посилання",
+   "icon": "layout",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "tiles",
+     "label": "Банери",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 8,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Заголовок",
+       "type": "string",
+       "required": true
+      },
+      {
+       "slug": "text",
+       "label": "Текст",
+       "type": "text"
+      },
+      {
+       "slug": "url",
+       "label": "Куди веде банер",
+       "type": "string"
+      },
+      {
+       "slug": "link_label",
+       "label": "Напис унизу, напр. «Переглянути»",
+       "type": "string"
+      },
+      {
+       "slug": "image",
+       "label": "Фото",
+       "type": "image"
+      },
+      {
+       "slug": "size",
+       "label": "Розмір",
+       "type": "select",
+       "options": [
+        [
+         "",
+         "Звичайний"
+        ],
+        [
+         "wide",
+         "Широкий"
+        ],
+        [
+         "tall",
+         "Високий"
+        ],
+        [
+         "big",
+         "Великий: широкий і високий"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "columns",
+     "label": "Колонок на компʼютері",
+     "type": "select",
+     "options": [
+      [
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "3"
+      ],
+      [
+       "4",
+       "4"
+      ]
+     ],
+     "defaultValue": "3"
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "shop_carousel",
+   "label": "Карусель товарів",
+   "description": "Товари в один ряд, що гортається: новинки, знижки чи категорія",
+   "icon": "cards",
+   "category": "Shop",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "category_slug",
+     "label": "Категорія (порожньо — усі товари)",
+     "type": "string"
+    },
+    {
+     "slug": "link_label",
+     "label": "Посилання під товарами: напис",
+     "type": "string"
+    },
+    {
+     "slug": "link_url",
+     "label": "Посилання під товарами: адреса",
+     "type": "string"
+    },
+    {
+     "slug": "source",
+     "label": "Які товари",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Усі, у порядку каталогу"
+      ],
+      [
+       "new",
+       "Найновіші"
+      ],
+      [
+       "sale",
+       "Зі знижкою"
+      ],
+      [
+       "badge",
+       "З власною позначкою на фото"
+      ]
+     ]
+    },
+    {
+     "slug": "limit",
+     "label": "Скільки товарів щонайбільше",
+     "type": "number",
+     "defaultValue": 12
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "shop_tabs",
+   "label": "Товари у вкладках",
+   "description": "Кілька добірок товарів в одному місці: покупець перемикає вкладки",
+   "icon": "shopping-cart",
+   "category": "Shop",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "tabs",
+     "label": "Вкладки",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 6,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Назва (порожньо — назва категорії)",
+       "type": "string"
+      },
+      {
+       "slug": "category_slug",
+       "label": "Категорія (порожньо — усі товари)",
+       "type": "string"
+      },
+      {
+       "slug": "source",
+       "label": "Які товари",
+       "type": "select",
+       "options": [
+        [
+         "",
+         "Усі, у порядку каталогу"
+        ],
+        [
+         "new",
+         "Найновіші"
+        ],
+        [
+         "sale",
+         "Зі знижкою"
+        ],
+        [
+         "badge",
+         "З власною позначкою на фото"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "limit",
+     "label": "Товарів у вкладці щонайбільше",
+     "type": "number",
+     "defaultValue": 8
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_countdown",
+   "label": "Зворотний відлік",
+   "description": "Скільки лишилося до кінця акції чи до події",
+   "icon": "history",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string",
+     "required": true
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "body",
+     "label": "Текст",
+     "type": "text"
+    },
+    {
+     "slug": "until",
+     "label": "Кінець відліку",
+     "type": "datetime",
+     "required": true
+    },
+    {
+     "slug": "done_text",
+     "label": "Текст, коли час вийшов (порожньо — блок зникає)",
+     "type": "text"
+    },
+    {
+     "slug": "button_label",
+     "label": "Кнопка",
+     "type": "string"
+    },
+    {
+     "slug": "button_url",
+     "label": "Кнопка: посилання",
+     "type": "string"
+    },
+    {
+     "slug": "image",
+     "label": "Фото на тлі",
+     "type": "image"
+    },
+    {
+     "slug": "tone",
+     "label": "Панель без фото",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Темна"
+      ],
+      [
+       "soft",
+       "Світла"
+      ]
+     ]
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_before_after",
+   "label": "До і після",
+   "description": "Два фото одного місця: повзунок показує, що змінилося",
+   "icon": "square-half",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "pairs",
+     "label": "Пари фото",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 6,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Підпис",
+       "type": "string"
+      },
+      {
+       "slug": "before",
+       "label": "Фото «до»",
+       "type": "image",
+       "required": true
+      },
+      {
+       "slug": "after",
+       "label": "Фото «після»",
+       "type": "image",
+       "required": true
+      }
+     ]
+    },
+    {
+     "slug": "before_label",
+     "label": "Напис на фото «до» (порожньо — «До»)",
+     "type": "string"
+    },
+    {
+     "slug": "after_label",
+     "label": "Напис на фото «після» (порожньо — «Після»)",
+     "type": "string"
+    },
+    {
+     "slug": "ratio",
+     "label": "Форма фото",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Горизонтальні, 4:3"
+      ],
+      [
+       "16x9",
+       "Широкі, 16:9"
+      ],
+      [
+       "1x1",
+       "Квадратні"
+      ],
+      [
+       "4x5",
+       "Вертикальні, 4:5"
+      ]
+     ]
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "shop_look",
+   "label": "Фото з позначками",
+   "description": "Позначки на фото: натиснули — видно товар із ціною або пояснення",
+   "icon": "map-pin",
+   "category": "Shop",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "image",
+     "label": "Фото",
+     "type": "image",
+     "required": true
+    },
+    {
+     "slug": "points",
+     "label": "Позначки",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 12,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Назва (порожньо — назва товару)",
+       "type": "string"
+      },
+      {
+       "slug": "product_slug",
+       "label": "Товар",
+       "type": "string"
+      },
+      {
+       "slug": "text",
+       "label": "Пояснення",
+       "type": "text"
+      },
+      {
+       "slug": "x",
+       "label": "Зліва, %",
+       "type": "number",
+       "min": 0,
+       "max": 100
+      },
+      {
+       "slug": "y",
+       "label": "Згори, %",
+       "type": "number",
+       "min": 0,
+       "max": 100
+      }
+     ],
+     "spots": "image"
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_tabs",
+   "label": "Вкладки",
+   "description": "Текст, розкладений по вкладках: умови, опис, поради",
+   "icon": "panelL",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "tabs",
+     "label": "Вкладки",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 8,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Назва вкладки",
+       "type": "string",
+       "required": true
+      },
+      {
+       "slug": "body",
+       "label": "Текст",
+       "type": "text"
+      },
+      {
+       "slug": "points",
+       "label": "Список (по одному на рядок)",
+       "type": "text"
+      },
+      {
+       "slug": "link_label",
+       "label": "Посилання: напис",
+       "type": "string"
+      },
+      {
+       "slug": "link_url",
+       "label": "Посилання: адреса",
+       "type": "string"
+      },
+      {
+       "slug": "image",
+       "label": "Фото",
+       "type": "image"
+      }
+     ]
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_price_list",
+   "label": "Прайс-лист",
+   "description": "Послуги чи позиції з цінами, за розділами",
+   "icon": "receipt",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string"
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "subheadline",
+     "label": "Підзаголовок",
+     "type": "text"
+    },
+    {
+     "slug": "groups",
+     "label": "Розділи",
+     "type": "repeater",
+     "required": true,
+     "maxItems": 12,
+     "subFields": [
+      {
+       "slug": "title",
+       "label": "Назва розділу",
+       "type": "string"
+      },
+      {
+       "slug": "rows",
+       "label": "Рядки: назва | ціна | пояснення (кожна позиція — з нового рядка)",
+       "type": "text",
+       "required": true
+      }
+     ]
+    },
+    {
+     "slug": "note",
+     "label": "Примітка під цінами",
+     "type": "text"
+    },
+    {
+     "slug": "cta_label",
+     "label": "Кнопка",
+     "type": "string"
+    },
+    {
+     "slug": "cta_url",
+     "label": "Кнопка: посилання",
+     "type": "string"
+    },
+    {
+     "slug": "columns",
+     "label": "Розділи",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Один під одним"
+      ],
+      [
+       "2",
+       "У дві колонки"
+      ]
+     ]
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "type": "marketing_popup",
+   "label": "Спливне вікно",
+   "description": "Вікно з пропозицією чи оголошенням поверх сторінки. На всіх сторінках — коли стоїть на сторінці Footer",
+   "icon": "message",
+   "category": "Marketing",
+   "version": 1,
+   "fields": [
+    {
+     "slug": "headline",
+     "label": "Заголовок",
+     "type": "string",
+     "required": true
+    },
+    {
+     "slug": "eyebrow",
+     "label": "Підпис над заголовком",
+     "type": "string"
+    },
+    {
+     "slug": "body",
+     "label": "Текст",
+     "type": "text"
+    },
+    {
+     "slug": "button_label",
+     "label": "Кнопка",
+     "type": "string"
+    },
+    {
+     "slug": "button_url",
+     "label": "Кнопка: посилання",
+     "type": "string"
+    },
+    {
+     "slug": "image",
+     "label": "Фото",
+     "type": "image"
+    },
+    {
+     "slug": "delay",
+     "label": "Коли відкривати",
+     "type": "select",
+     "options": [
+      [
+       "5",
+       "Через 5 секунд"
+      ],
+      [
+       "15",
+       "Через 15 секунд"
+      ],
+      [
+       "30",
+       "Через 30 секунд"
+      ],
+      [
+       "60",
+       "Через хвилину"
+      ],
+      [
+       "link",
+       "Лише за посиланням на «ID секції» (нижче, «Розширені»)"
+      ]
+     ],
+     "defaultValue": "15"
+    },
+    {
+     "slug": "days",
+     "label": "Показувати тій самій людині",
+     "type": "select",
+     "options": [
+      [
+       "1",
+       "Раз на день"
+      ],
+      [
+       "7",
+       "Раз на тиждень"
+      ],
+      [
+       "30",
+       "Раз на місяць"
+      ],
+      [
+       "0",
+       "Щоразу, як відкриє сторінку"
+      ]
+     ],
+     "defaultValue": "7"
+    },
+    {
+     "slug": "anchor_id",
+     "label": "ID секції (малими літерами, для посилань /#pricing)",
+     "type": "string"
+    }
+   ]
   }
  ],
  "pages": [
@@ -2545,7 +3453,7 @@
    "id": "MY5N8RPBB8TJRNGW",
    "slug": "test-halereia",
    "title": "ТЕСТ галерея",
-   "status": "draft",
+   "status": "published",
    "blocks": [
     {
      "_type": "marketing_gallery",
@@ -2581,8 +3489,8 @@
    ],
    "crmId": "test-halereia",
    "created": "2026-12-27T09:26:50.598Z",
-   "updated": "2026-12-28T10:06:14.067Z",
-   "published": "2026-12-27T09:26:50.598Z",
+   "updated": "2026-12-30T10:39:40.419Z",
+   "published": "2026-12-30T10:39:40.419Z",
    "deleted": null
   },
   {
@@ -2590,7 +3498,7 @@
    "slug": "home",
    "title": "Головна",
    "status": "published",
-   "updated": "2026-12-27T08:43:41.000Z",
+   "updated": "2026-12-30T10:39:40.957Z",
    "published": "2026-12-27T08:29:33.122Z",
    "deleted": null,
    "blocks": [
@@ -2619,6 +3527,141 @@
      }
     },
     {
+     "_type": "shop_carousel",
+     "_key": "1nnptvf2",
+     "summary": "Новинки",
+     "values": {
+      "headline": "Новинки",
+      "link_label": "Увесь каталог",
+      "link_url": "/shop",
+      "source": "new",
+      "limit": 10
+     }
+    },
+    {
+     "_type": "marketing_slider",
+     "_key": "mxv2tmm6",
+     "summary": "Тепло навіть у мороз, Щоб ніжки не мерзли і Затишні вечори",
+     "values": {
+      "slides": [
+       {
+        "title": "Тепло навіть у мороз",
+        "eyebrow": "Верхній одяг",
+        "text": "Комбінезони, куртки й комплекти зі штанами.",
+        "button_label": "Обрати верхній одяг",
+        "button_url": "/shop/category/verkhnii-odiah",
+        "image": {
+         "image": "media/komplekt-zymovyi-joiks.webp"
+        }
+       },
+       {
+        "title": "Щоб ніжки не мерзли",
+        "eyebrow": "Взуття",
+        "text": "Черевики, термочеревики й угги.",
+        "button_label": "Обрати взуття",
+        "button_url": "/shop/category/vzuttia",
+        "image": {
+         "image": "media/cherevyky-zymovi-bezhevi.webp"
+        }
+       },
+       {
+        "title": "Затишні вечори",
+        "eyebrow": "Піжами",
+        "text": "Мʼякі піжами й халат із ведмедиком.",
+        "button_label": "Обрати піжаму",
+        "button_url": "/shop/category/pizhamy",
+        "image": {
+         "image": "media/pizhama-chervona-v-sertsechka.webp"
+        }
+       }
+      ],
+      "interval": "6"
+     }
+    },
+    {
+     "_type": "shop_tabs",
+     "_key": "yw1vnsi3",
+     "summary": "Добірки",
+     "values": {
+      "headline": "Добірки",
+      "tabs": [
+       {
+        "category_slug": "sukni"
+       },
+       {
+        "category_slug": "verkhnii-odiah"
+       },
+       {
+        "category_slug": "vzuttia"
+       },
+       {
+        "category_slug": "pizhamy"
+       }
+      ],
+      "limit": 4
+     }
+    },
+    {
+     "_type": "shop_look",
+     "_key": "3di03bkl",
+     "summary": "Готовий образ.",
+     "values": {
+      "headline": "Готовий образ.",
+      "image": {
+       "image": "media/spidnytsia-shorty.webp"
+      },
+      "points": [
+       {
+        "product_slug": "holf-molochnyi-dlia-divchynky",
+        "x": 48,
+        "y": 24
+       },
+       {
+        "product_slug": "spidnytsia-shorty-v-krapochku",
+        "x": 46,
+        "y": 72
+       }
+      ],
+      "subheadline": "Натисніть на позначку, щоб побачити річ і ціну."
+     }
+    },
+    {
+     "_type": "marketing_before_after",
+     "_key": "utfskin7",
+     "summary": "Мінні чи Minecraft?",
+     "values": {
+      "headline": "Мінні чи Minecraft?",
+      "pairs": [
+       {
+        "before": {
+         "image": "media/kostium-minnie-flis.webp"
+        },
+        "after": {
+         "image": "media/kostium-minecraft-flis.webp"
+        }
+       }
+      ],
+      "ratio": "4x5",
+      "subheadline": "Два теплі костюми на флісі: посуньте повзунок і порівняйте.",
+      "before_label": "Мінні",
+      "after_label": "Minecraft"
+     }
+    },
+    {
+     "_type": "marketing_countdown",
+     "_key": "byxnh9vn",
+     "summary": "До весни ще є час",
+     "values": {
+      "headline": "До весни ще є час",
+      "body": "Куртки, комбінезони й тепле взуття ще знадобляться.",
+      "until": "2027-03-01T00:00",
+      "button_label": "Верхній одяг",
+      "button_url": "/shop/category/verkhnii-odiah",
+      "tone": "soft",
+      "eyebrow": "Зимовий сезон"
+     }
+    },
+    {
      "_type": "shop_products",
      "_key": "products",
      "summary": "Усі товари",
@@ -2636,7 +3679,7 @@
    "slug": "pro-nas",
    "title": "Про нас",
    "status": "published",
-   "updated": "2026-12-27T08:39:25.422Z",
+   "updated": "2026-12-30T10:39:40.957Z",
    "published": "2026-12-27T08:39:25.422Z",
    "deleted": null,
    "blocks": [
@@ -2649,6 +3692,81 @@
       "body": {
        "pt": "Happy Kids — магазин дитячого одягу і взуття в Черкасах. Тут є речі відомих брендів для дітей від народження до 10 років: чоловічки й комбінезони, костюми, сукні, куртки, зимове взуття.\n\nПриходьте на примірку: **бульвар Шевченка, 222, Черкаси**.\n\nНовинки зʼявляються в Instagram: [happy_kids_ck](https://www.instagram.com/happy_kids_ck/).\n\n## Про цей сайт\n\nЦе тестова версія магазину: 20 товарів, фото й ціни взято з Instagram Happy Kids. Замовлення з цього сайту не виконуються, а наявність і ціни можуть відрізнятися."
       }
+     }
+    },
+    {
+     "_type": "marketing_tiles",
+     "_key": "u2m3qpxh",
+     "summary": "Що є в магазині",
+     "values": {
+      "headline": "Що є в магазині",
+      "tiles": [
+       {
+        "title": "Малюкам",
+        "text": "Чоловічки, ромпери й комбінезони",
+        "url": "/shop/category/maliukam",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/kombinezon-gap-vedmedyky.webp"
+        },
+        "size": "big"
+       },
+       {
+        "title": "Сукні",
+        "url": "/shop/category/sukni",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/suknia-sviatkova-rozheva.webp"
+        }
+       },
+       {
+        "title": "Взуття",
+        "url": "/shop/category/vzuttia",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/uhhy-zamshevi.webp"
+        }
+       },
+       {
+        "title": "Костюми й кофти",
+        "url": "/shop/category/kostiumy-i-kofty",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/kostium-gap-uteplenyi.webp"
+        },
+        "size": "wide"
+       },
+       {
+        "title": "Піжами",
+        "url": "/shop/category/pizhamy",
+        "link_label": "Переглянути",
+        "image": {
+         "image": "media/pizhama-h-m-stich.webp"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "_type": "marketing_price_list",
+     "_key": "6zn8dxdb",
+     "summary": "Орієнтовні ціни",
+     "values": {
+      "headline": "Орієнтовні ціни",
+      "groups": [
+       {
+        "title": "Одяг",
+        "rows": "Костюми й кофти | від 450 ₴\nПіжами | від 750 ₴\nШтани й спідниці | від 850 ₴\nСукні | від 980 ₴\nВерхній одяг | від 2 500 ₴ | куртки, комбінезони, комплекти"
+       },
+       {
+        "title": "Малюкам і взуття",
+        "rows": "Пелюшка фланелева | 150 ₴\nЧоловічок бавовняний | 490 ₴\nРомпери й комбінезони | від 895 ₴\nВзуття | від 1 350 ₴ | черевики, термочеревики, угги"
+       }
+      ],
+      "note": "За каталогом на 30.12.2026. Сайт тестовий: справжні ціни уточнюйте в магазині.",
+      "cta_label": "До каталогу",
+      "cta_url": "/shop",
+      "columns": "2"
      }
     }
    ]
@@ -2806,7 +3924,7 @@
    "slug": "product-template",
    "title": "Товар",
    "status": "published",
-   "updated": "2026-12-27T08:29:33.122Z",
+   "updated": "2026-12-30T10:39:40.957Z",
    "published": "2026-12-27T08:29:33.122Z",
    "deleted": null,
    "blocks": [
@@ -2822,6 +3940,49 @@
       "unavailable_label": "Немає в наявності",
       "show_gallery": true,
       "show_description": true
+     }
+    },
+    {
+     "_type": "marketing_tabs",
+     "_key": "1yqrehce",
+     "summary": "Розмір, Доставка і Оплата",
+     "values": {
+      "tabs": [
+       {
+        "title": "Розмір",
+        "body": "Розмір 98 або 104 — це зріст дитини в сантиметрах. Подвійний розмір, як-от 98/104, підходить на обидва значення.",
+        "points": "Зріст між двома розмірами — беріть більший\nРозмір за віком — лише орієнтир, звіряйте його зі зростом",
+        "link_label": "Як поміряти дитину",
+        "link_url": "#pamiatka-rozmir"
+       },
+       {
+        "title": "Доставка",
+        "body": "Сайт тестовий, тож умови — зразок.",
+        "points": "Нова Пошта: відділення, поштомат або курʼєр — за тарифами перевізника\nСамовивіз: Черкаси, бульвар Шевченка, 222",
+        "link_label": "Докладніше про доставку",
+        "link_url": "/dostavka-i-oplata"
+       },
+       {
+        "title": "Оплата",
+        "body": "Сайт тестовий, тож умови — зразок.",
+        "points": "Накладений платіж — під час отримання на Новій Пошті\nОплата в магазині — для самовивозу\nПередоплата на карту — реквізити надсилаємо після підтвердження замовлення",
+        "link_label": "Докладніше про оплату",
+        "link_url": "/dostavka-i-oplata"
+       }
+      ]
+     }
+    },
+    {
+     "_type": "marketing_popup",
+     "_key": "usrwrpfs",
+     "summary": "Як поміряти дитину",
+     "values": {
+      "headline": "Як поміряти дитину",
+      "body": "Одяг: поміряйте зріст без взуття, біля стіни.\n\nВзуття: поставте дитину на аркуш, обведіть обидві стопи й виміряйте відстань від пʼяти до найдовшого пальця. Беріть більше значення.",
+      "button_label": "Усе про розміри",
+      "button_url": "/yak-obraty-rozmir",
+      "delay": "link",
+      "anchor_id": "pamiatka-rozmir"
      }
     }
    ]
@@ -6988,7 +8149,7 @@
  "redirects": [],
  "admin": {
   "github": {
-   "repo": "BI4HUU8/happy-kids",
+   "repo": "bi4huu8/happy-kids",
    "branch": "main",
    "dir": "",
    "siteBranch": "main"
